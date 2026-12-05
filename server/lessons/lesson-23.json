@@ -1,0 +1,297 @@
+{
+ "id": "lesson-23",
+ "number": 23,
+ "title": "Demonstratives with こそあど words",
+ "part": "Part 2: Getting Going",
+ "url": "https://yoku.bi/Section1/Part2/Lesson23.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Notice how Japanese demonstratives switch their first syllable to show distance: こ for near the speaker, そ for near the listener, あ for far from both, and ど for questions. Practice choosing among the standalone form (これ, それ, あれ, どれ), the noun-attached form (この, その, あの, どの), and the place form (ここ, そこ, あそこ, どこ).",
+ "vocab": [
+  {
+   "ja": "これ",
+   "en": "this (near speaker)"
+  },
+  {
+   "ja": "それ",
+   "en": "that (near listener)"
+  },
+  {
+   "ja": "あれ",
+   "en": "that over there (far from both)"
+  },
+  {
+   "ja": "どれ",
+   "en": "which one"
+  },
+  {
+   "ja": "この",
+   "en": "this (before a noun, near speaker)"
+  },
+  {
+   "ja": "その",
+   "en": "that (before a noun, near listener)"
+  },
+  {
+   "ja": "あの",
+   "en": "that over there (before a noun, far from both)"
+  },
+  {
+   "ja": "どの",
+   "en": "which (before a noun)"
+  },
+  {
+   "ja": "ここ",
+   "en": "here (near speaker)"
+  },
+  {
+   "ja": "そこ",
+   "en": "there (near listener)"
+  },
+  {
+   "ja": "あそこ",
+   "en": "over there (far from both)"
+  },
+  {
+   "ja": "どこ",
+   "en": "where"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{猫|ねこ}",
+   "en": "cat"
+  },
+  {
+   "ja": "{駅|えき}",
+   "en": "station"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "これは{私|わたし}の{本|ほん}です。",
+   "en": "This is my book.",
+   "question": "Where is the book relative to the speaker?",
+   "choices": [
+    "Near the speaker",
+    "Near the listener",
+    "Far from both"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "それは{田中|たなか}さんの{傘|かさ}ですか？",
+   "en": "Is that (near you) Tanaka's umbrella?",
+   "question": "Where is the umbrella relative to the speaker?",
+   "choices": [
+    "Near the speaker",
+    "Near the listener",
+    "Far from both"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "あれは{駅|えき}ですか？",
+   "en": "Is that over there the station?",
+   "question": "Where is the station relative to the speaker?",
+   "choices": [
+    "Near the speaker",
+    "Near the listener",
+    "Far from both"
+   ],
+   "answer": 2
+  },
+  {
+   "ja": "どれがあなたの{鞄|かばん}ですか？",
+   "en": "Which one is your bag?",
+   "question": "What is the speaker asking?",
+   "choices": [
+    "Which bag is yours",
+    "Where your bag is",
+    "Whose bag it is"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{店|みせ}は{静|しず}かです。",
+   "en": "This shop is quiet.",
+   "question": "Which shop is quiet?",
+   "choices": [
+    "The shop near the speaker",
+    "The shop near the listener",
+    "The shop far from both"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "その{本|ほん}は{面白|おもしろ}いですか？",
+   "en": "Is that book (near you) interesting?",
+   "question": "Which book is the speaker asking about?",
+   "choices": [
+    "The book near the listener",
+    "The book near the speaker",
+    "The book far from both"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "あの{人|ひと}は{先生|せんせい}です。",
+   "en": "That person over there is a teacher.",
+   "question": "Which person is a teacher?",
+   "choices": [
+    "The person near the speaker",
+    "The person near the listener",
+    "The person far from both"
+   ],
+   "answer": 2
+  },
+  {
+   "ja": "どの{本|ほん}が{好|す}きですか？",
+   "en": "Which book do you like?",
+   "question": "What is being asked?",
+   "choices": [
+    "Which book you like",
+    "Where the book is",
+    "Whose book it is"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "これは{私|わたし}の{本|ほん}です。",
+    "en": "This (near me) is my book."
+   },
+   "b": {
+    "ja": "それは{私|わたし}の{本|ほん}です。",
+    "en": "That (near you) is my book."
+   },
+   "contrast": "near speaker (これ) vs near listener (それ)"
+  },
+  {
+   "a": {
+    "ja": "この{人|ひと}は{先生|せんせい}です。",
+    "en": "This person (near me) is a teacher."
+   },
+   "b": {
+    "ja": "あの{人|ひと}は{先生|せんせい}です。",
+    "en": "That person over there is a teacher."
+   },
+   "contrast": "near speaker (この) vs far from both (あの)"
+  },
+  {
+   "a": {
+    "ja": "{駅|えき}はここです。",
+    "en": "The station is here (near me)."
+   },
+   "b": {
+    "ja": "{駅|えき}はそこです。",
+    "en": "The station is there (near you)."
+   },
+   "contrast": "here (ここ) vs there near listener (そこ)"
+  },
+  {
+   "a": {
+    "ja": "あれがあなたの{鞄|かばん}ですか？",
+    "en": "Is that over there your bag?"
+   },
+   "b": {
+    "ja": "どれがあなたの{鞄|かばん}ですか？",
+    "en": "Which one is your bag?"
+   },
+   "contrast": "that over there (あれ) vs which one (どれ)"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "それは{何|なん}ですか？",
+   "cue": "Say “This is a book.” (The book is near you.)",
+   "answers": [
+    "これは{本|ほん}です。"
+   ],
+   "target": "これ"
+  },
+  {
+   "partner": "これは{何|なん}ですか？",
+   "cue": "Say “That is a cat.” (The cat is near your friend.)",
+   "answers": [
+    "それは{猫|ねこ}です。"
+   ],
+   "target": "それ"
+  },
+  {
+   "partner": "あれは{何|なん}ですか？",
+   "cue": "Say “That over there is the station.”",
+   "answers": [
+    "あれは{駅|えき}です。"
+   ],
+   "target": "あれ"
+  },
+  {
+   "partner": "どの{本|ほん}が{好|す}きですか？",
+   "cue": "Say you like this book (the one near you).",
+   "answers": [
+    "この{本|ほん}が{好|す}きです。",
+    "この{本|ほん}です。"
+   ],
+   "target": "この"
+  },
+  {
+   "partner": "どの{本|ほん}が{面白|おもしろ}いですか？",
+   "cue": "Say that book (the one near your friend) is interesting.",
+   "answers": [
+    "その{本|ほん}が{面白|おもしろ}いです。",
+    "その{本|ほん}です。"
+   ],
+   "target": "その"
+  },
+  {
+   "partner": "あの{人|ひと}は{誰|だれ}ですか？",
+   "cue": "Say that person over there is Tanaka-san.",
+   "answers": [
+    "あの{人|ひと}は{田中|たなか}さんです。"
+   ],
+   "target": "あの"
+  },
+  {
+   "partner": "ここは{静|しず}かですか？",
+   "cue": "Say “Yes, this place is quiet.”",
+   "answers": [
+    "はい、ここは{静|しず}かです。"
+   ],
+   "target": "ここ"
+  },
+  {
+   "partner": "{駅|えき}はどこですか？",
+   "cue": "Say “It’s over there.” (Point to a place far from both of you.)",
+   "answers": [
+    "あそこです。",
+    "あそこにあります。"
+   ],
+   "target": "あそこ"
+  }
+ ],
+ "convo": {
+  "situation": "You are shopping with a friend. They will ask which items you like and where things are.",
+  "partner_role": "Friend (speaking politely)",
+  "partner_plan": "Ask the learner which item they like (e.g. どれが好きですか), then ask where the station is (e.g. 駅はどこですか). If the learner asks about something, point to a distant item and answer with あれ or あの.",
+  "opener": "どれが{好|す}きですか？",
+  "target": "demonstratives (これ/それ/あれ, この/その/あの, ここ/そこ/あそこ, どれ/どの/どこ)"
+ },
+ "_review": {
+  "issues": [
+   "Removed furigana markup from the kana-only demonstratives これ/それ/あれ/どれ in listen items 1–4.",
+   "Changed pair 3 to 駅はここです / 駅はそこです so the Japanese matches the English and sounds natural.",
+   "Clarified English glosses for それ and その in listen items 2 and 6 to show near-listener distance.",
+   "Expanded the focus and convo target to include question and place demonstratives どれ/どの/どこ as well as ここ/そこ/あそこ.",
+   "Adjusted vocab glosses for この, あの, ここ, and あそこ to specify distance from the speaker/listener.",
+   "Added common short natural alternatives この本です and その本です for respond items 4 and 5."
+  ],
+  "problems": [],
+  "tokens": 54495,
+  "seconds": 502
+ }
+}

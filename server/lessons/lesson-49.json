@@ -1,0 +1,301 @@
+{
+ "id": "lesson-49",
+ "number": 49,
+ "title": "The many uses of とする",
+ "part": "Part 4: Adding Spices and \"The Rest\"",
+ "url": "https://yoku.bi/Section2/Part4/Lesson49.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Notice how とする can mean \"assume\", \"as (a role)\", or pair with mimetic words and volitional verbs to express an experiential feel or \"about to/attempt to\". Pay attention to the form after it: とすれば/としても for assumptions, として after nouns, and ようとする after volitional verbs.",
+ "vocab": [
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "{本当|ほんとう}",
+   "en": "true"
+  },
+  {
+   "ja": "{学生|がくせい}",
+   "en": "student"
+  },
+  {
+   "ja": "{医者|いしゃ}",
+   "en": "doctor"
+  },
+  {
+   "ja": "{有名|ゆうめい}",
+   "en": "famous"
+  },
+  {
+   "ja": "{肌|はだ}",
+   "en": "skin"
+  },
+  {
+   "ja": "つるつる",
+   "en": "smooth/slick"
+  },
+  {
+   "ja": "{家|いえ}",
+   "en": "house/home"
+  },
+  {
+   "ja": "{出|で}る",
+   "en": "to leave"
+  },
+  {
+   "ja": "{電話|でんわ}",
+   "en": "phone"
+  },
+  {
+   "ja": "{鳴|な}る",
+   "en": "to ring"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{難|むずか}しい",
+   "en": "difficult"
+  },
+  {
+   "ja": "{読|よ}む",
+   "en": "to read"
+  },
+  {
+   "ja": "{計画|けいかく}",
+   "en": "plan"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "もし{雨|あめ}だとすれば、{試合|しあい}は{中止|ちゅうし}です。",
+   "en": "If we assume it rains, the game will be cancelled.",
+   "question": "What does the speaker mean about the game?",
+   "choices": [
+    "The game is definitely cancelled.",
+    "The game will be cancelled if it rains.",
+    "The game was cancelled because of rain."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "あの{人|ひと}は{医者|いしゃ}として{有名|ゆうめい}です。",
+   "en": "That person is famous as a doctor.",
+   "question": "In what role is that person famous?",
+   "choices": [
+    "As a doctor.",
+    "As a teacher.",
+    "As a nurse."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{化粧水|けしょうすい}を{使|つか}うと、{肌|はだ}がつるつるとします。",
+   "en": "When I use this lotion, my skin feels smooth.",
+   "question": "What happens after using the lotion?",
+   "choices": [
+    "The skin becomes rough.",
+    "The skin feels smooth.",
+    "The skin becomes red."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{家|いえ}を{出|で}ようとしたとき、{電話|でんわ}が{鳴|な}りました。",
+   "en": "When I was about to leave home, the phone rang.",
+   "question": "What was the speaker doing when the phone rang?",
+   "choices": [
+    "Leaving home",
+    "About to leave home",
+    "Already at work"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "たとえ{難|むずか}しいとしても、この{本|ほん}を{読|よ}みます。",
+   "en": "Even if it is difficult, I will read this book.",
+   "question": "What will the speaker do?",
+   "choices": [
+    "Read the book regardless of difficulty.",
+    "Not read the book because it's difficult.",
+    "Only read it if it's easy."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{彼|かれ}は{逃|に}げようとしましたが、できませんでした。",
+   "en": "He tried to escape, but could not.",
+   "question": "What happened?",
+   "choices": [
+    "He escaped successfully.",
+    "He attempted to escape but failed.",
+    "He didn't try to escape."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "この{部屋|へや}は{教室|きょうしつ}として{使|つか}われています。",
+   "en": "This room is used as a classroom.",
+   "question": "What is this room used for?",
+   "choices": [
+    "As a bedroom.",
+    "As a classroom.",
+    "As a kitchen."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "その{計画|けいかく}がうまくいくとしましょう。",
+   "en": "Let's assume that plan will go well.",
+   "question": "What is the speaker suggesting?",
+   "choices": [
+    "To assume the plan will go well for now.",
+    "To ensure the plan fails.",
+    "To forget about the plan."
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{家|いえ}を{出|で}ようとしたとき、{電話|でんわ}が{鳴|な}りました。",
+    "en": "When I was about to leave home, the phone rang."
+   },
+   "b": {
+    "ja": "{家|いえ}を{出|で}たとき、{電話|でんわ}が{鳴|な}りました。",
+    "en": "When I left home, the phone rang."
+   },
+   "contrast": "ようとした (about to) vs た (did)"
+  },
+  {
+   "a": {
+    "ja": "その{話|はなし}は{本当|ほんとう}だとしましょう。",
+    "en": "Let's assume that story is true."
+   },
+   "b": {
+    "ja": "その{話|はなし}は{本当|ほんとう}です。",
+    "en": "That story is true."
+   },
+   "contrast": "assumption with としましょう vs plain statement です"
+  },
+  {
+   "a": {
+    "ja": "{肌|はだ}がつるつるです。",
+    "en": "My skin is smooth."
+   },
+   "b": {
+    "ja": "{肌|はだ}がつるつるとします。",
+    "en": "My skin feels smooth."
+   },
+   "contrast": "plain state です vs experiential とします"
+  },
+  {
+   "a": {
+    "ja": "あの{人|ひと}は{医者|いしゃ}として{有名|ゆうめい}です。",
+    "en": "That person is famous as a doctor."
+   },
+   "b": {
+    "ja": "あの{人|ひと}は{医者|いしゃ}で{有名|ゆうめい}です。",
+    "en": "That person is famous for being a doctor."
+   },
+   "contrast": "として (in the capacity of) vs で (reason/cause)"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "あしたの{天気|てんき}はどうですか？",
+   "cue": "Say: Assuming it rains, the event will be cancelled.",
+   "answers": [
+    "もし{雨|あめ}だとすれば、イベントは{中止|ちゅうし}です。",
+    "もし{雨|あめ}だとしたら、イベントは{中止|ちゅうし}です。"
+   ],
+   "target": "assumption with とすれば/としたら"
+  },
+  {
+   "partner": "この{計画|けいかく}、うまくいきますか？",
+   "cue": "Say: Let's assume for now that the plan will go well.",
+   "answers": [
+    "とりあえず、その{計画|けいかく}がうまくいくとしましょう。",
+    "とりあえず、うまくいくとします。"
+   ],
+   "target": "assumption with とする"
+  },
+  {
+   "partner": "ここで{何|なに}をしていますか？",
+   "cue": "Say: I am here as a student.",
+   "answers": [
+    "{私|わたし}は{学生|がくせい}としてここにいます。"
+   ],
+   "target": "として (as a role)"
+  },
+  {
+   "partner": "この{化粧水|けしょうすい}、{使|つか}ってみましたか？",
+   "cue": "Say: When I used it, my skin felt smooth.",
+   "answers": [
+    "{使|つか}ってみたら、{肌|はだ}がつるつるとしました。",
+    "{使|つか}ったら、{肌|はだ}がつるつるとしました。"
+   ],
+   "target": "mimetic + とする"
+  },
+  {
+   "partner": "",
+   "cue": "Say: I was about to leave home when the phone rang.",
+   "answers": [
+    "{家|いえ}を{出|で}ようとしたとき、{電話|でんわ}が{鳴|な}りました。"
+   ],
+   "target": "volitional ようとした (about to)"
+  },
+  {
+   "partner": "もう{食|た}べましたか？",
+   "cue": "Say: No, I was just about to eat.",
+   "answers": [
+    "いいえ、ちょうど{食|た}べようとしていたところです。",
+    "いいえ、これから{食|た}べようとしています。"
+   ],
+   "target": "volitional ようとしている (about to)"
+  },
+  {
+   "partner": "この{本|ほん}、{難|むずか}しいですよ。",
+   "cue": "Say: Even if it is difficult, I will read it.",
+   "answers": [
+    "たとえ{難|むずか}しいとしても、{読|よ}みます。",
+    "{難|むずか}しいとしても、{読|よ}みます。"
+   ],
+   "target": "assumption with としても"
+  },
+  {
+   "partner": "あの{人|ひと}は{医者|いしゃ}ですか？",
+   "cue": "Say: I don't know, but he works as a doctor.",
+   "answers": [
+    "わかりませんが、{医者|いしゃ}として{働|はたら}いています。",
+    "さあ、でも{医者|いしゃ}として{働|はたら}いています。"
+   ],
+   "target": "として (as a role)"
+  }
+ ],
+ "convo": {
+  "situation": "You are at a volunteer event. A colleague comes to talk to you. Use として, ようとする, or とする to explain your role, what you were about to do, and make an assumption.",
+  "partner_role": "colleague at the event",
+  "partner_plan": "Greet the learner and ask what they are doing there (to elicit として). Then ask if they have finished something (to elicit ようとしていた). Finally, ask about a plan, prompting an assumption with とする.",
+  "opener": "こんにちは。ここで{何|なに}をしていますか？",
+  "target": "として, ようとする, とする (assumption)"
+ },
+ "_review": {
+  "issues": [
+   "Listen item 2: Changed the question to 'In what role is that person famous?' and made the choices role-based nouns to avoid the ambiguous 'because he is a doctor' reading.",
+   "Pair 2: Changed 'その話は本当だとします。' to 'その話は本当だとしましょう。' to match the polite 'Let's assume' and sound more natural.",
+   "Pair 3: Replaced unnatural 'この肌はつるつるです/とします' with '肌がつるつるです/とします' and adjusted English to 'My skin...' to reflect normal Japanese usage.",
+   "Respond 3 and convo opener: Removed unnecessary contrastive は from 'ここでは何をしていますか' to 'ここで何をしていますか' for naturalness.",
+   "Respond 4: Replaced incomplete second answer '肌がつるつるとしました。' with '使ったら、肌がつるつるとしました。' so it fully matches the 'when I used it' cue.",
+   "Respond 8: Changed second answer to 'さあ、でも医者として働いています。' to include the 'but' from the cue and sound more connected.",
+   "Listen 5: Changed English gloss from 'Even assuming it is difficult' to 'Even if it is difficult' as a more natural equivalent of たとえ...としても."
+  ],
+  "problems": [],
+  "tokens": 33591,
+  "seconds": 262
+ }
+}

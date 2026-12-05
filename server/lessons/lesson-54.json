@@ -1,0 +1,293 @@
+{
+ "id": "lesson-54",
+ "number": 54,
+ "title": "Making and becoming with なる and する",
+ "part": "Part 4: Adding Spices and \"The Rest\"",
+ "url": "https://yoku.bi/Section2/Part4/Lesson54.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Use なる to say something becomes a state, and する to say someone makes something become that state. Pay attention to the adverbial form: に with nouns and な-adjectives, く with い-adjectives, and ようになる for becoming able to do something.",
+ "vocab": [
+  {
+   "ja": "{医者|いしゃ}",
+   "en": "doctor"
+  },
+  {
+   "ja": "{部屋|へや}",
+   "en": "room"
+  },
+  {
+   "ja": "{静|しず}か",
+   "en": "quiet"
+  },
+  {
+   "ja": "{音|おと}",
+   "en": "sound"
+  },
+  {
+   "ja": "{小|ちい}さい",
+   "en": "small"
+  },
+  {
+   "ja": "{日本語|にほんご}",
+   "en": "Japanese language"
+  },
+  {
+   "ja": "{上手|じょうず}",
+   "en": "skilled, good at"
+  },
+  {
+   "ja": "{納豆|なっとう}",
+   "en": "natto (fermented soybeans)"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{眠|ねむ}る",
+   "en": "to sleep"
+  },
+  {
+   "ja": "{美味|おい}しい",
+   "en": "tasty"
+  },
+  {
+   "ja": "{料理|りょうり}",
+   "en": "food, cooking"
+  },
+  {
+   "ja": "{元気|げんき}",
+   "en": "energetic, healthy"
+  },
+  {
+   "ja": "{娘|むすめ}",
+   "en": "daughter"
+  },
+  {
+   "ja": "{息子|むすこ}",
+   "en": "son"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{来年|らいねん}、{姉|あね}は{医者|いしゃ}になります。",
+   "en": "Next year, my older sister will become a doctor.",
+   "question": "What will happen next year?",
+   "choices": [
+    "My older sister will become a doctor.",
+    "My older sister is a doctor now.",
+    "I will make my older sister a doctor."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{部屋|へや}が{静|しず}かになりました。",
+   "en": "The room became quiet.",
+   "question": "What changed about the room?",
+   "choices": [
+    "It became quiet.",
+    "It was already quiet.",
+    "Someone left the room."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{外|そと}が{暗|くら}くなりました。",
+   "en": "It became dark outside.",
+   "question": "What is it like outside now?",
+   "choices": [
+    "Dark",
+    "Bright",
+    "Noisy"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{納豆|なっとう}が{食|た}べられるようになりました。",
+   "en": "I became able to eat natto.",
+   "question": "What changed about the speaker?",
+   "choices": [
+    "They can eat natto now.",
+    "They want to eat natto now.",
+    "They cannot eat natto now."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{音|おと}を{小|ちい}さくしました。",
+   "en": "I turned the volume down.",
+   "question": "What did the speaker do?",
+   "choices": [
+    "Turned the volume down.",
+    "Turned the volume up.",
+    "Listened to the sound."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{部屋|へや}を{静|しず}かにしました。",
+   "en": "I made the room quiet.",
+   "question": "What did the speaker do?",
+   "choices": [
+    "Made the room quiet.",
+    "The room became quiet by itself.",
+    "Went to a quiet room."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{元気|げんき}がなくなりました。",
+   "en": "I became dispirited.",
+   "question": "How does the speaker feel now?",
+   "choices": [
+    "Low energy",
+    "Energetic",
+    "Confused"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{娘|むすめ}を{医者|いしゃ}にしました。",
+   "en": "I made my daughter become a doctor.",
+   "question": "Who became a doctor?",
+   "choices": [
+    "The daughter",
+    "The speaker",
+    "The speaker's mother"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{彼|かれ}は{医者|いしゃ}になりました。",
+    "en": "He became a doctor."
+   },
+   "b": {
+    "ja": "{彼|かれ}を{医者|いしゃ}にしました。",
+    "en": "I made him a doctor."
+   },
+   "contrast": "intransitive なる (became) vs transitive する (made)"
+  },
+  {
+   "a": {
+    "ja": "{部屋|へや}が{静|しず}かになりました。",
+    "en": "The room became quiet."
+   },
+   "b": {
+    "ja": "{部屋|へや}を{静|しず}かにしました。",
+    "en": "I made the room quiet."
+   },
+   "contrast": "intransitive なる vs transitive する with a な-adjective"
+  },
+  {
+   "a": {
+    "ja": "{音|おと}が{小|ちい}さくなりました。",
+    "en": "The sound became quiet."
+   },
+   "b": {
+    "ja": "{音|おと}を{小|ちい}さくしました。",
+    "en": "I turned the volume down."
+   },
+   "contrast": "intransitive なる vs transitive する with an い-adjective"
+  },
+  {
+   "a": {
+    "ja": "{娘|むすめ}が{元気|げんき}になりました。",
+    "en": "My daughter became cheerful."
+   },
+   "b": {
+    "ja": "{娘|むすめ}を{元気|げんき}にしました。",
+    "en": "I cheered my daughter up."
+   },
+   "contrast": "intransitive なる (became) vs transitive する (made)"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "お{子|こ}さんは{最近|さいきん}、{何|なに}か{変|か}わりましたか？",
+   "cue": "Say your son became a doctor.",
+   "answers": [
+    "{息子|むすこ}が{医者|いしゃ}になりました。",
+    "{息子|むすこ}は{医者|いしゃ}になりました。"
+   ],
+   "target": "noun + になる"
+  },
+  {
+   "partner": "{日本語|にほんご}、とても{上手|じょうず}ですね。",
+   "cue": "Explain that your Japanese has become good.",
+   "answers": [
+    "{日本語|にほんご}が{上手|じょうず}になりました。"
+   ],
+   "target": "な-adjective + になる"
+  },
+  {
+   "partner": "{最近|さいきん}、{暖|あたた}かいですね。",
+   "cue": "Say it has gotten hot recently.",
+   "answers": [
+    "{最近|さいきん}、{暑|あつ}くなりました。"
+   ],
+   "target": "い-adjective + なる"
+  },
+  {
+   "partner": "{部屋|へや}がうるさかったですね。",
+   "cue": "Say you made the room quiet.",
+   "answers": [
+    "{部屋|へや}を{静|しず}かにしました。"
+   ],
+   "target": "な-adjective + する"
+  },
+  {
+   "partner": "{音|おと}が{大|おお}きいですよ。",
+   "cue": "Ask them to turn the sound down.",
+   "answers": [
+    "{音|おと}を{小|ちい}さくしてください。"
+   ],
+   "target": "い-adjective + する (request)"
+  },
+  {
+   "partner": "この{店|みせ}、{前|まえ}は{美味|おい}しかったのにね。",
+   "cue": "Say the food has become not tasty.",
+   "answers": [
+    "{料理|りょうり}が{美味|おい}しくなくなりました。"
+   ],
+   "target": "negative い-adjective + なる"
+  },
+  {
+   "partner": "{納豆|なっとう}、{食|た}べられますか？",
+   "cue": "Say you became able to eat natto.",
+   "answers": [
+    "{納豆|なっとう}が{食|た}べられるようになりました。"
+   ],
+   "target": "potential + ようになる"
+  },
+  {
+   "partner": "{最近|さいきん}、{寝不足|ねぶそく}ですか？",
+   "cue": "Say you became unable to sleep well.",
+   "answers": [
+    "{最近|さいきん}、よく{眠|ねむ}れなくなりました。"
+   ],
+   "target": "negative potential + なる"
+  }
+ ],
+ "convo": {
+  "situation": "You run into a former coworker at a coffee shop. They knew you were unwell last month, so they ask how you are now.",
+  "partner_role": "Former coworker",
+  "partner_plan": "Ask about the learner's health first, then about skills that may have changed (like Japanese or cooking), then about new habits or abilities (like eating natto or sleeping). React naturally and encourage the learner to use なりました, くなりました, and ようになりました.",
+  "opener": "お{久|ひさ}しぶりです。{元気|げんき}になりましたか？",
+  "target": "〜くなりました (i-adjective), 〜になりました (na-adjective/noun), 〜ようになりました (potential)"
+ },
+ "_review": {
+  "issues": [
+   "Respond item 1: the partner line asked about current activity/occupation, which made 'became a doctor' feel slightly off; changed it to 'お子さんは最近、何か変わりましたか？' so the learner can naturally answer with a change-of-state sentence.",
+   "Respond item 4: the partner line used present 'うるさいです', which conflicted with the past action 'made quiet'; changed to '部屋がうるさかったですね' to make the reply natural.",
+   "English glosses for '音が小さくなりました' and '音を小さくしました' were overly literal; changed to natural English 'became quiet' and 'turned the volume down'.",
+   "Respond item 8: the cue says 'unable to sleep well', but the answer lacked 'well'; added よく to match the cue."
+  ],
+  "problems": [],
+  "tokens": 44667,
+  "seconds": 431
+ }
+}

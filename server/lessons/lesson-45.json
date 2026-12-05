@@ -1,0 +1,298 @@
+{
+ "id": "lesson-45",
+ "number": 45,
+ "title": "Listing and repeating actions with 〜たり〜たり and ては",
+ "part": "Part 4: Adding Spices and \"The Rest\"",
+ "url": "https://yoku.bi/Section2/Part4/Lesson45.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Notice how 〜たり lists actions as examples rather than a fixed order, and how ては shows actions repeating back and forth. Practice using these forms in polite sentences to talk about weekends, habits, and changes.",
+ "vocab": [
+  {
+   "ja": "{週末|しゅうまつ}",
+   "en": "weekend"
+  },
+  {
+   "ja": "{買|か}い{物|もの}",
+   "en": "shopping"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{音楽|おんがく}",
+   "en": "music"
+  },
+  {
+   "ja": "{掃除|そうじ}",
+   "en": "cleaning"
+  },
+  {
+   "ja": "{料理|りょうり}",
+   "en": "cooking"
+  },
+  {
+   "ja": "{天気|てんき}",
+   "en": "weather"
+  },
+  {
+   "ja": "{暑|あつ}い",
+   "en": "hot (weather)"
+  },
+  {
+   "ja": "{寒|さむ}い",
+   "en": "cold (weather)"
+  },
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "{子供|こども}",
+   "en": "child"
+  },
+  {
+   "ja": "{走|はし}る",
+   "en": "to run"
+  },
+  {
+   "ja": "{止|と}まる",
+   "en": "to stop"
+  },
+  {
+   "ja": "{店|みせ}",
+   "en": "shop"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{週末|しゅうまつ}は{買|か}い{物|もの}をしたり、{映画|えいが}を{見|み}たりします。",
+   "en": "On weekends I do things like shopping and watching movies.",
+   "question": "What does the speaker mean?",
+   "choices": [
+    "They always shop first, then watch a movie",
+    "They do activities such as shopping and watching movies",
+    "They only go shopping"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{休|やす}みの{日|ひ}は{本|ほん}を{読|よ}んだり、{音楽|おんがく}を{聞|き}いたりします。",
+   "en": "On days off I do things like reading books and listening to music.",
+   "question": "Does the speaker do only these two things every day off?",
+   "choices": [
+    "Yes, only those two activities",
+    "No, these are examples of what they do",
+    "No, they never do either"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{昨日|きのう}は{掃除|そうじ}をしたり、{料理|りょうり}をしたりしました。",
+   "en": "Yesterday I did things like cleaning and cooking.",
+   "question": "What did the speaker do yesterday?",
+   "choices": [
+    "Only cleaning",
+    "Cleaning and cooking, and maybe other similar things",
+    "Only cooking"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{天気|てんき}は{暑|あつ}かったり{寒|さむ}かったりします。",
+   "en": "The weather is sometimes hot and sometimes cold.",
+   "question": "What is the weather like?",
+   "choices": [
+    "Always hot",
+    "Always cold",
+    "It alternates between hot and cold"
+   ],
+   "answer": 2
+  },
+  {
+   "ja": "{雨|あめ}が{降|ふ}ったりやんだりします。",
+   "en": "It rains on and off.",
+   "question": "What is the rain doing?",
+   "choices": [
+    "It rains nonstop",
+    "It rains, stops, then rains again",
+    "It never rains"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{彼女|かのじょ}は{笑|わら}ったり{泣|な}いたりします。",
+   "en": "She alternates between laughing and crying.",
+   "question": "What does the speaker mean?",
+   "choices": [
+    "She only laughs and cries",
+    "She alternates between laughing and crying",
+    "She never laughs or cries"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{子供|こども}は{走|はし}っては{止|と}まり、{止|と}まっては{走|はし}ります。",
+   "en": "The child alternates between running and stopping.",
+   "question": "What does the child do?",
+   "choices": [
+    "Runs once and then stops for good",
+    "Alternates between running and stopping",
+    "Only stops"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{彼|かれ}は{飲|の}んでは{笑|わら}い、{笑|わら}っては{飲|の}みます。",
+   "en": "He alternates between drinking and laughing.",
+   "question": "What is he doing?",
+   "choices": [
+    "Drinking once and laughing once",
+    "Repeatedly alternating between drinking and laughing",
+    "Only drinking"
+   ],
+   "answer": 1
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{昨日|きのう}は{掃除|そうじ}をして、{料理|りょうり}をしました。",
+    "en": "Yesterday I cleaned and then cooked."
+   },
+   "b": {
+    "ja": "{昨日|きのう}は{掃除|そうじ}をしたり、{料理|りょうり}をしたりしました。",
+    "en": "Yesterday I did things like cleaning and cooking."
+   },
+   "contrast": "て form shows a fixed order; たり lists examples without order"
+  },
+  {
+   "a": {
+    "ja": "{週末|しゅうまつ}は{映画|えいが}を{見|み}たりします。",
+    "en": "On weekends I watch movies, among other things."
+   },
+   "b": {
+    "ja": "{週末|しゅうまつ}は{映画|えいが}を{見|み}たりしていました。",
+    "en": "On weekends I used to watch movies, among other things."
+   },
+   "contrast": "non-past habit vs past habit"
+  },
+  {
+   "a": {
+    "ja": "{子供|こども}は{走|はし}って{止|と}まります。",
+    "en": "The child runs and stops."
+   },
+   "b": {
+    "ja": "{子供|こども}は{走|はし}っては{止|と}まり、{止|と}まっては{走|はし}ります。",
+    "en": "The child alternates between running and stopping."
+   },
+   "contrast": "one-time sequence vs repeated alternation with ては"
+  },
+  {
+   "a": {
+    "ja": "あの{店|みせ}は{高|たか}いです。",
+    "en": "That shop is expensive."
+   },
+   "b": {
+    "ja": "あの{店|みせ}は{高|たか}かったりします。",
+    "en": "That shop is sometimes expensive."
+   },
+   "contrast": "direct statement vs softened/occasional with single たり"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{週末|しゅうまつ}は{何|なに}をしますか？",
+   "cue": "Say you do things like shopping and watching movies on weekends.",
+   "answers": [
+    "{週末|しゅうまつ}は{買|か}い{物|もの}をしたり、{映画|えいが}を{見|み}たりします。"
+   ],
+   "target": "〜たり〜たりします"
+  },
+  {
+   "partner": "{休|やす}みの{日|ひ}は{何|なに}をしていますか？",
+   "cue": "Say on days off you do things like reading books and listening to music.",
+   "answers": [
+    "{休|やす}みの{日|ひ}は{本|ほん}を{読|よ}んだり、{音楽|おんがく}を{聞|き}いたりします。",
+    "{休|やす}みの{日|ひ}は{本|ほん}を{読|よ}んだり、{音楽|おんがく}を{聞|き}いたりしています。"
+   ],
+   "target": "〜たり〜たりします/しています"
+  },
+  {
+   "partner": "{昨日|きのう}は{何|なに}をしましたか？",
+   "cue": "Say yesterday you did things like cleaning and cooking.",
+   "answers": [
+    "{昨日|きのう}は{掃除|そうじ}をしたり、{料理|りょうり}をしたりしました。"
+   ],
+   "target": "past 〜たり〜たりしました"
+  },
+  {
+   "partner": "{子供|こども}の{頃|ころ}、{夏|なつ}は{何|なに}をしていましたか？",
+   "cue": "Say as a child in summer you used to do things like swimming in the sea and playing outside.",
+   "answers": [
+    "{海|うみ}で{泳|およ}いだり、{外|そと}で{遊|あそ}んだりしていました。"
+   ],
+   "target": "past habitual 〜たり〜たりしていました"
+  },
+  {
+   "partner": "{最近|さいきん}の{天気|てんき}はどうですか？",
+   "cue": "Say the weather alternates between hot and cold.",
+   "answers": [
+    "{天気|てんき}は{暑|あつ}かったり{寒|さむ}かったりします。",
+    "{暑|あつ}かったり{寒|さむ}かったりします。"
+   ],
+   "target": "alternation 〜たり〜たり"
+  },
+  {
+   "partner": "{雨|あめ}が{降|ふ}っていますか？",
+   "cue": "Say it rains on and off.",
+   "answers": [
+    "{雨|あめ}が{降|ふ}ったりやんだりしています。"
+   ],
+   "target": "alternation 降ったりやんだり"
+  },
+  {
+   "partner": "あの{子|こ}は{何|なに}をしていますか？",
+   "cue": "Say the child alternates between running and stopping.",
+   "answers": [
+    "{走|はし}っては{止|と}まり、{止|と}まっては{走|はし}っています。"
+   ],
+   "target": "ては repeated alternation"
+  },
+  {
+   "partner": "あの{店|みせ}は{高|たか}いですか？",
+   "cue": "Soften your answer: say it's sometimes expensive.",
+   "answers": [
+    "あの{店|みせ}は{高|たか}かったりします。",
+    "そうですね、あの{店|みせ}は{高|たか}かったりします。"
+   ],
+   "target": "single たり to soften"
+  }
+ ],
+ "convo": {
+  "situation": "You are chatting with a friendly coworker about how you spend your free time.",
+  "partner_role": "A friendly coworker",
+  "partner_plan": "Ask the learner about their weekends, days off, and childhood summers. Encourage them to list example activities with 〜たり〜たり. Then ask about the weather or a child's behavior to elicit alternating actions with 〜たり〜たり or ては. Keep your lines short and natural.",
+  "opener": "{週末|しゅうまつ}は{何|なに}をしますか？",
+  "target": "〜たり〜たりします / ては"
+ },
+ "_review": {
+  "issues": [
+   "Fixed 子供 markup in respond 4 partner line: {子|こ}ども -> {子供|こども}.",
+   "Changed pair 2 b to 見たりしていました so the past-habit meaning 'used to' is clear and correct.",
+   "Corrected listen 6 English and choices to reflect the natural alternating reading of 笑ったり泣いたり, not an odd 'does things like laughing and crying'.",
+   "Clarified listen 7 and listen 8 English to 'alternates...' so the ては repeated-alternation meaning is unambiguous.",
+   "Corrected pair 4 b English: 'kind of expensive sometimes' -> 'sometimes expensive' so it matches 高かったり.",
+   "Updated respond 8 cue to match corrected meaning of 高かったり (sometimes, not kind of).",
+   "Removed present-simple alternatives in respond 6 and 7 where the partner is asking about a current situation; kept the natural ています forms."
+  ],
+  "problems": [],
+  "tokens": 37743,
+  "seconds": 313
+ }
+}

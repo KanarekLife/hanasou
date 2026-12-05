@@ -1,0 +1,299 @@
+{
+ "id": "lesson-53",
+ "number": 53,
+ "title": "The causative form",
+ "part": "Part 4: Adding Spices and \"The Rest\"",
+ "url": "https://yoku.bi/Section2/Part4/Lesson53.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "This lesson is about the causative form 〜させる / 〜せる. Notice how it expresses both letting someone do something and making someone do something. Practice hearing who ends up doing the action, and use polite causative forms in everyday situations.",
+ "vocab": [
+  {
+   "ja": "{子供|こども}",
+   "en": "child"
+  },
+  {
+   "ja": "{学生|がくせい}",
+   "en": "student"
+  },
+  {
+   "ja": "{部長|ぶちょう}",
+   "en": "manager"
+  },
+  {
+   "ja": "{外|そと}",
+   "en": "outside"
+  },
+  {
+   "ja": "{遊|あそ}ぶ",
+   "en": "to play"
+  },
+  {
+   "ja": "{宿題|しゅくだい}",
+   "en": "homework"
+  },
+  {
+   "ja": "{薬|くすり}",
+   "en": "medicine"
+  },
+  {
+   "ja": "{飲|の}む",
+   "en": "to drink / take (medicine)"
+  },
+  {
+   "ja": "{寝|ね}る",
+   "en": "to sleep"
+  },
+  {
+   "ja": "{笑|わら}う",
+   "en": "to laugh"
+  },
+  {
+   "ja": "{働|はたら}く",
+   "en": "to work"
+  },
+  {
+   "ja": "テレビ",
+   "en": "TV"
+  },
+  {
+   "ja": "やめる",
+   "en": "to stop"
+  },
+  {
+   "ja": "{手伝|てつだ}う",
+   "en": "to help"
+  },
+  {
+   "ja": "{写真|しゃしん}",
+   "en": "photo"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{私|わたし}は{学生|がくせい}に{宿題|しゅくだい}をさせました。",
+   "en": "I made the students do their homework.",
+   "question": "Who did the homework?",
+   "choices": [
+    "I",
+    "The students",
+    "The manager"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{私|わたし}は{子供|こども}に{薬|くすり}を{飲|の}ませました。",
+   "en": "I made the child take medicine.",
+   "question": "Who took the medicine?",
+   "choices": [
+    "The child",
+    "I",
+    "The doctor"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{部長|ぶちょう}は{私|わたし}を{働|はたら}かせました。",
+   "en": "The manager made me work.",
+   "question": "Who worked?",
+   "choices": [
+    "The manager",
+    "I",
+    "The child"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{私|わたし}は{子供|こども}を{外|そと}で{遊|あそ}ばせます。",
+   "en": "I let the child play outside.",
+   "question": "Who plays outside?",
+   "choices": [
+    "I",
+    "The child",
+    "The manager"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "この{写真|しゃしん}は{私|わたし}を{笑|わら}わせました。",
+   "en": "This photo made me laugh.",
+   "question": "Who laughed?",
+   "choices": [
+    "The photo",
+    "I",
+    "A friend"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{私|わたし}は{子供|こども}にテレビをやめさせました。",
+   "en": "I made the child stop watching TV.",
+   "question": "Who stopped watching TV?",
+   "choices": [
+    "The child",
+    "I",
+    "The TV"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}は{子供|こども}を{寝|ね}させました。",
+   "en": "I put the child to sleep.",
+   "question": "Who slept?",
+   "choices": [
+    "I",
+    "The child",
+    "Nobody"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{部長|ぶちょう}は{私|わたし}に{手伝|てつだ}わせました。",
+   "en": "The manager made me help.",
+   "question": "Who helped?",
+   "choices": [
+    "The manager",
+    "I",
+    "The child"
+   ],
+   "answer": 1
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{子供|こども}が{外|そと}で{遊|あそ}びます。",
+    "en": "The child plays outside."
+   },
+   "b": {
+    "ja": "{私|わたし}は{子供|こども}を{外|そと}で{遊|あそ}ばせます。",
+    "en": "I let the child play outside."
+   },
+   "contrast": "causative vs non-causative"
+  },
+  {
+   "a": {
+    "ja": "{私|わたし}は{子供|こども}に{外|そと}で{遊|あそ}ばせます。",
+    "en": "I let the child play outside."
+   },
+   "b": {
+    "ja": "{私|わたし}は{子供|こども}を{外|そと}で{遊|あそ}ばせます。",
+    "en": "I make/let the child play outside."
+   },
+   "contrast": "causee particle に vs を"
+  },
+  {
+   "a": {
+    "ja": "{私|わたし}は{子供|こども}を{外|そと}で{遊|あそ}ばせます。",
+    "en": "I let the child play outside."
+   },
+   "b": {
+    "ja": "{私|わたし}は{子供|こども}を{外|そと}で{遊|あそ}ばせません。",
+    "en": "I don't let the child play outside."
+   },
+   "contrast": "causative affirmative vs negative"
+  },
+  {
+   "a": {
+    "ja": "{私|わたし}は{子供|こども}に{薬|くすり}を{飲|の}ませます。",
+    "en": "I make the child take medicine."
+   },
+   "b": {
+    "ja": "{私|わたし}は{子供|こども}に{薬|くすり}を{飲|の}ませました。",
+    "en": "I made the child take medicine."
+   },
+   "contrast": "non-past vs past causative"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{子供|こども}が{外|そと}で{遊|あそ}びたいそうです。",
+   "cue": "Say you'll let the child play outside.",
+   "answers": [
+    "{子供|こども}を{外|そと}で{遊|あそ}ばせます。",
+    "{子供|こども}に{外|そと}で{遊|あそ}ばせます。"
+   ],
+   "target": "causative: let someone play outside"
+  },
+  {
+   "partner": "{学生|がくせい}は{宿題|しゅくだい}をしません。",
+   "cue": "Say you'll make the students do their homework.",
+   "answers": [
+    "{学生|がくせい}に{宿題|しゅくだい}をさせます。"
+   ],
+   "target": "causative: make someone do homework"
+  },
+  {
+   "partner": "{子供|こども}は{薬|くすり}を{飲|の}みません。",
+   "cue": "Ask your colleague to make the child take the medicine.",
+   "answers": [
+    "{子供|こども}に{薬|くすり}を{飲|の}ませてください。"
+   ],
+   "target": "causative + てください: make someone take medicine"
+  },
+  {
+   "partner": "どうしましたか？",
+   "cue": "Ask them to let you sleep.",
+   "answers": [
+    "{寝|ね}させてください。"
+   ],
+   "target": "causative + てください: let me sleep"
+  },
+  {
+   "partner": "この{写真|しゃしん}、{面白|おもしろ}いですね。",
+   "cue": "Say this photo made you laugh.",
+   "answers": [
+    "この{写真|しゃしん}は{私|わたし}を{笑|わら}わせました。"
+   ],
+   "target": "causative past: made me laugh"
+  },
+  {
+   "partner": "{来週|らいしゅう}は{休|やす}みですか？",
+   "cue": "Say your manager will make you work next week.",
+   "answers": [
+    "いいえ、{部長|ぶちょう}は{私|わたし}を{働|はたら}かせます。",
+    "{部長|ぶちょう}は{私|わたし}を{働|はたら}かせます。"
+   ],
+   "target": "causative: make someone work"
+  },
+  {
+   "partner": "{子供|こども}がテレビを{見|み}ています。",
+   "cue": "Say you'll make the child stop watching TV.",
+   "answers": [
+    "{子供|こども}にテレビをやめさせます。"
+   ],
+   "target": "causative: make someone stop watching TV"
+  },
+  {
+   "partner": "{一人|ひとり}では{大変|たいへん}です。",
+   "cue": "Ask them to let you help.",
+   "answers": [
+    "{手伝|てつだ}わせてください。"
+   ],
+   "target": "causative + てください: let me help"
+  }
+ ],
+ "convo": {
+  "situation": "You are talking with a colleague about your child. Your child has been watching TV.",
+  "partner_role": "Friendly colleague",
+  "partner_plan": "Ask what the child is doing now; when the learner says the child is watching TV, ask if they will let the child continue or make them stop. Then ask what else the learner makes the child do, and react naturally.",
+  "opener": "お{子|こ}さんは{今|いま}、{何|なに}をしていますか？",
+  "target": "causative to say you'll make/let your child do something (e.g. テレビをやめさせます, {外|そと}で{遊|あそ}ばせます)"
+ },
+ "_review": {
+  "issues": [
+   "Changed listen questions 1 and 2 to past tense to match the English past causative sentences.",
+   "Corrected furigana and added the missing particle in respond item 6 partner line: 来週は休みですか。",
+   "Replaced respond item 8 partner line with 一人では大変です。 and fixed missing furigana so the answer 手伝わせてください is a natural response.",
+   "Changed respond items 2 and 3 partner lines from が to は for more natural topic marking.",
+   "Clarified English cues for respond items 3 and 8 to indicate asking the partner directly.",
+   "Marked unmarked kanji 私 with the reading わたし in listen, pairs, and respond sentences.",
+   "Changed おもしろい to 面白い with furigana in the respond partner line.",
+   "Replaced the causative-passive pair (outside this lesson's scope) with an affirmative vs negative causative pair so all pairs stay within covered grammar.",
+   "Ensured every kanji word has furigana markup and corrected no other naturalness, grammar, or exercise-logic problems."
+  ],
+  "problems": [],
+  "tokens": 76836,
+  "seconds": 782
+ }
+}

@@ -1,0 +1,295 @@
+{
+ "id": "lesson-55",
+ "number": 55,
+ "title": "Reflexes with 自分",
+ "part": "Part 4: Adding Spices and \"The Rest\"",
+ "url": "https://yoku.bi/Section2/Part4/Lesson55.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice using 自分 to mean 'one's own' (自分の + noun) and 'by oneself' (自分で). Pay attention to how it refers back to the subject, not the speaker. Also see the emphatic 自分自身.",
+ "vocab": [
+  {
+   "ja": "{自分|じぶん}",
+   "en": "oneself, own"
+  },
+  {
+   "ja": "{自身|じしん}",
+   "en": "self"
+  },
+  {
+   "ja": "{車|くるま}",
+   "en": "car"
+  },
+  {
+   "ja": "{部屋|へや}",
+   "en": "room"
+  },
+  {
+   "ja": "{宿題|しゅくだい}",
+   "en": "homework"
+  },
+  {
+   "ja": "{写真|しゃしん}",
+   "en": "photo"
+  },
+  {
+   "ja": "{作|つく}る",
+   "en": "to make"
+  },
+  {
+   "ja": "{信|しん}じる",
+   "en": "to believe"
+  },
+  {
+   "ja": "{意見|いけん}",
+   "en": "opinion"
+  },
+  {
+   "ja": "{犬|いぬ}",
+   "en": "dog"
+  },
+  {
+   "ja": "{洗|あら}う",
+   "en": "to wash"
+  },
+  {
+   "ja": "{話|はな}す",
+   "en": "to talk, speak"
+  },
+  {
+   "ja": "{遊|あそ}ぶ",
+   "en": "to play"
+  },
+  {
+   "ja": "{勉強|べんきょう}する",
+   "en": "to study"
+  },
+  {
+   "ja": "{見|み}せる",
+   "en": "to show"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{彼|かれ}は{自分|じぶん}の{車|くるま}を{洗|あら}いました。",
+   "en": "He washed his own car.",
+   "question": "Whose car did he wash?",
+   "choices": [
+    "his own car",
+    "my car",
+    "someone else's car"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}は{自分|じぶん}の{部屋|へや}で{勉強|べんきょう}しました。",
+   "en": "I studied in my own room.",
+   "question": "Where did I study?",
+   "choices": [
+    "in my own room",
+    "in a friend's room",
+    "in the library"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{田中|たなか}さんは{自分|じぶん}の{犬|いぬ}と{遊|あそ}びました。",
+   "en": "Tanaka-san played with his own dog.",
+   "question": "Whose dog did Tanaka-san play with?",
+   "choices": [
+    "his own dog",
+    "my dog",
+    "a neighbor's dog"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{彼女|かのじょ}は{自分|じぶん}の{写真|しゃしん}を{見|み}せました。",
+   "en": "She showed her own photo.",
+   "question": "Whose photo did she show?",
+   "choices": [
+    "her own photo",
+    "a stranger's photo",
+    "my photo"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}は{自分|じぶん}でケーキを{作|つく}りました。",
+   "en": "I made the cake by myself.",
+   "question": "How did I make the cake?",
+   "choices": [
+    "by myself",
+    "with help",
+    "bought it"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{彼|かれ}は{自分|じぶん}で{宿題|しゅくだい}をしました。",
+   "en": "He did his homework by himself.",
+   "question": "How did he do his homework?",
+   "choices": [
+    "by himself",
+    "with a tutor",
+    "copied from a friend"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{自分|じぶん}{自身|じしん}を{信|しん}じてください。",
+   "en": "Please believe in yourself.",
+   "question": "Who should you believe in?",
+   "choices": [
+    "yourself",
+    "others",
+    "the teacher"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{彼女|かのじょ}は{自分|じぶん}{自身|じしん}のことを{話|はな}しました。",
+   "en": "She talked about herself.",
+   "question": "Who did she talk about?",
+   "choices": [
+    "herself",
+    "me",
+    "someone else"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{彼|かれ}は{車|くるま}を{洗|あら}いました。",
+    "en": "He washed the car."
+   },
+   "b": {
+    "ja": "{彼|かれ}は{自分|じぶん}の{車|くるま}を{洗|あら}いました。",
+    "en": "He washed his own car."
+   },
+   "contrast": "without 自分の (could be any car) vs with 自分の (his own car)"
+  },
+  {
+   "a": {
+    "ja": "{私|わたし}は{部屋|へや}で{勉強|べんきょう}しました。",
+    "en": "I studied in the room."
+   },
+   "b": {
+    "ja": "{私|わたし}は{自分|じぶん}の{部屋|へや}で{勉強|べんきょう}しました。",
+    "en": "I studied in my own room."
+   },
+   "contrast": "location without possessive vs explicit own room"
+  },
+  {
+   "a": {
+    "ja": "{彼女|かのじょ}はケーキを{作|つく}りました。",
+    "en": "She made a cake."
+   },
+   "b": {
+    "ja": "{彼女|かのじょ}は{自分|じぶん}でケーキを{作|つく}りました。",
+    "en": "She made the cake by herself."
+   },
+   "contrast": "no indication of help vs by herself"
+  },
+  {
+   "a": {
+    "ja": "{自分|じぶん}を{信|しん}じます。",
+    "en": "I believe in myself."
+   },
+   "b": {
+    "ja": "{自分|じぶん}{自身|じしん}を{信|しん}じます。",
+    "en": "I believe in my own self."
+   },
+   "contrast": "reflexive 自分 vs emphatic 自分自身"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{誰|だれ}の{車|くるま}を{洗|あら}いましたか？",
+   "cue": "Say that you washed your own car.",
+   "answers": [
+    "{自分|じぶん}の{車|くるま}を{洗|あら}いました。",
+    "{私|わたし}は{自分|じぶん}の{車|くるま}を{洗|あら}いました。"
+   ],
+   "target": "自分の＋noun"
+  },
+  {
+   "partner": "どこで{勉強|べんきょう}しましたか？",
+   "cue": "Say you studied in your own room.",
+   "answers": [
+    "{自分|じぶん}の{部屋|へや}で{勉強|べんきょう}しました。",
+    "{私|わたし}は{自分|じぶん}の{部屋|へや}で{勉強|べんきょう}しました。"
+   ],
+   "target": "自分の＋noun"
+  },
+  {
+   "partner": "ケーキは{買|か}いましたか？",
+   "cue": "Say you made it yourself.",
+   "answers": [
+    "いいえ、{自分|じぶん}で{作|つく}りました。",
+    "いいえ、{自分|じぶん}でケーキを{作|つく}りました。"
+   ],
+   "target": "自分で"
+  },
+  {
+   "partner": "{宿題|しゅくだい}は{一人|ひとり}でしましたか？",
+   "cue": "Say yes, you did it by yourself.",
+   "answers": [
+    "はい、{自分|じぶん}でしました。",
+    "はい、{自分|じぶん}で{宿題|しゅくだい}をしました。"
+   ],
+   "target": "自分で"
+  },
+  {
+   "partner": "{田中|たなか}さんは{誰|だれ}の{写真|しゃしん}を{見|み}せましたか？",
+   "cue": "Say Tanaka-san showed his own photo.",
+   "answers": [
+    "{田中|たなか}さんは{自分|じぶん}の{写真|しゃしん}を{見|み}せました。",
+    "{自分|じぶん}の{写真|しゃしん}を{見|み}せました。"
+   ],
+   "target": "自分の＋noun"
+  },
+  {
+   "partner": "{何|なに}を{信|しん}じますか？",
+   "cue": "Say you believe in yourself.",
+   "answers": [
+    "{自分|じぶん}を{信|しん}じます。",
+    "{自分|じぶん}{自身|じしん}を{信|しん}じます。"
+   ],
+   "target": "自分（自身）を信じる"
+  },
+  {
+   "partner": "{彼|かれ}は{誰|だれ}のことを{話|はな}しましたか？",
+   "cue": "Say he talked about himself.",
+   "answers": [
+    "{彼|かれ}は{自分|じぶん}のことを{話|はな}しました。",
+    "{彼|かれ}は{自分|じぶん}{自身|じしん}のことを{話|はな}しました。"
+   ],
+   "target": "自分のこと／自分自身のこと"
+  },
+  {
+   "partner": "{犬|いぬ}と{遊|あそ}びましたか？",
+   "cue": "Say you played with your own dog.",
+   "answers": [
+    "はい、{自分|じぶん}の{犬|いぬ}と{遊|あそ}びました。",
+    "{私|わたし}は{自分|じぶん}の{犬|いぬ}と{遊|あそ}びました。"
+   ],
+   "target": "自分の＋noun"
+  }
+ ],
+ "convo": {
+  "situation": "You are chatting with a friendly colleague about your weekend.",
+  "partner_role": "A friendly colleague",
+  "partner_plan": "Ask about what you did over the weekend, and when you mention doing something, ask if you did it alone/yourself or with someone else, or ask whose things you used, so you can naturally use 自分. For example, ask about cooking, cleaning, studying, or taking photos.",
+  "opener": "{週末|しゅうまつ}は{何|なに}をしましたか？",
+  "target": "Use 自分 to say 'my own' or 'by myself' when describing your actions."
+ },
+ "_review": {
+  "issues": [],
+  "problems": [],
+  "tokens": 33338,
+  "seconds": 274
+ }
+}

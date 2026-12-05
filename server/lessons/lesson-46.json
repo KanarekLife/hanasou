@@ -1,0 +1,296 @@
+{
+ "id": "lesson-46",
+ "number": 46,
+ "title": "\"Just\" with だけ, のみ, ばかり, and しか",
+ "part": "Part 4: Adding Spices and \"The Rest\"",
+ "url": "https://yoku.bi/Section2/Part4/Lesson46.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice saying 'only' and 'nothing but' in different registers: だけ for a neutral limit, しか with a negative verb for exclusive focus, ばかり when everything is one thing or an action repeats, and のみ in formal/written contexts. Watch verb polarity: だけ・のみ use positive verbs, しか uses negative verbs.",
+ "vocab": [
+  {
+   "ja": "{私|わたし}",
+   "en": "I; me"
+  },
+  {
+   "ja": "{水|みず}",
+   "en": "water"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{今日|きょう}",
+   "en": "today"
+  },
+  {
+   "ja": "{昨日|きのう}",
+   "en": "yesterday"
+  },
+  {
+   "ja": "{勉強|べんきょう}",
+   "en": "study"
+  },
+  {
+   "ja": "{肉|にく}",
+   "en": "meat"
+  },
+  {
+   "ja": "{野菜|やさい}",
+   "en": "vegetables"
+  },
+  {
+   "ja": "{寝|ね}る",
+   "en": "to sleep"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{飲|の}む",
+   "en": "to drink"
+  },
+  {
+   "ja": "{買|か}う",
+   "en": "to buy"
+  },
+  {
+   "ja": "{行|い}く",
+   "en": "to go"
+  },
+  {
+   "ja": "{店|みせ}",
+   "en": "shop"
+  },
+  {
+   "ja": "{彼|かれ}",
+   "en": "he; him"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{私|わたし}だけ{行|い}きます。",
+   "en": "Only I will go.",
+   "question": "Who is going?",
+   "choices": [
+    "Everyone",
+    "Only me",
+    "Nobody"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{水|みず}だけ{飲|の}みます。",
+   "en": "I drink only water.",
+   "question": "What does the speaker drink?",
+   "choices": [
+    "Only water",
+    "Water and tea",
+    "Nothing"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{昨日|きのう}は{勉強|べんきょう}だけしました。",
+   "en": "Yesterday I only studied.",
+   "question": "What did the person do yesterday?",
+   "choices": [
+    "Only studied",
+    "Studied and worked",
+    "Did not study"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{彼|かれ}は{寝|ね}てばかりいます。",
+   "en": "He does nothing but sleep.",
+   "question": "How does he spend his time?",
+   "choices": [
+    "He only sleeps",
+    "He never sleeps",
+    "He sleeps a little"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{肉|にく}しか{食|た}べません。",
+   "en": "I eat only meat.",
+   "question": "What does the speaker eat?",
+   "choices": [
+    "Only meat",
+    "No meat",
+    "Meat and vegetables"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{店|みせ}には{本|ほん}しかありません。",
+   "en": "This shop has only books.",
+   "question": "What does this shop have?",
+   "choices": [
+    "Only books",
+    "No books",
+    "Books and clothes"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "ここには{水|みず}のみがあります。",
+   "en": "There is only water here.",
+   "question": "What is here?",
+   "choices": [
+    "Only water",
+    "Water and juice",
+    "Nothing"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{昨日|きのう}{買|か}ったのは{野菜|やさい}ばかりです。",
+   "en": "What I bought yesterday was only vegetables.",
+   "question": "What did the person buy yesterday?",
+   "choices": [
+    "Only vegetables",
+    "Only fruit",
+    "Vegetables and meat"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{私|わたし}だけ{行|い}きます。",
+    "en": "Only I will go."
+   },
+   "b": {
+    "ja": "{私|わたし}しか{行|い}きません。",
+    "en": "Only I will go."
+   },
+   "contrast": "だけ with a positive verb vs しか with a negative verb"
+  },
+  {
+   "a": {
+    "ja": "{肉|にく}ばかり{食|た}べます。",
+    "en": "I eat nothing but meat."
+   },
+   "b": {
+    "ja": "{肉|にく}だけ{食|た}べます。",
+    "en": "I eat only meat."
+   },
+   "contrast": "ばかり = all of it is meat; だけ = limited to meat"
+  },
+  {
+   "a": {
+    "ja": "{今日|きょう}は{勉強|べんきょう}のみです。",
+    "en": "Today is just study."
+   },
+   "b": {
+    "ja": "{今日|きょう}は{勉強|べんきょう}だけです。",
+    "en": "Today is just study."
+   },
+   "contrast": "のみ formal/written vs だけ spoken/neutral"
+  },
+  {
+   "a": {
+    "ja": "{私|わたし}しか{行|い}きません。",
+    "en": "Only I will go."
+   },
+   "b": {
+    "ja": "{私|わたし}だけしか{行|い}きません。",
+    "en": "No one but me will go."
+   },
+   "contrast": "しか vs だけしか (more emphatic)"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{誰|だれ}が{行|い}きますか。",
+   "cue": "Say that only you will go.",
+   "answers": [
+    "{私|わたし}だけ{行|い}きます。",
+    "{私|わたし}だけです。"
+   ],
+   "target": "だけ"
+  },
+  {
+   "partner": "{何|なに}を{飲|の}みますか。",
+   "cue": "Say that you drink only water.",
+   "answers": [
+    "{水|みず}だけ{飲|の}みます。",
+    "{水|みず}だけです。"
+   ],
+   "target": "だけ"
+  },
+  {
+   "partner": "{肉|にく}と{野菜|やさい}、どちらを{食|た}べますか。",
+   "cue": "Say that you eat only meat, using しか.",
+   "answers": [
+    "{肉|にく}しか{食|た}べません。"
+   ],
+   "target": "しか"
+  },
+  {
+   "partner": "この{店|みせ}には{何|なに}がありますか。",
+   "cue": "Say that this shop has only books, using しか.",
+   "answers": [
+    "{本|ほん}しかありません。"
+   ],
+   "target": "しか"
+  },
+  {
+   "partner": "{昨日|きのう}、{何|なに}をしましたか。",
+   "cue": "Say that yesterday you only studied.",
+   "answers": [
+    "{昨日|きのう}は{勉強|べんきょう}だけしました。",
+    "{昨日|きのう}は{勉強|べんきょう}だけでした。"
+   ],
+   "target": "だけ"
+  },
+  {
+   "partner": "{彼|かれ}は{毎日|まいにち}{何|なに}をしていますか。",
+   "cue": "Say that he does nothing but sleep.",
+   "answers": [
+    "{彼|かれ}は{寝|ね}てばかりいます。"
+   ],
+   "target": "てばかりいる"
+  },
+  {
+   "partner": "{今日|きょう}の{授業|じゅぎょう}はどうでしたか。",
+   "cue": "Say that it was all things you didn't understand (use ばかり).",
+   "answers": [
+    "{分|わ}からないことばかりでした。"
+   ],
+   "target": "ばかり (past)"
+  },
+  {
+   "partner": "ここには{何|なに}がありますか。",
+   "cue": "Say that there is only water, using のみ.",
+   "answers": [
+    "{水|みず}のみです。",
+    "{水|みず}のみがあります。"
+   ],
+   "target": "のみ"
+  }
+ ],
+ "convo": {
+  "situation": "You are at a cafe. You only want water, and you don't eat anything but vegetables.",
+  "partner_role": "Cafe waiter",
+  "partner_plan": "Take the order, offer meat or vegetable dishes, and ask if the customer wants anything else. This gives the learner natural chances to say things like '{水|みず}だけお{願|ねが}いします', '{野菜|やさい}しか{食|た}べません', and 'これだけです'.",
+  "opener": "{何|なに}にしますか。",
+  "target": "だけ and しか"
+ },
+ "_review": {
+  "issues": [
+   "Changed the unnatural English gloss 'Today is study only.' to 'Today is just study.' in the のみ/だけ pair.",
+   "Changed 'ここには水のみあります' to the more natural formal 'ここには水のみがあります' in listening, and updated the response alternative from '水のみあります' to '水のみがあります'.",
+   "Added common natural short alternatives: '私だけです', '水だけです', and '昨日は勉強だけでした' to the relevant respond items.",
+   "Marked the Japanese examples inside the convo partner_plan with furigana: '水だけお願いします' → '{水|みず}だけお{願|ねが}いします', '野菜しか食べません' → '{野菜|やさい}しか{食|た}べません'."
+  ],
+  "problems": [],
+  "tokens": 35289,
+  "seconds": 306
+ }
+}

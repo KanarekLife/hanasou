@@ -1,0 +1,297 @@
+{
+ "id": "lesson-29",
+ "number": 29,
+ "title": "Sentence ending particles with ね, な, よ, ぞ, ぜ, わ",
+ "part": "Part 3: Growing Our Sentences",
+ "url": "https://yoku.bi/Section2/Part3/Lesson29.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice the sentence-final particles ね, な, よ, ぞ, ぜ, and わ in short, natural statements. Notice when a speaker is seeking agreement (ね), sharing new information (よ), reacting to their own feeling (な), noticing something about themselves (わ), or making a casual assertion (ぞ / ぜ).",
+ "vocab": [
+  {
+   "ja": "{今日|きょう}",
+   "en": "today"
+  },
+  {
+   "ja": "{天気|てんき}",
+   "en": "weather"
+  },
+  {
+   "ja": "{暑|あつ}い",
+   "en": "hot"
+  },
+  {
+   "ja": "{美味|おい}しい",
+   "en": "delicious"
+  },
+  {
+   "ja": "いい",
+   "en": "good"
+  },
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "{誰|だれ}",
+   "en": "who"
+  },
+  {
+   "ja": "{行|い}く",
+   "en": "to go"
+  },
+  {
+   "ja": "{疲|つか}れる",
+   "en": "to get tired"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{面白|おもしろ}い",
+   "en": "interesting"
+  },
+  {
+   "ja": "{大変|たいへん}",
+   "en": "tough"
+  },
+  {
+   "ja": "{静|しず}か",
+   "en": "quiet"
+  },
+  {
+   "ja": "{料理|りょうり}",
+   "en": "food"
+  },
+  {
+   "ja": "{海|うみ}",
+   "en": "sea"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{今日|きょう}はいい{天気|てんき}ですね。",
+   "en": "It's nice weather today, isn't it?",
+   "question": "What is the speaker doing with ね?",
+   "choices": [
+    "Seeking the listener's agreement",
+    "Giving the listener new information",
+    "Talking only to themselves"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "このケーキ、{美味|おい}しいですよ。",
+   "en": "This cake is delicious, I'm telling you.",
+   "question": "What does the speaker assume about the listener?",
+   "choices": [
+    "The listener already knows it is delicious",
+    "The listener probably hasn't tried it",
+    "The listener dislikes sweets"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "いいなぁ。",
+   "en": "Ahh, that's nice.",
+   "question": "Who is the speaker mainly expressing this to?",
+   "choices": [
+    "The listener, expecting a reply",
+    "Themselves, as an emotional reaction",
+    "A shop clerk, to be polite"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "あ、{雨|あめ}だわ。",
+   "en": "Oh, it's raining, I just noticed.",
+   "question": "What does わ suggest here?",
+   "choices": [
+    "The speaker is asking for confirmation",
+    "The speaker just realized it is raining",
+    "The speaker is warning someone strongly"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{誰|だれ}もいないぞ。",
+   "en": "Hey, there's no one here.",
+   "question": "What is the speaker's tone?",
+   "choices": [
+    "Hesitant and unsure",
+    "Assertive, stating a fact",
+    "Polite and formal"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{行|い}くぞ！",
+   "en": "Here I go!",
+   "question": "Who is the speaker talking to?",
+   "choices": [
+    "A customer",
+    "Themselves, to get motivated",
+    "A teacher, formally"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "さっさと{行|い}こうぜ。",
+   "en": "Let's hurry up and go.",
+   "question": "What kind of suggestion is this?",
+   "choices": [
+    "A lighthearted, casual suggestion",
+    "A strong command",
+    "A polite request"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{今日|きょう}は{本当|ほんとう}に{疲|つか}れたわ。",
+   "en": "I'm really tired today, I just realized.",
+   "question": "What is the speaker doing?",
+   "choices": [
+    "Asking the listener to agree",
+    "Reflecting on their own feeling",
+    "Giving the listener new information"
+   ],
+   "answer": 1
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{今日|きょう}は{暑|あつ}いですね。",
+    "en": "It's hot today, isn't it?"
+   },
+   "b": {
+    "ja": "{今日|きょう}は{暑|あつ}いですよ。",
+    "en": "It's hot today, I'm telling you."
+   },
+   "contrast": "ね seeks agreement; よ shares the speaker's view as information."
+  },
+  {
+   "a": {
+    "ja": "いいなぁ。",
+    "en": "Ahh, that's nice."
+   },
+   "b": {
+    "ja": "いいわ。",
+    "en": "Oh, that's good, I just realized."
+   },
+   "contrast": "なぁ is an emotional self-directed reaction; わ is a calm self-realization."
+  },
+  {
+   "a": {
+    "ja": "{行|い}くぞ。",
+    "en": "Here I go! (assertive)"
+   },
+   "b": {
+    "ja": "{行|い}くぜ。",
+    "en": "Here I go! (lighthearted)"
+   },
+   "contrast": "ぞ is a blunt self-assertion; ぜ is lighter and more casual."
+  },
+  {
+   "a": {
+    "ja": "この{映画|えいが}、{面白|おもしろ}いわ。",
+    "en": "This movie is interesting, I just realized."
+   },
+   "b": {
+    "ja": "この{映画|えいが}、{面白|おもしろ}いよ。",
+    "en": "This movie is interesting, I'm telling you."
+   },
+   "contrast": "わ expresses self-realization; よ shares new information with the listener."
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{今日|きょう}は{本当|ほんとう}に{暑|あつ}いですね。",
+   "cue": "Agree that it is hot, using ね.",
+   "answers": [
+    "ええ、{本当|ほんとう}に{暑|あつ}いですね。",
+    "そうですね、{暑|あつ}いですね。"
+   ],
+   "target": "ね for agreement"
+  },
+  {
+   "partner": "このケーキ、{美味|おい}しいですか？",
+   "cue": "Tell them it's delicious because you've tried it and they haven't.",
+   "answers": [
+    "ええ、{美味|おい}しいですよ。",
+    "{美味|おい}しいですよ。"
+   ],
+   "target": "よ for sharing new information"
+  },
+  {
+   "partner": "{週末|しゅうまつ}、{海|うみ}に{行|い}くんです。",
+   "cue": "React by saying 'Ahh, that's nice' to yourself.",
+   "answers": [
+    "いいなぁ。",
+    "{海|うみ}か、いいなぁ。"
+   ],
+   "target": "なぁ for self-directed admiration"
+  },
+  {
+   "partner": "あ、{窓|まど}の{外|そと}、{見|み}てください。",
+   "cue": "Look outside and notice it is raining; say so with a self-realization.",
+   "answers": [
+    "あ、{雨|あめ}だわ。",
+    "あ、{雨|あめ}が{降|ふ}ってきたわ。"
+   ],
+   "target": "わ for self-realization"
+  },
+  {
+   "partner": "この{店|みせ}、{静|しず}かですね。",
+   "cue": "Tell them the food is also good, as new information.",
+   "answers": [
+    "{料理|りょうり}も{美味|おい}しいですよ。",
+    "ええ、{料理|りょうり}も{美味|おい}しいですよ。"
+   ],
+   "target": "よ for adding new information"
+  },
+  {
+   "partner": "{明日|あした}、テストがありますよ。",
+   "cue": "React with 'Ah, that's tough' as a self-directed feeling.",
+   "answers": [
+    "{大変|たいへん}だなぁ。",
+    "それは{大変|たいへん}だなぁ。"
+   ],
+   "target": "なぁ for self-directed sympathy"
+  },
+  {
+   "partner": "",
+   "cue": "You are about to leave the house; say to yourself 'Okay, I'm going!'",
+   "answers": [
+    "{行|い}くぞ！",
+    "よし、{行|い}くぞ！"
+   ],
+   "target": "ぞ for self-directed assertion"
+  },
+  {
+   "partner": "",
+   "cue": "Suggest to a close friend, 'Let's hurry up and go.'",
+   "answers": [
+    "さっさと{行|い}こうぜ。",
+    "{行|い}こうぜ。"
+   ],
+   "target": "ぜ for lighthearted suggestion"
+  }
+ ],
+ "convo": {
+  "situation": "You run into a colleague at a café on a nice day.",
+  "partner_role": "Colleague",
+  "partner_plan": "Make small talk about the weather, the café, and the learner's weekend. Pause after your lines so the learner can agree with ね or share something new with よ. If the learner only gives short yes/no answers, ask a follow-up like どうでしたか？ or そうなんですか？ to draw out a sentence-final particle.",
+  "opener": "{今日|きょう}はいい{天気|てんき}ですね。",
+  "target": "ね for agreement and よ for sharing new information"
+ },
+ "_review": {
+  "issues": [
+   "Changed the English glosses for よ from \"you know\" to \"I'm telling you\" in the listen and pair examples. \"You know\" can imply the listener already knows the information, which conflicts with よ's function of sharing new information."
+  ],
+  "problems": [],
+  "tokens": 39187,
+  "seconds": 371
+ }
+}

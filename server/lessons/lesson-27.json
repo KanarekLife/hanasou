@@ -1,0 +1,298 @@
+{
+ "id": "lesson-27",
+ "number": 27,
+ "title": "Saying \"if\" and \"when\" with the four conditionals",
+ "part": "Part 2: Getting Going",
+ "url": "https://yoku.bi/Section1/Part2/Lesson27.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice recognizing and producing the four conditionals たら, ば, と, and なら. Notice whether a sentence sounds like a one-time “when/as” event, a general “whenever” result, or a hypothetical “if” condition.",
+ "vocab": [
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "{降|ふ}る",
+   "en": "to fall (rain/snow)"
+  },
+  {
+   "ja": "{時間|じかん}",
+   "en": "time"
+  },
+  {
+   "ja": "ある",
+   "en": "to exist / to have (inanimate)"
+  },
+  {
+   "ja": "{行|い}く",
+   "en": "to go"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{お腹|おなか}",
+   "en": "stomach"
+  },
+  {
+   "ja": "{痛|いた}い",
+   "en": "painful, hurts"
+  },
+  {
+   "ja": "なる",
+   "en": "to become"
+  },
+  {
+   "ja": "{安|やす}い",
+   "en": "cheap"
+  },
+  {
+   "ja": "{買|か}う",
+   "en": "to buy"
+  },
+  {
+   "ja": "{電気|でんき}",
+   "en": "light/electricity"
+  },
+  {
+   "ja": "つける",
+   "en": "to turn on"
+  },
+  {
+   "ja": "{分|わ}かる",
+   "en": "to understand"
+  },
+  {
+   "ja": "{聞|き}く",
+   "en": "to ask / listen"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{雨|あめ}が{降|ふ}ったら、{行|い}きません。",
+   "en": "If it rains, I won't go.",
+   "question": "What will the speaker do if it rains?",
+   "choices": [
+    "Go",
+    "Not go",
+    "Sleep"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{時間|じかん}があれば、{行|い}きます。",
+   "en": "If I have time, I will go.",
+   "question": "When will the speaker go?",
+   "choices": [
+    "If they have time",
+    "If it rains",
+    "If they have money"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{食|た}べすぎると、{お腹|おなか}が{痛|いた}くなります。",
+   "en": "If you eat too much, your stomach will hurt.",
+   "question": "What happens if you eat too much?",
+   "choices": [
+    "Your stomach hurts",
+    "You get sleepy",
+    "You feel happy"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{行|い}くなら、{私|わたし}も{行|い}きます。",
+   "en": "If you're going, I'll go too.",
+   "question": "What does the speaker say they will do if the listener goes?",
+   "choices": [
+    "Also go",
+    "Stay home",
+    "Eat dinner"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{朝|あさ}{起|お}きたら、{雨|あめ}でした。",
+   "en": "When I woke up in the morning, it was raining.",
+   "question": "What was the weather when the speaker woke up?",
+   "choices": [
+    "Sunny",
+    "Rainy",
+    "Snowy"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{安|やす}ければ、{買|か}います。",
+   "en": "If it is cheap, I will buy it.",
+   "question": "What will the speaker do if the price is low?",
+   "choices": [
+    "Buy it",
+    "Not buy it",
+    "Borrow it"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{電気|でんき}をつけると、{部屋|へや}が{明|あか}るくなります。",
+   "en": "When you turn on the light, the room becomes bright.",
+   "question": "What happens after turning on the light?",
+   "choices": [
+    "The room gets dark",
+    "The room gets bright",
+    "The room gets quiet"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{分|わ}からないなら、{聞|き}いてください。",
+   "en": "If you don't understand, please ask.",
+   "question": "What should the listener do if they don't understand?",
+   "choices": [
+    "Give up",
+    "Ask",
+    "Go home"
+   ],
+   "answer": 1
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{雨|あめ}が{降|ふ}ったら、{行|い}きません。",
+    "en": "If it rains, I won't go."
+   },
+   "b": {
+    "ja": "{雨|あめ}が{降|ふ}れば、{行|い}きません。",
+    "en": "If it rains, I won't go."
+   },
+   "contrast": "たら vs ば (both can mark a simple hypothetical condition)"
+  },
+  {
+   "a": {
+    "ja": "{電気|でんき}をつけると、{部屋|へや}が{明|あか}るくなります。",
+    "en": "When you turn on the light, the room becomes bright."
+   },
+   "b": {
+    "ja": "{電気|でんき}をつけたら、{部屋|へや}が{明|あか}るくなります。",
+    "en": "When you turn on the light, the room will become bright."
+   },
+   "contrast": "と (general/natural consequence) vs たら (one-time or sequential when)"
+  },
+  {
+   "a": {
+    "ja": "{行|い}くなら、{私|わたし}も{行|い}きます。",
+    "en": "If you're going, I'll go too."
+   },
+   "b": {
+    "ja": "{行|い}ったら、{私|わたし}も{行|い}きます。",
+    "en": "If/when you go, I'll go too."
+   },
+   "contrast": "なら (assumed/planned condition) vs たら (sequential or one-time condition)"
+  },
+  {
+   "a": {
+    "ja": "{安|やす}ければ、{買|か}います。",
+    "en": "If it is cheap, I will buy it."
+   },
+   "b": {
+    "ja": "{安|やす}いなら、{買|か}います。",
+    "en": "If it is cheap, I will buy it."
+   },
+   "contrast": "ば vs なら (condition with an い adjective)"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{明日|あした}、{雨|あめ}が{降|ふ}るんです。",
+   "cue": "Tell your partner: if it rains, you won't go.",
+   "answers": [
+    "{雨|あめ}が{降|ふ}ったら、{行|い}きません。",
+    "{雨|あめ}が{降|ふ}れば、{行|い}きません。"
+   ],
+   "target": "たら / ば (hypothetical if)"
+  },
+  {
+   "partner": "{時間|じかん}がありますか？",
+   "cue": "Say if you have time, you will go.",
+   "answers": [
+    "{時間|じかん}があれば、{行|い}きます。",
+    "{時間|じかん}があるなら、{行|い}きます。"
+   ],
+   "target": "ば / なら"
+  },
+  {
+   "partner": "{最近|さいきん}、たくさん{食|た}べています。",
+   "cue": "Tell them: if they eat too much, their stomach will hurt.",
+   "answers": [
+    "{食|た}べすぎると、{お腹|おなか}が{痛|いた}くなりますよ。",
+    "{食|た}べすぎたら、{お腹|おなか}が{痛|いた}くなりますよ。"
+   ],
+   "target": "と / たら (general or one-time consequence)"
+  },
+  {
+   "partner": "{今度|こんど}、{映画|えいが}を{見|み}に{行|い}きます。",
+   "cue": "Say if they're going, you'll go too.",
+   "answers": [
+    "{行|い}くなら、{私|わたし}も{行|い}きます。",
+    "{行|い}ったら、{私|わたし}も{行|い}きます。"
+   ],
+   "target": "なら / たら"
+  },
+  {
+   "partner": "この{店|みせ}は{高|たか}いですか？",
+   "cue": "Tell them: if it is cheap, you will buy it.",
+   "answers": [
+    "{安|やす}ければ、{買|か}います。",
+    "{安|やす}いなら、{買|か}います。"
+   ],
+   "target": "ば / なら"
+  },
+  {
+   "partner": "{電気|でんき}をつけましょうか？",
+   "cue": "Tell them: when you turn on the light, the room becomes bright.",
+   "answers": [
+    "{電気|でんき}をつけると、{部屋|へや}が{明|あか}るくなります。",
+    "{電気|でんき}をつけたら、{部屋|へや}が{明|あか}るくなります。"
+   ],
+   "target": "と / たら"
+  },
+  {
+   "partner": "この{漢字|かんじ}が{分|わ}かりません。",
+   "cue": "Tell them: if they don't understand, they should ask.",
+   "answers": [
+    "{分|わ}からないなら、{聞|き}いてください。",
+    "{分|わ}からなかったら、{聞|き}いてください。"
+   ],
+   "target": "なら / たら"
+  },
+  {
+   "partner": "{今朝|けさ}はどうでしたか？",
+   "cue": "Say when you woke up this morning, it was raining.",
+   "answers": [
+    "{今朝|けさ}{起|お}きたら、{雨|あめ}でした。",
+    "{朝|あさ}{起|お}きたら、{雨|あめ}でした。"
+   ],
+   "target": "たら (when/as for a past one-time event)"
+  }
+ ],
+ "convo": {
+  "situation": "You and a colleague are making weekend plans. They invite you to see a movie and ask about your availability and the weather.",
+  "partner_role": "A colleague",
+  "partner_plan": "Ask whether the learner is free, mention the weather or ticket price, and follow up with questions that naturally invite conditional replies such as 'if it rains...', 'if I have time...', or 'if it's cheap...'. Keep turns short and polite.",
+  "opener": "{週末|しゅうまつ}、{映画|えいが}を{見|み}に{行|い}きませんか？",
+  "target": "Conditionals: たら, ば, なら, と"
+ },
+ "_review": {
+  "issues": [
+   "In respond item 4, changed the partner line from an invitation ('行きませんか？') to a statement ('行きます') so that the conditional reply 'If you're going, I'll go too' is a natural response.",
+   "Reworded the convo partner_plan to remove the 'when the room gets bright' example, which is unrelated to weekend movie plans."
+  ],
+  "problems": [],
+  "tokens": 42868,
+  "seconds": 373
+ }
+}

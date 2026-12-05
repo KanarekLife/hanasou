@@ -1,0 +1,292 @@
+{
+ "id": "lesson-25",
+ "number": 25,
+ "title": "Potential form and できる",
+ "part": "Part 2: Getting Going",
+ "url": "https://yoku.bi/Section1/Part2/Lesson25.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice saying what you can and cannot do with potential verb forms like 話せます and 食べられます, and with できます. Notice how が often marks the thing you can do.",
+ "vocab": [
+  {
+   "ja": "{日本語|にほんご}",
+   "en": "Japanese language"
+  },
+  {
+   "ja": "{話|はな}す",
+   "en": "to speak"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{魚|さかな}",
+   "en": "fish"
+  },
+  {
+   "ja": "{漢字|かんじ}",
+   "en": "kanji"
+  },
+  {
+   "ja": "{読|よ}む",
+   "en": "to read"
+  },
+  {
+   "ja": "{料理|りょうり}",
+   "en": "cooking"
+  },
+  {
+   "ja": "{写真|しゃしん}",
+   "en": "photo"
+  },
+  {
+   "ja": "{撮|と}る",
+   "en": "to take (a photo)"
+  },
+  {
+   "ja": "{朝|あさ}",
+   "en": "morning"
+  },
+  {
+   "ja": "{起|お}きる",
+   "en": "to wake up"
+  },
+  {
+   "ja": "{来|く}る",
+   "en": "to come"
+  },
+  {
+   "ja": "{車|くるま}",
+   "en": "car"
+  },
+  {
+   "ja": "{運転|うんてん}する",
+   "en": "to drive"
+  },
+  {
+   "ja": "できる",
+   "en": "to be able to do"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{私|わたし}は{日本語|にほんご}が{話|はな}せます。",
+   "en": "I can speak Japanese.",
+   "question": "What can the speaker do?",
+   "choices": [
+    "Speak Japanese",
+    "Write Japanese",
+    "Understand Japanese"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{魚|さかな}は{生|なま}で{食|た}べられますか。",
+   "en": "Can this fish be eaten raw?",
+   "question": "What is being asked?",
+   "choices": [
+    "Whether the fish can be eaten raw",
+    "Whether the fish is delicious raw",
+    "Whether the fish was eaten raw"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "あの{店|みせ}で{日本語|にほんご}が{使|つか}えます。",
+   "en": "At that store, you can use Japanese.",
+   "question": "What is possible at that store?",
+   "choices": [
+    "Using Japanese",
+    "Buying Japanese food",
+    "Meeting Japanese people"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "ここで{写真|しゃしん}が{撮|と}れますか。",
+   "en": "Can you take photos here?",
+   "question": "What does this question ask?",
+   "choices": [
+    "Whether photos can be taken here",
+    "Whether photos are sold here",
+    "Whether photos are beautiful here"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{漢字|かんじ}は{読|よ}めます。",
+   "en": "I can read this kanji.",
+   "question": "What can the speaker do?",
+   "choices": [
+    "Read this kanji",
+    "Write this kanji",
+    "Remember this kanji"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "あした{来|こ}られますか。",
+   "en": "Can you come tomorrow?",
+   "question": "What is being asked?",
+   "choices": [
+    "Whether the listener can come tomorrow",
+    "Whether the listener came yesterday",
+    "Whether the listener wants to come today"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{料理|りょうり}ができますか。",
+   "en": "Can you cook?",
+   "question": "What is being asked?",
+   "choices": [
+    "Whether the listener can cook",
+    "Whether the listener likes cooking",
+    "Whether the listener is cooking now"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{朝|あさ}は{早|はや}く{起|お}きられません。",
+   "en": "I cannot wake up early in the morning.",
+   "question": "What can't the speaker do?",
+   "choices": [
+    "Wake up early",
+    "Go to bed early",
+    "Eat breakfast"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{私|わたし}は{日本語|にほんご}を{話|はな}します。",
+    "en": "I speak Japanese."
+   },
+   "b": {
+    "ja": "{私|わたし}は{日本語|にほんご}が{話|はな}せます。",
+    "en": "I can speak Japanese."
+   },
+   "contrast": "non-potential vs potential (can do)"
+  },
+  {
+   "a": {
+    "ja": "{私|わたし}はこの{魚|さかな}を{食|た}べます。",
+    "en": "I eat this fish."
+   },
+   "b": {
+    "ja": "{私|わたし}はこの{魚|さかな}が{食|た}べられます。",
+    "en": "I can eat this fish."
+   },
+   "contrast": "non-potential vs potential (can do)"
+  },
+  {
+   "a": {
+    "ja": "{漢字|かんじ}を{読|よ}みます。",
+    "en": "I read kanji."
+   },
+   "b": {
+    "ja": "{漢字|かんじ}が{読|よ}めます。",
+    "en": "I can read kanji."
+   },
+   "contrast": "non-potential vs potential (can do)"
+  },
+  {
+   "a": {
+    "ja": "{車|くるま}を{運転|うんてん}します。",
+    "en": "I drive a car."
+   },
+   "b": {
+    "ja": "{車|くるま}の{運転|うんてん}ができます。",
+    "en": "I can drive a car."
+   },
+   "contrast": "する vs できる (can do)"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{日本語|にほんご}が{話|はな}せますか。",
+   "cue": "Say yes, you can speak a little.",
+   "answers": [
+    "はい、{少|すこ}し{話|はな}せます。"
+   ],
+   "target": "potential form (話せます)"
+  },
+  {
+   "partner": "あした{来|こ}られますか。",
+   "cue": "Say no, you cannot come tomorrow.",
+   "answers": [
+    "いいえ、あしたは{来|こ}られません。"
+   ],
+   "target": "potential negative (来られません)"
+  },
+  {
+   "partner": "この{漢字|かんじ}が{読|よ}めますか。",
+   "cue": "Say yes, you can read it.",
+   "answers": [
+    "はい、{読|よ}めます。"
+   ],
+   "target": "potential form (読めます)"
+  },
+  {
+   "partner": "{料理|りょうり}ができますか。",
+   "cue": "Say you can cook a little.",
+   "answers": [
+    "はい、{少|すこ}しできます。"
+   ],
+   "target": "できる"
+  },
+  {
+   "partner": "ここで{写真|しゃしん}が{撮|と}れますか。",
+   "cue": "You are the staff: say yes, photos can be taken here.",
+   "answers": [
+    "はい、ここで{写真|しゃしん}が{撮|と}れます。",
+    "はい、{撮|と}れます。"
+   ],
+   "target": "potential form (撮れます)"
+  },
+  {
+   "partner": "この{魚|さかな}、{生|なま}で{食|た}べられますか。",
+   "cue": "You are the shop staff: say yes, you can eat it raw.",
+   "answers": [
+    "はい、{生|なま}で{食|た}べられます。"
+   ],
+   "target": "potential form (食べられます)"
+  },
+  {
+   "partner": "{朝|あさ}、{早|はや}く{起|お}きられますか。",
+   "cue": "Say no, you cannot wake up early.",
+   "answers": [
+    "いいえ、{朝|あさ}は{早|はや}く{起|お}きられません。",
+    "いいえ、{起|お}きられません。"
+   ],
+   "target": "potential negative (起きられません)"
+  },
+  {
+   "partner": "{車|くるま}の{運転|うんてん}ができますか。",
+   "cue": "Say yes, you can drive.",
+   "answers": [
+    "はい、{運転|うんてん}ができます。",
+    "はい、できます。"
+   ],
+   "target": "できる"
+  }
+ ],
+ "convo": {
+  "situation": "You are chatting with a Japanese classmate about what you can and cannot do.",
+  "partner_role": "Japanese classmate",
+  "partner_plan": "Start by asking if you can speak Japanese. Then ask about other abilities (reading kanji, cooking, driving, coming to a weekend party). React naturally and ask a follow-up question when the learner says they can or cannot do something.",
+  "opener": "{日本語|にほんご}が{話|はな}せますか。",
+  "target": "potential form and できる"
+ },
+ "_review": {
+  "issues": [
+   "In pair 2, the Japanese was missing the speaker and could be read as the passive \"this fish can be eaten.\" Added 私は to both the non-potential and potential sentences so the English \"I eat/can eat this fish\" is matched clearly."
+  ],
+  "problems": [],
+  "tokens": 32598,
+  "seconds": 282
+ }
+}

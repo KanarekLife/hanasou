@@ -1,0 +1,300 @@
+{
+ "id": "lesson-24",
+ "number": 24,
+ "title": "Passive form and transitive pairs",
+ "part": "Part 2: Getting Going",
+ "url": "https://yoku.bi/Section1/Part2/Lesson24.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "This lesson is about expressing actions from the receiver's side with passive verbs, and noticing the difference between transitive verbs (someone does something) and intransitive verbs (something happens on its own).",
+ "vocab": [
+  {
+   "ja": "{魚|さかな}",
+   "en": "fish"
+  },
+  {
+   "ja": "{猫|ねこ}",
+   "en": "cat"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{私|わたし}",
+   "en": "I; me"
+  },
+  {
+   "ja": "{先生|せんせい}",
+   "en": "teacher"
+  },
+  {
+   "ja": "{褒|ほ}める",
+   "en": "to praise"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "たくさん",
+   "en": "many; a lot"
+  },
+  {
+   "ja": "{人|ひと}",
+   "en": "person"
+  },
+  {
+   "ja": "{読|よ}む",
+   "en": "to read"
+  },
+  {
+   "ja": "ドア",
+   "en": "door"
+  },
+  {
+   "ja": "{開|あ}ける",
+   "en": "to open (something)"
+  },
+  {
+   "ja": "{開|あ}く",
+   "en": "to open (by itself)"
+  },
+  {
+   "ja": "{誰|だれ}",
+   "en": "who"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{魚|さかな}が{猫|ねこ}に{食|た}べられました。",
+   "en": "The fish was eaten by the cat.",
+   "question": "Who ate the fish?",
+   "choices": [
+    "The fish",
+    "The cat",
+    "The speaker"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{私|わたし}は{先生|せんせい}に{褒|ほ}められました。",
+   "en": "I was praised by the teacher.",
+   "question": "Who praised me?",
+   "choices": [
+    "I",
+    "The teacher",
+    "My mother"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "この{本|ほん}はたくさんの{人|ひと}に{読|よ}まれています。",
+   "en": "This book is read by many people.",
+   "question": "What is happening to this book?",
+   "choices": [
+    "Many people are reading it",
+    "One person is reading it",
+    "Nobody is reading it"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}がドアを{開|あ}けました。",
+   "en": "I opened the door.",
+   "question": "Who opened the door?",
+   "choices": [
+    "I",
+    "The door",
+    "Someone else"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}の{本|ほん}が{先生|せんせい}に{読|よ}まれました。",
+   "en": "My book was read by the teacher.",
+   "question": "Who read the book?",
+   "choices": [
+    "I",
+    "The teacher",
+    "My mother"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "ドアが{開|あ}きました。",
+   "en": "The door opened.",
+   "question": "Does the sentence say who opened the door?",
+   "choices": [
+    "Yes, the speaker opened it",
+    "No, it doesn't say",
+    "Yes, the teacher opened it"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "これは{先生|せんせい}に{褒|ほ}められた{本|ほん}です。",
+   "en": "This is a book that was praised by the teacher.",
+   "question": "What happened to this book?",
+   "choices": [
+    "The teacher praised it",
+    "I wrote it",
+    "The cat ate it"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "ドアが{誰|だれ}かに{開|あ}けられました。",
+   "en": "The door was opened by someone.",
+   "question": "What happened to the door?",
+   "choices": [
+    "Someone opened it",
+    "It opened by itself",
+    "I closed it"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{猫|ねこ}が{魚|さかな}を{食|た}べました。",
+    "en": "The cat ate the fish."
+   },
+   "b": {
+    "ja": "{魚|さかな}が{猫|ねこ}に{食|た}べられました。",
+    "en": "The fish was eaten by the cat."
+   },
+   "contrast": "active vs passive voice"
+  },
+  {
+   "a": {
+    "ja": "{先生|せんせい}が{私|わたし}を{褒|ほ}めました。",
+    "en": "The teacher praised me."
+   },
+   "b": {
+    "ja": "{私|わたし}が{先生|せんせい}に{褒|ほ}められました。",
+    "en": "I was praised by the teacher."
+   },
+   "contrast": "active vs passive voice"
+  },
+  {
+   "a": {
+    "ja": "{私|わたし}がドアを{開|あ}けました。",
+    "en": "I opened the door."
+   },
+   "b": {
+    "ja": "ドアが{開|あ}きました。",
+    "en": "The door opened."
+   },
+   "contrast": "transitive vs intransitive"
+  },
+  {
+   "a": {
+    "ja": "ドアが{開|あ}きました。",
+    "en": "The door opened."
+   },
+   "b": {
+    "ja": "ドアが{誰|だれ}かに{開|あ}けられました。",
+    "en": "The door was opened by someone."
+   },
+   "contrast": "intransitive vs passive (no agent vs explicit agent)"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{魚|さかな}がありません。どうしたんですか？",
+   "cue": "Say: The fish was eaten by the cat.",
+   "answers": [
+    "{魚|さかな}が{猫|ねこ}に{食|た}べられました。",
+    "{魚|さかな}は{猫|ねこ}に{食|た}べられました。",
+    "{猫|ねこ}に{食|た}べられました。"
+   ],
+   "target": "passive past polite"
+  },
+  {
+   "partner": "{先生|せんせい}が{褒|ほ}めていましたよ。",
+   "cue": "Say: I was praised by the teacher.",
+   "answers": [
+    "{先生|せんせい}に{褒|ほ}められました。",
+    "{私|わたし}は{先生|せんせい}に{褒|ほ}められました。"
+   ],
+   "target": "passive past polite"
+  },
+  {
+   "partner": "この{本|ほん}、たくさんの{人|ひと}が{読|よ}んでいますか？",
+   "cue": "Say: This book is read by many people.",
+   "answers": [
+    "この{本|ほん}はたくさんの{人|ひと}に{読|よ}まれています。",
+    "はい、この{本|ほん}はたくさんの{人|ひと}に{読|よ}まれています。",
+    "たくさんの{人|ひと}に{読|よ}まれています。"
+   ],
+   "target": "passive ongoing polite"
+  },
+  {
+   "partner": "{誰|だれ}がドアを{開|あ}けましたか？",
+   "cue": "Say: The door opened (by itself).",
+   "answers": [
+    "ドアが{開|あ}きました。"
+   ],
+   "target": "intransitive past polite"
+  },
+  {
+   "partner": "あれ、ドアが{開|あ}きましたね。",
+   "cue": "Say: I opened the door.",
+   "answers": [
+    "{私|わたし}がドアを{開|あ}けました。",
+    "ドアを{開|あ}けました。"
+   ],
+   "target": "transitive past polite"
+  },
+  {
+   "partner": "この{本|ほん}、いいですか？",
+   "cue": "Say: This book was praised by the teacher.",
+   "answers": [
+    "この{本|ほん}は{先生|せんせい}に{褒|ほ}められました。",
+    "{先生|せんせい}に{褒|ほ}められました。"
+   ],
+   "target": "passive past polite"
+  },
+  {
+   "partner": "ドアが{開|あ}いています。{誰|だれ}かが{開|あ}けたんですか？",
+   "cue": "Say: The door was opened by someone.",
+   "answers": [
+    "ドアが{誰|だれ}かに{開|あ}けられました。",
+    "ええ、ドアが{誰|だれ}かに{開|あ}けられました。",
+    "{誰|だれ}かに{開|あ}けられました。"
+   ],
+   "target": "passive past polite"
+  },
+  {
+   "partner": "この{本|ほん}、{誰|だれ}が{読|よ}みましたか？",
+   "cue": "Say: This book was read by the teacher.",
+   "answers": [
+    "この{本|ほん}は{先生|せんせい}に{読|よ}まれました。",
+    "{先生|せんせい}に{読|よ}まれました。"
+   ],
+   "target": "passive past polite"
+  }
+ ],
+ "convo": {
+  "situation": "You are talking with a colleague during a break. Tell them what happened with the fish, the book, and the door.",
+  "partner_role": "A friendly colleague",
+  "partner_plan": "Ask about the fish first, then the book, then the door. If the learner uses an active sentence, ask a short follow-up like 'それで、魚は？' to guide them toward the passive or intransitive form. Keep responses short and polite.",
+  "opener": "{今日|きょう}は{何|なに}かありましたか？",
+  "target": "passive verbs and transitive/intransitive pairs"
+ },
+ "_review": {
+  "issues": [
+   "Changed listen question 5 choice 'My teacher' to 'The teacher' to match the English gloss and Japanese (no possessive).",
+   "Made respond item 7 partner line more natural by changing '誰かが開けましたか？' to '誰かが開けたんですか？' (use of explanatory ん for seeking explanation).",
+   "Added natural alternative answers using topic particle は for respond items 1 and 2.",
+   "Fixed all furigana markup to use {kanji|kana} format with the kanji and reading inside braces separated by a pipe.",
+   "Added common natural alternative answers in the respond section, such as omitting repeated topics and adding はい for yes/no questions.",
+   "No changes to grammar, vocabulary, or exercise logic were needed; all sentences were already natural and polite."
+  ],
+  "problems": [],
+  "tokens": 64824,
+  "seconds": 583
+ }
+}

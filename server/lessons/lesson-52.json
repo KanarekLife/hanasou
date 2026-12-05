@@ -1,0 +1,298 @@
+{
+ "id": "lesson-52",
+ "number": 52,
+ "title": "More questions with っけ, かな, かい, だい, じゃない, and じゃん",
+ "part": "Part 4: Adding Spices and \"The Rest\"",
+ "url": "https://yoku.bi/Section2/Part4/Lesson52.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice the casual question endings っけ (trying to recall), かな (wondering), かい and だい (friendly direct questions), and じゃない/じゃん (seeking confirmation). Notice how each ending changes the nuance of a question.",
+ "vocab": [
+  {
+   "ja": "{明日|あした}",
+   "en": "tomorrow"
+  },
+  {
+   "ja": "{休み|やすみ}",
+   "en": "day off, rest"
+  },
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{面白い|おもしろい}",
+   "en": "interesting"
+  },
+  {
+   "ja": "{美味しい|おいしい}",
+   "en": "delicious"
+  },
+  {
+   "ja": "{鍵|かぎ}",
+   "en": "key"
+  },
+  {
+   "ja": "{置く|おく}",
+   "en": "to put"
+  },
+  {
+   "ja": "{買う|かう}",
+   "en": "to buy"
+  },
+  {
+   "ja": "{帰る|かえる}",
+   "en": "to go home"
+  },
+  {
+   "ja": "{大丈夫|だいじょうぶ}",
+   "en": "okay"
+  },
+  {
+   "ja": "{何|なに}",
+   "en": "what"
+  },
+  {
+   "ja": "{店|みせ}",
+   "en": "shop"
+  },
+  {
+   "ja": "{何曜日|なんようび}",
+   "en": "what day of the week"
+  },
+  {
+   "ja": "ケーキ",
+   "en": "cake"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "あれ、{鍵|かぎ}はどこに{置|お}いたっけ？",
+   "en": "Huh, where did I put the keys again?",
+   "question": "What is the speaker doing?",
+   "choices": [
+    "Trying to remember where they put the keys",
+    "Asking someone else to move the keys",
+    "Saying they know exactly where the keys are"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{明日|あした}は{雨|あめ}が{降|ふ}るかな。",
+   "en": "I wonder if it will rain tomorrow.",
+   "question": "How does the speaker feel about tomorrow's weather?",
+   "choices": [
+    "They are sure it will rain",
+    "They are unsure whether it will rain",
+    "They are telling someone it won't rain"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "この{映画|えいが}、{面白|おもしろ}いじゃない？",
+   "en": "This movie is interesting, isn't it?",
+   "question": "What does the speaker want?",
+   "choices": [
+    "To get agreement or an opinion from the listener",
+    "To say the movie is not interesting",
+    "To ask where the movie is showing"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "おい、{大丈夫|だいじょうぶ}かい？",
+   "en": "Hey, are you okay?",
+   "question": "What kind of question is this?",
+   "choices": [
+    "A polite question to a customer",
+    "A friendly yes/no question",
+    "A command to stop doing something"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{何|なに}を{買|か}うんだい？",
+   "en": "What are you going to buy?",
+   "question": "What does the speaker expect?",
+   "choices": [
+    "No answer because it's rhetorical",
+    "A clear answer about what they will buy",
+    "An apology from the listener"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "あの{店|みせ}のケーキ、{美味|おい}しいじゃん。",
+   "en": "That shop's cake is delicious, isn't it.",
+   "question": "What is the speaker doing?",
+   "choices": [
+    "Saying the cake is not delicious",
+    "Casually confirming that the cake is delicious",
+    "Asking where the cake was bought"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{今日|きょう}は{何曜日|なんようび}だっけ？",
+   "en": "What day of the week is it again?",
+   "question": "Why is the speaker asking this?",
+   "choices": [
+    "They forgot and want to recall",
+    "They are making a polite request",
+    "They are ordering someone to tell them"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "そろそろ{帰|かえ}ろうかな。",
+   "en": "I wonder if I should go home soon.",
+   "question": "What is the speaker considering?",
+   "choices": [
+    "Going home soon",
+    "Staying out all night",
+    "Making someone else go home"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{明日|あした}は{休|やす}みだっけ？",
+    "en": "Is tomorrow a day off again?"
+   },
+   "b": {
+    "ja": "{明日|あした}は{休|やす}みかな？",
+    "en": "I wonder if tomorrow is a day off."
+   },
+   "contrast": "recalling forgotten info vs wondering"
+  },
+  {
+   "a": {
+    "ja": "このケーキ、{美味|おい}しいじゃない？",
+    "en": "This cake is delicious, isn't it?"
+   },
+   "b": {
+    "ja": "このケーキ、{美味|おい}しいじゃん。",
+    "en": "This cake is delicious, isn't it."
+   },
+   "contrast": "confirmation with じゃない vs more casual じゃん"
+  },
+  {
+   "a": {
+    "ja": "{明日|あした}は{雨|あめ}かい？",
+    "en": "Will it rain tomorrow? (friendly yes/no)"
+   },
+   "b": {
+    "ja": "{明日|あした}は{雨|あめ}？",
+    "en": "Will it rain tomorrow? (plain)"
+   },
+   "contrast": "friendly question vs plain rising intonation"
+  },
+  {
+   "a": {
+    "ja": "それは{何|なん}だい？",
+    "en": "What is that? (friendly direct)"
+   },
+   "b": {
+    "ja": "それは{何|なん}だっけ？",
+    "en": "What was that again? (self-recall)"
+   },
+   "contrast": "direct question to someone vs self-recall"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{明日|あした}、{何|なに}かある？",
+   "cue": "You vaguely remember tomorrow is a day off; say 'Is tomorrow a day off?' using っけ",
+   "answers": [
+    "{明日|あした}は{休|やす}みだっけ？"
+   ],
+   "target": "っけ"
+  },
+  {
+   "partner": "これ、{美味|おい}しいよ。",
+   "cue": "Agree casually using じゃん: 'It's delicious, isn't it.'",
+   "answers": [
+    "{美味|おい}しいじゃん！",
+    "これ、{美味|おい}しいじゃん！"
+   ],
+   "target": "じゃん"
+  },
+  {
+   "partner": "{明日|あした}は{雨|あめ}だよ。",
+   "cue": "You are unsure and say 'I wonder if it will rain tomorrow.'",
+   "answers": [
+    "{明日|あした}は{雨|あめ}かな？",
+    "{明日|あした}、{雨|あめ}が{降|ふ}るかな？"
+   ],
+   "target": "かな"
+  },
+  {
+   "partner": "いてて…",
+   "cue": "You hear this and ask in a friendly yes/no way 'Are you okay?'",
+   "answers": [
+    "{大丈夫|だいじょうぶ}かい？"
+   ],
+   "target": "かい"
+  },
+  {
+   "partner": "これから{買い物|かいもの}に{行|い}くよ。",
+   "cue": "Ask your friend in a friendly direct way 'What are you going to buy?'",
+   "answers": [
+    "{何|なに}を{買|か}うんだい？"
+   ],
+   "target": "だい"
+  },
+  {
+   "partner": "この{映画|えいが}、{面白|おもしろ}いね。",
+   "cue": "You found it interesting and want to check if the other person agrees, using じゃない",
+   "answers": [
+    "{面白|おもしろ}いじゃない？",
+    "この{映画|えいが}、{面白|おもしろ}いじゃない？"
+   ],
+   "target": "じゃない"
+  },
+  {
+   "partner": "{鍵|かぎ}、あった？",
+   "cue": "You haven't found them and ask yourself 'Where did I put the keys again?'",
+   "answers": [
+    "{鍵|かぎ}はどこに{置|お}いたっけ？",
+    "どこに{置|お}いたっけ？"
+   ],
+   "target": "っけ"
+  },
+  {
+   "partner": "もう{帰|かえ}る？",
+   "cue": "You are considering it and say 'Shall I go home soon?' using かな with volitional form",
+   "answers": [
+    "そろそろ{帰|かえ}ろうかな？",
+    "{帰|かえ}ろうかな？"
+   ],
+   "target": "かな (volitional + かな)"
+  }
+ ],
+ "convo": {
+  "situation": "You and a friend are trying to remember tomorrow's movie time and whether to leave early.",
+  "partner_role": "friend",
+  "partner_plan": "Ask about tomorrow's schedule in casual Japanese; when your friend is unsure, encourage them to use っけ for forgotten details and かな for wondering about leaving.",
+  "opener": "{明日|あした}の{映画|えいが}、{何時|なんじ}だっけ？",
+  "target": "っけ for recalling, かな for wondering"
+ },
+ "_review": {
+  "issues": [
+   "Removed unnatural あなた from listen item 'あなたは何を買うんだい？' to '何を買うんだい？' because the pronoun is unnecessary and stiff in casual だい questions.",
+   "Corrected furigana for 何 before だ in pair 4 from なに to なん: 'それは何だい？' and 'それは何だっけ？'",
+   "Changed pair 3b from '明日は雨か。' to '明日は雨？' because plain か can sound blunt or self-directed in casual yes/no questions; contrast updated to friendly かい vs plain rising intonation.",
+   "Changed respond 5 partner line from '何を買うかまだわからない。' to 'これから買い物に行くよ。' so the learner's question '何を買うんだい？' is a natural follow-up.",
+   "Changed respond 6 partner line from 'この映画、面白かった？' to 'この映画、面白いね。' so the present-tense じゃない reply matches naturally."
+  ],
+  "problems": [],
+  "tokens": 34397,
+  "seconds": 316
+ }
+}

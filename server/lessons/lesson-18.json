@@ -1,0 +1,302 @@
+{
+ "id": "lesson-18",
+ "number": 18,
+ "title": "Existence with いる and ある plus である",
+ "part": "Part 1: Getting Started",
+ "url": "https://yoku.bi/Section1/Part1/Lesson18.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Notice when to use いる for people and animals versus ある for things and places. Also practice the formal copula である, especially in relative clauses and its negative ではない.",
+ "vocab": [
+  {
+   "ja": "{家|いえ}",
+   "en": "house/home"
+  },
+  {
+   "ja": "{犬|いぬ}",
+   "en": "dog"
+  },
+  {
+   "ja": "{店|みせ}",
+   "en": "shop/store"
+  },
+  {
+   "ja": "{机|つくえ}",
+   "en": "desk"
+  },
+  {
+   "ja": "{上|うえ}",
+   "en": "top/on"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{財布|さいふ}",
+   "en": "wallet"
+  },
+  {
+   "ja": "{私|わたし}",
+   "en": "I/me"
+  },
+  {
+   "ja": "{猫|ねこ}",
+   "en": "cat"
+  },
+  {
+   "ja": "{先生|せんせい}",
+   "en": "teacher"
+  },
+  {
+   "ja": "{人|ひと}",
+   "en": "person"
+  },
+  {
+   "ja": "{公園|こうえん}",
+   "en": "park"
+  },
+  {
+   "ja": "{子供|こども}",
+   "en": "child"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{彼|かれ}",
+   "en": "he/him"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{家|いえ}に{犬|いぬ}がいます。",
+   "en": "There is a dog in the house.",
+   "question": "Is the dog a person/animal, or is it a non-living thing?",
+   "choices": [
+    "A person/animal",
+    "A non-living thing",
+    "A place"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "あそこに{店|みせ}があります。",
+   "en": "There is a shop over there.",
+   "question": "Is the shop treated as a living being or as a non-living thing in this sentence?",
+   "choices": [
+    "Non-living thing",
+    "Living being",
+    "A plant"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{机|つくえ}の{上|うえ}に{本|ほん}があります。",
+   "en": "There is a book on the desk.",
+   "question": "Where is the book?",
+   "choices": [
+    "On the desk",
+    "Under the desk",
+    "In the desk"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{財布|さいふ}がありません。",
+   "en": "There is no wallet.",
+   "question": "Is there a wallet?",
+   "choices": [
+    "No, there isn't one.",
+    "Yes, there is one.",
+    "It is a wallet."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}には{猫|ねこ}がいます。",
+   "en": "I have a cat.",
+   "question": "What does the speaker have?",
+   "choices": [
+    "A cat",
+    "A dog",
+    "A house"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{先生|せんせい}である{人|ひと}がいます。",
+   "en": "There is a person who is a teacher.",
+   "question": "What is the person's role?",
+   "choices": [
+    "A teacher",
+    "A student",
+    "A friend"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "これは{本|ほん}ではありません。",
+   "en": "This is not a book.",
+   "question": "What is being said about the object?",
+   "choices": [
+    "It is not a book.",
+    "It is a book.",
+    "It was a book."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{公園|こうえん}に{子供|こども}がいました。",
+   "en": "There was a child in the park.",
+   "question": "Is this sentence about the past or the present?",
+   "choices": [
+    "The past",
+    "The present",
+    "The future"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{家|いえ}に{猫|ねこ}がいます。",
+    "en": "There is a cat in the house."
+   },
+   "b": {
+    "ja": "{家|いえ}に{猫|ねこ}がいません。",
+    "en": "There is no cat in the house."
+   },
+   "contrast": "positive vs negative existence"
+  },
+  {
+   "a": {
+    "ja": "あそこに{店|みせ}があります。",
+    "en": "There is a shop over there."
+   },
+   "b": {
+    "ja": "あそこに{店|みせ}がありました。",
+    "en": "There was a shop over there."
+   },
+   "contrast": "non-past vs past existence"
+  },
+  {
+   "a": {
+    "ja": "あそこに{先生|せんせい}である{人|ひと}がいます。",
+    "en": "There is a person who is a teacher over there."
+   },
+   "b": {
+    "ja": "あそこに{先生|せんせい}ではない{人|ひと}がいます。",
+    "en": "There is a person who is not a teacher over there."
+   },
+   "contrast": "affirmative vs negative copula である/ではない"
+  },
+  {
+   "a": {
+    "ja": "あそこに{犬|いぬ}がいます。",
+    "en": "There is a dog over there."
+   },
+   "b": {
+    "ja": "あそこに{本|ほん}があります。",
+    "en": "There is a book over there."
+   },
+   "contrast": "いる for animate vs ある for inanimate"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "すみません、あそこに{店|みせ}がありますか？",
+   "cue": "Say yes, there is a shop over there.",
+   "answers": [
+    "はい、あそこに{店|みせ}があります。",
+    "はい、あります。"
+   ],
+   "target": "あります for non-living existence"
+  },
+  {
+   "partner": "{家|いえ}に{猫|ねこ}がいますか？",
+   "cue": "Say yes, there is a cat.",
+   "answers": [
+    "はい、{猫|ねこ}がいます。",
+    "はい、います。",
+    "はい、{家|いえ}に{猫|ねこ}がいます。"
+   ],
+   "target": "います for living existence"
+  },
+  {
+   "partner": "{財布|さいふ}がありますか？",
+   "cue": "Say you don't have a wallet.",
+   "answers": [
+    "いいえ、{財布|さいふ}がありません。",
+    "いいえ、ありません。"
+   ],
+   "target": "ありません negative existence"
+  },
+  {
+   "partner": "{公園|こうえん}に{子供|こども}がいますか？",
+   "cue": "Say there is no child in the park.",
+   "answers": [
+    "いいえ、{公園|こうえん}に{子供|こども}がいません。",
+    "いいえ、いません。"
+   ],
+   "target": "いません negative existence of animate"
+  },
+  {
+   "partner": "さっき、ここに{本|ほん}がありましたか？",
+   "cue": "Say yes, there was a book here.",
+   "answers": [
+    "はい、ここに{本|ほん}がありました。",
+    "はい、ありました。"
+   ],
+   "target": "ありました past existence"
+  },
+  {
+   "partner": "あそこに{犬|いぬ}がいましたか？",
+   "cue": "Say yes, there was a dog over there.",
+   "answers": [
+    "はい、あそこに{犬|いぬ}がいました。",
+    "はい、いました。"
+   ],
+   "target": "いました past existence of animate"
+  },
+  {
+   "partner": "{先生|せんせい}はどの{人|ひと}ですか？",
+   "cue": "Say the person who is a teacher is that person over there.",
+   "answers": [
+    "{先生|せんせい}である{人|ひと}はあの{人|ひと}です。"
+   ],
+   "target": "である in relative clause"
+  },
+  {
+   "partner": "これは{本|ほん}ですか？",
+   "cue": "Say this is not a book.",
+   "answers": [
+    "いいえ、これは{本|ほん}ではありません。",
+    "いいえ、これは{本|ほん}ではないです。"
+   ],
+   "target": "ではありません/ではない negative copula"
+  }
+ ],
+ "convo": {
+  "situation": "You are at a colleague's home. They ask about pets and things in your room.",
+  "partner_role": "colleague",
+  "partner_plan": "Ask the learner whether they have pets or certain items. Follow up naturally about what is in the room or missing, giving chances to use います, あります, いません, and ありません.",
+  "opener": "{家|いえ}に{犬|いぬ}がいますか？",
+  "target": "existence with います/あります and negatives いません/ありません"
+ },
+ "_review": {
+  "issues": [
+   "Fixed pair 3: '彼は先生である人です' was redundant and stiff; changed to natural existential relative clauses 'あそこに先生である人がいます' and 'あそこに先生ではない人がいます'.",
+   "Replaced pair 4: the original だった friend sentence was off-focus and unnatural; replaced with a core animate/inanimate contrast 'あそこに犬がいます' vs 'あそこに本があります'.",
+   "Fixed respond 7: the original 'あの人は先生である人です' answer was unnatural as a response to 'どんな人ですか'; changed to a natural identification exchange '先生はどの人ですか' → '先生である人はあの人です'.",
+   "Adjusted listen 4 question and choices to match the gloss 'There is no wallet' more directly.",
+   "Adjusted listen 8 question to clearly test past vs present tense.",
+   "Added common natural short alternatives to respond answers and added いいえ where a negative reply would normally include it."
+  ],
+  "problems": [],
+  "tokens": 45693,
+  "seconds": 411
+ }
+}

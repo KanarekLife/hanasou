@@ -1,0 +1,308 @@
+{
+ "id": "lesson-63",
+ "number": 63,
+ "title": "A bit more: Some extra particles and auxiliaries",
+ "part": "Part 4: Adding Spices and \"The Rest\"",
+ "url": "https://yoku.bi/Section2/Part4/Lesson63.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice the final small particles and auxiliaries: なり and やら for listing options, こそ / さえ / すら for emphasis, ずつ for 'each', きり for 'only/ever since', and がる / がち for visible signs and tendencies. Notice how they attach to nouns, verb stems, and full statements.",
+ "vocab": [
+  {
+   "ja": "なり",
+   "en": "or something like (listing options)"
+  },
+  {
+   "ja": "きり",
+   "en": "only; ever since"
+  },
+  {
+   "ja": "やら",
+   "en": "and such; things like"
+  },
+  {
+   "ja": "こそ",
+   "en": "precisely, for sure"
+  },
+  {
+   "ja": "さえ",
+   "en": "even; as long as"
+  },
+  {
+   "ja": "すら",
+   "en": "even"
+  },
+  {
+   "ja": "ずつ",
+   "en": "each, at a time"
+  },
+  {
+   "ja": "がる",
+   "en": "show signs of feeling"
+  },
+  {
+   "ja": "がち",
+   "en": "tend to"
+  },
+  {
+   "ja": "{先生|せんせい}",
+   "en": "teacher"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{子供|こども}",
+   "en": "child"
+  },
+  {
+   "ja": "{電車|でんしゃ}",
+   "en": "train"
+  },
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "{名前|なまえ}",
+   "en": "name"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{先生|せんせい}なり{友達|ともだち}なりに{相談|そうだん}してください。",
+   "en": "Please consult a teacher or a friend, for example.",
+   "question": "What should the listener do when they need advice?",
+   "choices": [
+    "Ask only a teacher",
+    "Ask a teacher or a friend, for example",
+    "Do not ask anyone"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{二人|ふたり}きりで{話|はな}したいです。",
+   "en": "I want to talk with just the two of us.",
+   "question": "How many people does the speaker want to talk with?",
+   "choices": [
+    "Only the two of them",
+    "A large group",
+    "Alone"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{今日|きょう}は{雨|あめ}やら{風|かぜ}やらで{大変|たいへん}です。",
+   "en": "Today is tough with rain, wind, and such.",
+   "question": "What is today's weather like?",
+   "choices": [
+    "Just rain",
+    "Rain, wind, and other unpleasant things",
+    "Sunny and calm"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{今日|きょう}こそ{勉強|べんきょう}します。",
+   "en": "Today is the day I will study for sure.",
+   "question": "How does the speaker feel about studying today?",
+   "choices": [
+    "They might not study",
+    "They will definitely study today",
+    "They never study"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{子供|こども}でさえ{知|し}っています。",
+   "en": "Even children know it.",
+   "question": "Who knows this?",
+   "choices": [
+    "Only adults",
+    "Even children",
+    "Nobody"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{一人|ひとり}に{一|ひと}つずつあげます。",
+   "en": "I'll give one to each person.",
+   "question": "How many does each person get?",
+   "choices": [
+    "One",
+    "Two",
+    "None"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{子供|こども}が{怖|こわ}がっています。",
+   "en": "The child looks scared.",
+   "question": "How does the child seem?",
+   "choices": [
+    "Happy",
+    "Scared",
+    "Bored"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{雨|あめ}の{日|ひ}は{電車|でんしゃ}が{遅|おく}れがちです。",
+   "en": "On rainy days, trains tend to be late.",
+   "question": "Are trains often late on rainy days?",
+   "choices": [
+    "Yes, they tend to be late",
+    "No, they are always on time",
+    "They never run"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{二人|ふたり}きりで{話|はな}します。",
+    "en": "We will talk just the two of us."
+   },
+   "b": {
+    "ja": "{二人|ふたり}で{話|はな}します。",
+    "en": "We will talk together."
+   },
+   "contrast": "きり adds the meaning 'only/just'."
+  },
+  {
+   "a": {
+    "ja": "{少|すこ}しずつ{食|た}べます。",
+    "en": "I eat little by little."
+   },
+   "b": {
+    "ja": "{少|すこ}し{食|た}べます。",
+    "en": "I eat a little."
+   },
+   "contrast": "ずつ shows a steady pace: 'little by little' vs just 'a little'."
+  },
+  {
+   "a": {
+    "ja": "{子供|こども}でさえ{知|し}っています。",
+    "en": "Even children know it."
+   },
+   "b": {
+    "ja": "{子供|こども}は{知|し}っています。",
+    "en": "Children know it."
+   },
+   "contrast": "さえ adds 'even', making it emphatic."
+  },
+  {
+   "a": {
+    "ja": "{雨|あめ}の{日|ひ}は{電車|でんしゃ}が{遅|おく}れがちです。",
+    "en": "On rainy days, trains tend to be late."
+   },
+   "b": {
+    "ja": "{雨|あめ}の{日|ひ}は{電車|でんしゃ}が{遅|おく}れます。",
+    "en": "On rainy days, trains are late."
+   },
+   "contrast": "がち adds 'tend to', showing a pattern, not just a fact."
+  }
+ ],
+ "respond": [
+  {
+   "partner": "だれに{相談|そうだん}したらいいですか。",
+   "cue": "Tell them to consult a teacher or a friend, for example (use なり).",
+   "answers": [
+    "{先生|せんせい}なり{友達|ともだち}なりに{相談|そうだん}してください。",
+    "{先生|せんせい}なり{友達|ともだち}なりに{相談|そうだん}するといいですよ。",
+    "{先生|せんせい}なり{友達|ともだち}なりに{相談|そうだん}したらどうですか。"
+   ],
+   "target": "なり (listing examples)"
+  },
+  {
+   "partner": "みんなで{話|はな}しますか。",
+   "cue": "Say you want to talk just the two of you (use きり).",
+   "answers": [
+    "{二人|ふたり}きりで{話|はな}したいです。",
+    "いえ、{二人|ふたり}きりで{話|はな}したいです。",
+    "{二人|ふたり}きりで{話|はな}しませんか。"
+   ],
+   "target": "きり (only)"
+  },
+  {
+   "partner": "{雨|あめ}の{日|ひ}は{電車|でんしゃ}がよく{遅|おく}れますか。",
+   "cue": "Say trains tend to be late on rainy days (use がち).",
+   "answers": [
+    "{雨|あめ}の{日|ひ}は{電車|でんしゃ}が{遅|おく}れがちです。",
+    "ええ、{雨|あめ}の{日|ひ}は{電車|でんしゃ}が{遅|おく}れがちです。",
+    "{雨|あめ}の{日|ひ}は{電車|でんしゃ}が{遅|おく}れがちですよ。"
+   ],
+   "target": "がち (tendency)"
+  },
+  {
+   "partner": "あの{子|こ}はどうしたんですか。",
+   "cue": "Say the child looks scared (use がる).",
+   "answers": [
+    "あの{子|こ}は{怖|こわ}がっています。",
+    "あの{子|こ}、{怖|こわ}がっています。",
+    "{怖|こわ}がっています。"
+   ],
+   "target": "がる (visible signs)"
+  },
+  {
+   "partner": "{今日|きょう}は{勉強|べんきょう}しますか。",
+   "cue": "Say you will definitely study today (use こそ).",
+   "answers": [
+    "{今日|きょう}こそ{勉強|べんきょう}します。",
+    "ええ、{今日|きょう}こそ{勉強|べんきょう}します。",
+    "{今日|きょう}こそ{勉強|べんきょう}しますよ。"
+   ],
+   "target": "こそ (emphasis)"
+  },
+  {
+   "partner": "この{問題|もんだい}、だれが{知|し}っていますか。",
+   "cue": "Say even children know it (use さえ).",
+   "answers": [
+    "{子供|こども}でさえ{知|し}っています。",
+    "ええ、{子供|こども}でさえ{知|し}っています。",
+    "{子供|こども}でさえ{知|し}っていますよ。"
+   ],
+   "target": "さえ (even)"
+  },
+  {
+   "partner": "{名前|なまえ}を{言|い}えますか。",
+   "cue": "Say you couldn't even say your name (use すら).",
+   "answers": [
+    "{名前|なまえ}すら{言|い}えませんでした。",
+    "いいえ、{名前|なまえ}すら{言|い}えませんでした。",
+    "{名前|なまえ}すら{言|い}えなかったです。"
+   ],
+   "target": "すら (even)"
+  },
+  {
+   "partner": "プレゼントはどう{配|くば}りますか。",
+   "cue": "Say give one to each person (use ずつ).",
+   "answers": [
+    "{一人|ひとり}に{一|ひと}つずつあげます。",
+    "{一人|ひとり}に{一|ひと}つずつ{配|くば}ります。",
+    "{一人|ひとり}に{一|ひと}つずつです。"
+   ],
+   "target": "ずつ (each)"
+  }
+ ],
+ "convo": {
+  "situation": "You and a classmate are making a study plan for today. Your classmate is a bit worried that you won't focus.",
+  "partner_role": "A classmate",
+  "partner_plan": "Ask if the learner is really going to study today; when they answer, ask about difficult parts and how to divide the work. Give natural chances to say 今日こそ, 難しいところでさえ, and 一人ずつ / 少しずつ.",
+  "opener": "{今日|きょう}は{本当|ほんとう}に{勉強|べんきょう}するんですか。",
+  "target": "Use こそ for emphasis, さえ for 'even', and ずつ for 'each/at a time'."
+ },
+ "_review": {
+  "issues": [
+   "Changed the respond exercise for がる from generic 子供が怖がっています to あの子は怖がっています to match the partner's reference and sound more natural.",
+   "Added common natural alternative answers to each respond exercise so learners see more than one correct way to respond.",
+   "Made the conversation opener more natural by using explanatory んですか instead of the stiffer ますか.",
+   "Improved the English gloss in pair 1b from 'as a pair' to 'together' for clarity."
+  ],
+  "problems": [],
+  "tokens": 35282,
+  "seconds": 285
+ }
+}

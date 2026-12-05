@@ -1,0 +1,293 @@
+{
+ "id": "lesson-60",
+ "number": 60,
+ "title": "Expectation with わけ, はず, べき, ものだ, and かもしれない",
+ "part": "Part 4: Adding Spices and \"The Rest\"",
+ "url": "https://yoku.bi/Section2/Part4/Lesson60.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice expressing expectation, logical conclusions, and possibility. Notice how はず, べき, ものだ, and わけ each carry a different shade of “should” or “reason,” while かもしれません marks a possibility.",
+ "vocab": [
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "{降|ふ}る",
+   "en": "to fall (rain)"
+  },
+  {
+   "ja": "{彼|かれ}",
+   "en": "he"
+  },
+  {
+   "ja": "{着|つ}く",
+   "en": "to arrive"
+  },
+  {
+   "ja": "{約束|やくそく}",
+   "en": "promise"
+  },
+  {
+   "ja": "{忘|わす}れる",
+   "en": "to forget"
+  },
+  {
+   "ja": "{子供|こども}",
+   "en": "child"
+  },
+  {
+   "ja": "{早|はや}い",
+   "en": "early"
+  },
+  {
+   "ja": "{寝|ね}る",
+   "en": "to sleep"
+  },
+  {
+   "ja": "{電車|でんしゃ}",
+   "en": "train"
+  },
+  {
+   "ja": "{遅|おく}れる",
+   "en": "to be late"
+  },
+  {
+   "ja": "{会議|かいぎ}",
+   "en": "meeting"
+  },
+  {
+   "ja": "{休|やす}む",
+   "en": "to rest / take a day off"
+  },
+  {
+   "ja": "{大切|たいせつ}な",
+   "en": "important"
+  },
+  {
+   "ja": "{聞|き}く",
+   "en": "to ask / to listen"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "まだ{雨|あめ}が{降|ふ}るかもしれません。",
+   "en": "It might still rain.",
+   "question": "What is the speaker saying about rain?",
+   "choices": [
+    "It will definitely rain",
+    "It might rain",
+    "It won't rain"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{彼|かれ}はもう{家|いえ}に{着|つ}いたはずです。",
+   "en": "He should have arrived home already.",
+   "question": "How does the speaker feel about his arrival?",
+   "choices": [
+    "They saw him arrive",
+    "They expect it based on reasoning",
+    "They think it is impossible"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{彼|かれ}がそんなことをするわけがありません。",
+   "en": "There is no way he would do such a thing.",
+   "question": "What does the speaker think about the claim that he did it?",
+   "choices": [
+    "It is likely true",
+    "It is completely impossible",
+    "It is possible but unlikely"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{行|い}きたくないわけじゃありません。でも、{今日|きょう}は{忙|いそが}しいです。",
+   "en": "It's not that I don't want to go. But I'm busy today.",
+   "question": "What does the speaker mean about going?",
+   "choices": [
+    "They don't want to go",
+    "They might want to go",
+    "They are not saying they don't want to go"
+   ],
+   "answer": 2
+  },
+  {
+   "ja": "{約束|やくそく}を{忘|わす}れるわけにはいきません。",
+   "en": "I can't just forget a promise.",
+   "question": "What is the speaker's attitude about forgetting the promise?",
+   "choices": [
+    "They have no memory of it",
+    "They feel it is not acceptable",
+    "They don't care about it"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{分|わ}からないことは{先生|せんせい}に{聞|き}くべきです。",
+   "en": "You should ask the teacher about things you don't understand.",
+   "question": "What is the speaker advising?",
+   "choices": [
+    "To avoid the teacher",
+    "To ask the teacher",
+    "To figure it out alone"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{子供|こども}は{早|はや}く{寝|ね}るものです。",
+   "en": "Children should go to bed early.",
+   "question": "What is the speaker saying about children?",
+   "choices": [
+    "All children actually go to bed early",
+    "It is a general expectation for children",
+    "This child goes to bed early"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{電車|でんしゃ}が{遅|おく}れたから、{彼|かれ}が{遅|おく}れているわけですね。",
+   "en": "The train was delayed, so that's why he's late.",
+   "question": "What is the speaker doing?",
+   "choices": [
+    "Stating a logical conclusion",
+    "Asking a question",
+    "Giving a command"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{彼|かれ}は{来|く}るはずです。",
+    "en": "He is expected to come."
+   },
+   "b": {
+    "ja": "{彼|かれ}は{来|く}るべきです。",
+    "en": "He should come (it's the right thing)."
+   },
+   "contrast": "expectation based on reasoning vs obligation"
+  },
+  {
+   "a": {
+    "ja": "{雨|あめ}が{降|ふ}るわけがありません。",
+    "en": "There's no way it will rain."
+   },
+   "b": {
+    "ja": "{雨|あめ}が{降|ふ}るわけじゃありません。",
+    "en": "It's not that it will rain."
+   },
+   "contrast": "strong denial vs soft denial"
+  },
+  {
+   "a": {
+    "ja": "{雨|あめ}が{降|ふ}るかもしれません。",
+    "en": "It might rain."
+   },
+   "b": {
+    "ja": "{雨|あめ}が{降|ふ}るはずです。",
+    "en": "It should rain (based on forecast)."
+   },
+   "contrast": "possibility vs expectation"
+  },
+  {
+   "a": {
+    "ja": "{子供|こども}は{早|はや}く{寝|ね}るものです。",
+    "en": "Children should go to bed early (general norm)."
+   },
+   "b": {
+    "ja": "{子供|こども}は{早|はや}く{寝|ね}るべきです。",
+    "en": "Children should go to bed early (specific obligation)."
+   },
+   "contrast": "general norm vs specific obligation"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{明日|あした}の{会議|かいぎ}、{田中|たなか}さんも{来|き}ますか。",
+   "cue": "Say maybe he'll come, but you're not sure.",
+   "answers": [
+    "{来|く}るかもしれません。",
+    "{来|く}るかもしれないです。"
+   ],
+   "target": "かもしれません"
+  },
+  {
+   "partner": "{山田|やまだ}さんはもう{着|つ}きましたか。",
+   "cue": "Say he should have arrived by now (based on the train schedule).",
+   "answers": [
+    "もう{着|つ}いたはずです。"
+   ],
+   "target": "はずです"
+  },
+  {
+   "partner": "{彼|かれ}がお{金|かね}を{盗|ぬす}んだそうです。",
+   "cue": "Say there's no way he would do such a thing.",
+   "answers": [
+    "{彼|かれ}がそんなことをするわけがありません。"
+   ],
+   "target": "わけがない"
+  },
+  {
+   "partner": "{映画|えいが}に{行|い}きたくないんですか。",
+   "cue": "Say it's not that you don't want to go; you're just tired today.",
+   "answers": [
+    "{行|い}きたくないわけじゃありません。{今日|きょう}は{疲|つか}れているだけです。"
+   ],
+   "target": "わけじゃない"
+  },
+  {
+   "partner": "{今日|きょう}は{会社|かいしゃ}を{休|やす}んだらどうですか。",
+   "cue": "Say you can't possibly take a day off because there's an important meeting.",
+   "answers": [
+    "{大切|たいせつ}な{会議|かいぎ}があるので、{休|やす}むわけにはいきません。"
+   ],
+   "target": "わけにはいかない"
+  },
+  {
+   "partner": "{新|あたら}しい{言葉|ことば}を{覚|おぼ}えられません。",
+   "cue": "Say you should use new words in sentences.",
+   "answers": [
+    "{新|あたら}しい{言葉|ことば}は{文|ぶん}で{使|つか}うべきです。"
+   ],
+   "target": "べき"
+  },
+  {
+   "partner": "{子供|こども}が{遅|おそ}くまでゲームをしています。",
+   "cue": "Say children should go to bed early.",
+   "answers": [
+    "{子供|こども}は{早|はや}く{寝|ね}るものです。"
+   ],
+   "target": "ものだ"
+  },
+  {
+   "partner": "{電車|でんしゃ}が{事故|じこ}で{止|と}まっているそうです。",
+   "cue": "Say that's why everyone is late.",
+   "answers": [
+    "それならみんなが{遅|おく}れているわけですね。",
+    "だからみんなが{遅|おく}れているわけですね。"
+   ],
+   "target": "わけだ"
+  }
+ ],
+ "convo": {
+  "situation": "You and a colleague are waiting for a coworker, Tanaka, who is late.",
+  "partner_role": "A colleague",
+  "partner_plan": "Ask where Tanaka is. After the learner says he should be there or maybe delayed, suggest a possible reason and ask if you should call him.",
+  "opener": "{田中|たなか}さん、まだ{来|き}ていませんね。どうしたんでしょうか。",
+  "target": "はず / かもしれません / わけ"
+ },
+ "_review": {
+  "issues": [
+   "Changed the English gloss for 約束を忘れるわけにはいきません from 'I can't possibly forget a promise' to 'I can't just forget a promise' so it matches the obligation/acceptability meaning of わけにはいきません rather than ability.",
+   "Changed listen example 8 to 彼が遅れているわけですね instead of 彼が遅れるわけですね so the Japanese matches the English 'he is late' and is natural for the ongoing state.",
+   "Changed the first respond alternative for the train accident item to みんなが遅れているわけですね so both alternatives match the cue and sound natural; kept それなら and だから as variants."
+  ],
+  "problems": [],
+  "tokens": 33740,
+  "seconds": 295
+ }
+}

@@ -1,0 +1,297 @@
+{
+ "id": "lesson-58",
+ "number": 58,
+ "title": "Directionality with ていく and てくる",
+ "part": "Part 4: Adding Spices and \"The Rest\"",
+ "url": "https://yoku.bi/Section2/Part4/Lesson58.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice expressing direction in time and space with ていく and てくる. Notice whether an action moves away from you or toward you, and whether a change continues from now or has been happening up to now.",
+ "vocab": [
+  {
+   "ja": "{歩|ある}く",
+   "en": "to walk"
+  },
+  {
+   "ja": "{飛|と}ぶ",
+   "en": "to fly"
+  },
+  {
+   "ja": "{持|も}つ",
+   "en": "to hold/carry"
+  },
+  {
+   "ja": "{送|おく}る",
+   "en": "to send"
+  },
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "{荷物|にもつ}",
+   "en": "luggage/package"
+  },
+  {
+   "ja": "{手紙|てがみ}",
+   "en": "letter"
+  },
+  {
+   "ja": "{先生|せんせい}",
+   "en": "teacher"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{母|はは}",
+   "en": "my mother"
+  },
+  {
+   "ja": "{傘|かさ}",
+   "en": "umbrella"
+  },
+  {
+   "ja": "{暖|あたた}かい",
+   "en": "warm"
+  },
+  {
+   "ja": "{暗|くら}い",
+   "en": "dark"
+  },
+  {
+   "ja": "{鳥|とり}",
+   "en": "bird"
+  },
+  {
+   "ja": "{猫|ねこ}",
+   "en": "cat"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{雨|あめ}が{降|ふ}ってきました。",
+   "en": "It has started to rain.",
+   "question": "Has the rain started now, or will it start later?",
+   "choices": [
+    "Now",
+    "Later",
+    "It stopped"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{電車|でんしゃ}が{駅|えき}を{出|で}ていきます。",
+   "en": "The train is leaving the station (away from here).",
+   "question": "Is the train moving toward the speaker or away?",
+   "choices": [
+    "Toward the speaker",
+    "Away from the speaker",
+    "It is not moving"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{友達|ともだち}がこちらに{歩|ある}いてきます。",
+   "en": "A friend is walking toward me/here.",
+   "question": "Where is the friend going?",
+   "choices": [
+    "Toward me",
+    "Away from me",
+    "Nowhere"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{荷物|にもつ}を{持|も}っていきます。",
+   "en": "I'll take the luggage (away from here).",
+   "question": "Will the luggage stay here, or go somewhere else?",
+   "choices": [
+    "Go somewhere else",
+    "Stay here",
+    "Come back"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{先生|せんせい}が{手紙|てがみ}を{送|おく}ってきました。",
+   "en": "The teacher sent me a letter.",
+   "question": "Did the letter come to the speaker or go away from the speaker?",
+   "choices": [
+    "Came to the speaker",
+    "Went away",
+    "Was not sent"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{暖|あたた}かくなってきました。",
+   "en": "It has gotten warm.",
+   "question": "Has the change already started, or will it start in the future?",
+   "choices": [
+    "Already started",
+    "Will start later",
+    "Never happened"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{鳥|とり}が{飛|と}んでいきます。",
+   "en": "The bird is flying away.",
+   "question": "Is the bird getting closer or farther?",
+   "choices": [
+    "Farther",
+    "Closer",
+    "Staying"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "だんだん{暗|くら}くなっていきます。",
+   "en": "It will gradually get dark.",
+   "question": "Is the speaker talking about a change that will continue from now, or one that has been happening up to now?",
+   "choices": [
+    "From now",
+    "Up to now",
+    "No change"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{鳥|とり}が{飛|と}んでいきます。",
+    "en": "The bird is flying away."
+   },
+   "b": {
+    "ja": "{鳥|とり}が{飛|と}んできます。",
+    "en": "The bird is flying toward me/here."
+   },
+   "contrast": "ていく vs てくる: away vs toward the speaker"
+  },
+  {
+   "a": {
+    "ja": "{友達|ともだち}が{歩|ある}いていきます。",
+    "en": "A friend is walking away."
+   },
+   "b": {
+    "ja": "{友達|ともだち}が{歩|ある}いてきます。",
+    "en": "A friend is walking toward me/here."
+   },
+   "contrast": "ていく vs てくる: away vs toward"
+  },
+  {
+   "a": {
+    "ja": "{荷物|にもつ}を{持|も}っていきます。",
+    "en": "I'll take the luggage (away)."
+   },
+   "b": {
+    "ja": "{荷物|にもつ}を{持|も}ってきます。",
+    "en": "I'll bring the luggage (here)."
+   },
+   "contrast": "take away vs bring here"
+  },
+  {
+   "a": {
+    "ja": "{猫|ねこ}が{入|はい}っていきます。",
+    "en": "The cat is going in (away from me)."
+   },
+   "b": {
+    "ja": "{猫|ねこ}が{入|はい}ってきます。",
+    "en": "The cat is coming in (toward me/into my space)."
+   },
+   "contrast": "goes in vs comes in"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "あれ、{雨|あめ}が{降|ふ}ってきましたね。",
+   "cue": "Say you'll go get an umbrella and come back.",
+   "answers": [
+    "{傘|かさ}を{持|も}ってきます。",
+    "{傘|かさ}を{取|と}ってきます。"
+   ],
+   "target": "てきます"
+  },
+  {
+   "partner": "あれ？{鳥|とり}がいませんね。",
+   "cue": "Say it flew away.",
+   "answers": [
+    "{飛|と}んでいきました。"
+   ],
+   "target": "ていきました"
+  },
+  {
+   "partner": "この{荷物|にもつ}、{誰|だれ}からですか。",
+   "cue": "Say your mother sent it to you.",
+   "answers": [
+    "{母|はは}が{送|おく}ってきました。"
+   ],
+   "target": "てきました"
+  },
+  {
+   "partner": "だんだん{寒|さむ}くなってきましたね。",
+   "cue": "Say it will get even colder from now.",
+   "answers": [
+    "もっと{寒|さむ}くなっていきます。",
+    "これからもっと{寒|さむ}くなっていきます。"
+   ],
+   "target": "ていきます"
+  },
+  {
+   "partner": "{荷物|にもつ}が{多|おお}いですね。",
+   "cue": "Offer to carry one (take it away).",
+   "answers": [
+    "{私|わたし}が{一|ひと}つ{持|も}っていきます。",
+    "{私|わたし}が{持|も}っていきます。"
+   ],
+   "target": "ていきます"
+  },
+  {
+   "partner": "{誰|だれ}か{来|き}ますよ。",
+   "cue": "Say your friend is walking this way.",
+   "answers": [
+    "{友達|ともだち}が{歩|ある}いてきます。",
+    "{友達|ともだち}がこちらに{歩|ある}いてきます。"
+   ],
+   "target": "てきます"
+  },
+  {
+   "partner": "{写真|しゃしん}はどうしますか。",
+   "cue": "Say you'll go take a photo and come back.",
+   "answers": [
+    "{写真|しゃしん}を{撮|と}ってきます。",
+    "ちょっと{写真|しゃしん}を{撮|と}ってきます。"
+   ],
+   "target": "てきます"
+  },
+  {
+   "partner": "{最近|さいきん}、{暖|あたた}かくなりましたね。",
+   "cue": "Say it has been getting warmer gradually.",
+   "answers": [
+    "だんだん{暖|あたた}かくなってきています。"
+   ],
+   "target": "てきています"
+  }
+ ],
+ "convo": {
+  "situation": "You are at a park with a colleague, watching the sky and people around you.",
+  "partner_role": "Colleague",
+  "partner_plan": "Comment on visible movements and changes (birds, weather, people) and ask simple questions so the learner can respond with ていきます or てきます to say whether something is moving away or coming, or how a change is progressing.",
+  "opener": "あの{鳥|とり}、{飛|と}んでいきますね。",
+  "target": "ていく and てくる"
+ },
+ "_review": {
+  "issues": [
+   "Adjusted pair English glosses from simple present to progressive/future to match natural ていく/てくる actions.",
+   "Changed the vocab gloss for 母 to 'my mother' to avoid using it for someone else's mother.",
+   "Fixed respond item 7: '写真、撮りましたか' asked about a completed photo, conflicting with the cue to go take one; changed it to '写真はどうしますか' so the answer fits naturally.",
+   "Added common natural alternatives using the target grammar in respond items 1, 4, 6, and 7."
+  ],
+  "problems": [],
+  "tokens": 39448,
+  "seconds": 385
+ }
+}

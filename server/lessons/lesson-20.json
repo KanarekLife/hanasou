@@ -1,0 +1,290 @@
+{
+ "id": "lesson-20",
+ "number": 20,
+ "title": "Questions with の and explanatory のだ",
+ "part": "Part 2: Getting Going",
+ "url": "https://yoku.bi/Section1/Part2/Lesson20.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Notice how んですか and んです add an explanatory or confirmatory tone. Practice asking for and giving reasons, clarification, and confirmation in polite conversation.",
+ "vocab": [
+  {
+   "ja": "{学生|がくせい}",
+   "en": "student"
+  },
+  {
+   "ja": "{仕事|しごと}",
+   "en": "work"
+  },
+  {
+   "ja": "{時間|じかん}",
+   "en": "time"
+  },
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "{電車|でんしゃ}",
+   "en": "train"
+  },
+  {
+   "ja": "{猫|ねこ}",
+   "en": "cat"
+  },
+  {
+   "ja": "{好|す}き",
+   "en": "to like"
+  },
+  {
+   "ja": "{魚|さかな}",
+   "en": "fish"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{病気|びょうき}",
+   "en": "sickness"
+  },
+  {
+   "ja": "{勉強|べんきょう}",
+   "en": "study"
+  },
+  {
+   "ja": "{来|く}る",
+   "en": "to come"
+  },
+  {
+   "ja": "{昨日|きのう}",
+   "en": "yesterday"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "メアリーさんは{学生|がくせい}なんですか。",
+   "en": "Is Mary a student? (seeking confirmation)",
+   "question": "Why would someone ask this instead of a plain yes/no question?",
+   "choices": [
+    "They are seeking confirmation based on something they noticed",
+    "They are stating a fact",
+    "They want a neutral yes/no question with no added nuance"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{猫|ねこ}が{好|す}きなんですか。",
+   "en": "So you like cats?",
+   "question": "What is the speaker doing?",
+   "choices": [
+    "Asking for confirmation after noticing evidence",
+    "Making a neutral inquiry",
+    "Saying they like cats"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{仕事|しごと}があるんです。",
+   "en": "I have work (that's why).",
+   "question": "What is the speaker likely doing?",
+   "choices": [
+    "Explaining a reason",
+    "Asking about work",
+    "Denying having work"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{雨|あめ}なんです。",
+   "en": "It's rain (that explains it).",
+   "question": "What is the speaker doing?",
+   "choices": [
+    "Giving an explanation",
+    "Asking a question",
+    "Making a request"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{時間|じかん}がないんです。",
+   "en": "I don't have time (that's the situation).",
+   "question": "What does the speaker imply?",
+   "choices": [
+    "They are giving a reason or explanation",
+    "They are asking if there is time",
+    "They have plenty of time"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{電車|でんしゃ}が{来|き}たんです。",
+   "en": "The train came (that's what happened).",
+   "question": "How does this sentence feel compared to 「電車が来ました」?",
+   "choices": [
+    "It adds an explanatory or clarifying tone",
+    "It makes the sentence negative",
+    "It makes the sentence less polite"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "あしたは{来|こ}ないんですか。",
+   "en": "So you won't come tomorrow?",
+   "question": "What is the speaker seeking?",
+   "choices": [
+    "Confirmation or explanation",
+    "A simple future fact",
+    "Permission to come"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "そうなんですか。",
+   "en": "Oh, is that so?",
+   "question": "What does this phrase express?",
+   "choices": [
+    "Understanding of new information",
+    "Disagreement",
+    "A strong request"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "メアリーさんは{学生|がくせい}ですか。",
+    "en": "Is Mary a student?"
+   },
+   "b": {
+    "ja": "メアリーさんは{学生|がくせい}なんですか。",
+    "en": "Is Mary a student? (explanatory/confirmatory)"
+   },
+   "contrast": "neutral question vs explanatory/confirmatory question"
+  },
+  {
+   "a": {
+    "ja": "{雨|あめ}です。",
+    "en": "It is rain."
+   },
+   "b": {
+    "ja": "{雨|あめ}なんです。",
+    "en": "It is rain (I'm explaining)."
+   },
+   "contrast": "plain statement vs explanatory statement"
+  },
+  {
+   "a": {
+    "ja": "{寒|さむ}いです。",
+    "en": "It is cold."
+   },
+   "b": {
+    "ja": "{寒|さむ}いんです。",
+    "en": "It is cold (that's why / I'm telling you)."
+   },
+   "contrast": "plain statement vs explanatory statement"
+  },
+  {
+   "a": {
+    "ja": "{魚|さかな}を{食|た}べますか。",
+    "en": "Do you eat fish?"
+   },
+   "b": {
+    "ja": "{魚|さかな}を{食|た}べるんですか。",
+    "en": "So you eat fish? (seeking confirmation/inference)"
+   },
+   "contrast": "neutral question vs explanatory question"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "あした、{来|き}ますか。",
+   "cue": "Say you can't come because you have work.",
+   "answers": [
+    "すみません、{仕事|しごと}があるんです。"
+   ],
+   "target": "んです for reason"
+  },
+  {
+   "partner": "どうしたんですか。",
+   "cue": "Explain that the train didn't come (as the reason you are late).",
+   "answers": [
+    "{電車|でんしゃ}が{来|こ}なかったんです。"
+   ],
+   "target": "んです for explanation"
+  },
+  {
+   "partner": "あした、{何|なに}をしますか。",
+   "cue": "Say you have to study.",
+   "answers": [
+    "{勉強|べんきょう}があるんです。"
+   ],
+   "target": "んです for explanation"
+  },
+  {
+   "partner": "その{映画|えいが}、もう{見|み}ましたか。",
+   "cue": "Say yes, you saw it yesterday.",
+   "answers": [
+    "ええ、{昨日|きのう}{見|み}たんです。"
+   ],
+   "target": "んです for background information"
+  },
+  {
+   "partner": "{元気|げんき}がないですね。どうしたんですか。",
+   "cue": "Explain that you didn't sleep much last night.",
+   "answers": [
+    "{昨日|きのう}、あまり{寝|ね}なかったんです。"
+   ],
+   "target": "んです for reason"
+  },
+  {
+   "partner": "うちに{猫|ねこ}がいます。",
+   "cue": "Ask if it is that they like cats.",
+   "answers": [
+    "{猫|ねこ}が{好|す}きなんですか。"
+   ],
+   "target": "んですか for confirmation"
+  },
+  {
+   "partner": "あした、{休|やす}みます。",
+   "cue": "Ask if it is because they are sick.",
+   "answers": [
+    "{病気|びょうき}なんですか。"
+   ],
+   "target": "んですか for asking reason"
+  },
+  {
+   "partner": "{時間|じかん}がありますか。",
+   "cue": "Say no, you have work now.",
+   "answers": [
+    "いいえ、これから{仕事|しごと}があるんです。"
+   ],
+   "target": "んです for reason"
+  }
+ ],
+ "convo": {
+  "situation": "You arrive at work on Monday and your colleague notices you look tired. You explain why and answer a follow-up question.",
+  "partner_role": "Colleague",
+  "partner_plan": "Ask how the learner is, ask why they look tired with どうしたんですか. When the learner answers with んです, respond with そうなんですか and ask one more natural explanatory question, e.g. テストがあるんですか. Keep turns short and polite.",
+  "opener": "おはようございます。{元気|げんき}がないですね。どうしたんですか。",
+  "target": "んです for explaining reasons, んですか for asking for explanations"
+ },
+ "_review": {
+  "issues": [
+   "Fixed respond item 5: 「昨日、よく寝なかったんです」 is not natural/clear for 'didn't sleep well'. Changed to 「昨日、あまり寝なかったんです」 and adjusted the cue to 'didn't sleep much last night' so the answer sounds natural and stays within covered grammar.",
+   "Adjusted English glosses on some んですか/んです examples to be less literal and more natural while keeping the explanatory/confirmatory nuance."
+  ],
+  "problems": [],
+  "tokens": 33292,
+  "seconds": 293
+ }
+}

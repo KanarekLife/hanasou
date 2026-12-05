@@ -1,0 +1,298 @@
+{
+ "id": "lesson-39",
+ "number": 39,
+ "title": "Reasoning with から そして ので で",
+ "part": "Part 3: Growing Our Sentences",
+ "url": "https://yoku.bi/Section2/Part3/Lesson39.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "In this lesson, practice connecting a reason to a result with から, ので, and で. Notice how the connector changes after nouns, な adjectives, verbs, and い adjectives, and how ので feels more objective and polite than から. Also see how そして can wrap up a sequence or give a conclusive reason.",
+ "vocab": [
+  {
+   "ja": "{暑|あつ}い",
+   "en": "hot"
+  },
+  {
+   "ja": "プール",
+   "en": "pool"
+  },
+  {
+   "ja": "{行|い}く",
+   "en": "to go"
+  },
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "{降|ふ}る",
+   "en": "to fall (rain)"
+  },
+  {
+   "ja": "{大事|だいじ}",
+   "en": "important"
+  },
+  {
+   "ja": "{言|い}う",
+   "en": "to say"
+  },
+  {
+   "ja": "{忙|いそが}しい",
+   "en": "busy"
+  },
+  {
+   "ja": "{休|やす}む",
+   "en": "to rest"
+  },
+  {
+   "ja": "{病気|びょうき}",
+   "en": "sick/illness"
+  },
+  {
+   "ja": "{試合|しあい}",
+   "en": "match/game"
+  },
+  {
+   "ja": "{中止|ちゅうし}",
+   "en": "cancellation"
+  },
+  {
+   "ja": "{電車|でんしゃ}",
+   "en": "train"
+  },
+  {
+   "ja": "{遅|おく}れる",
+   "en": "to be late"
+  },
+  {
+   "ja": "{便利|べんり}",
+   "en": "convenient"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{今日|きょう}は{暑|あつ}いから、プールに{行|い}きたいです。",
+   "en": "It's hot today, so I want to go to the pool.",
+   "question": "Why does the speaker want to go to the pool?",
+   "choices": [
+    "Because it's hot",
+    "Because it's cold",
+    "Because it's raining"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{雨|あめ}が{降|ふ}っているので、{試合|しあい}は{中止|ちゅうし}です。",
+   "en": "Because it's raining, the game is cancelled.",
+   "question": "What is the result of the rain?",
+   "choices": [
+    "The game is cancelled",
+    "The game will start soon",
+    "The game was fun"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{大事|だいじ}なことなので、{二|に}{回|かい}{言|い}います。",
+   "en": "Because it's important, I'll say it twice.",
+   "question": "Why will the speaker say it twice?",
+   "choices": [
+    "Because it's important",
+    "Because it's difficult",
+    "Because it's long"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{急|きゅう}な{仕事|しごと}で、{行|い}けません。",
+   "en": "Due to sudden work, I can't go.",
+   "question": "Why can't the speaker go?",
+   "choices": [
+    "Because of sudden work",
+    "Because of a party",
+    "Because of the weather"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{彼|かれ}は{病気|びょうき}だから{休|やす}んでいます。",
+   "en": "He is resting because he is sick.",
+   "question": "Why is he resting?",
+   "choices": [
+    "Because he is sick",
+    "Because he is busy",
+    "Because he is on vacation"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "そして、ついにその{日|ひ}が{来|き}ました。",
+   "en": "And then, finally that day came.",
+   "question": "What does そして indicate in this sentence?",
+   "choices": [
+    "A sequence or next event",
+    "A contrast",
+    "A question"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{外|そと}は{暑|あつ}いので{気|き}をつけてください。",
+   "en": "It's hot outside, so please be careful.",
+   "question": "What is the speaker asking the listener to do?",
+   "choices": [
+    "Be careful because it's hot",
+    "Go outside and play",
+    "Stay inside and sleep"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{電車|でんしゃ}が{遅|おく}れたので、{会議|かいぎ}に{間|ま}に{合|あ}いませんでした。",
+   "en": "The train was late, so I didn't make it to the meeting in time.",
+   "question": "Why didn't the speaker make it to the meeting in time?",
+   "choices": [
+    "Because the train was late",
+    "Because the meeting was cancelled",
+    "Because they forgot"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{今日|きょう}は{暑|あつ}いから、プールに{行|い}きます。",
+    "en": "It's hot today, so I'll go to the pool."
+   },
+   "b": {
+    "ja": "{今日|きょう}は{暑|あつ}いので、プールに{行|い}きます。",
+    "en": "It's hot today, so I'll go to the pool."
+   },
+   "contrast": "から (subjective, direct) vs ので (objective, polite)"
+  },
+  {
+   "a": {
+    "ja": "{雨|あめ}だから、{試合|しあい}は{中止|ちゅうし}です。",
+    "en": "Because of rain, the game is cancelled."
+   },
+   "b": {
+    "ja": "{雨|あめ}なので、{試合|しあい}は{中止|ちゅうし}です。",
+    "en": "Because of rain, the game is cancelled."
+   },
+   "contrast": "だから (direct reason) vs なので (softer reason)"
+  },
+  {
+   "a": {
+    "ja": "{病気|びょうき}で{休|やす}みました。",
+    "en": "I rested because I was sick."
+   },
+   "b": {
+    "ja": "{病気|びょうき}だから{休|やす}みました。",
+    "en": "I rested because I was sick."
+   },
+   "contrast": "で (simple cause) vs だから (explicit reason)"
+  },
+  {
+   "a": {
+    "ja": "{電車|でんしゃ}が{遅|おく}れて、{会議|かいぎ}に{間|ま}に{合|あ}いませんでした。",
+    "en": "The train was late, so I didn't make the meeting in time."
+   },
+   "b": {
+    "ja": "{電車|でんしゃ}が{遅|おく}れたので、{会議|かいぎ}に{間|ま}に{合|あ}いませんでした。",
+    "en": "The train was late, so I didn't make the meeting in time."
+   },
+   "contrast": "て form cause (weak, sequential) vs ので (explicit reason)"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{今日|きょう}はプールに{行|い}きませんか？",
+   "cue": "Say you can't go because you're busy.",
+   "answers": [
+    "{忙|いそが}しいので、{行|い}けません。",
+    "{忙|いそが}しいから、{行|い}けません。"
+   ],
+   "target": "ので/から with い adjective"
+  },
+  {
+   "partner": "どうして{昨日|きのう}{休|やす}んだんですか？",
+   "cue": "Say you rested because you had a headache.",
+   "answers": [
+    "{頭|あたま}が{痛|いた}かったので、{休|やす}みました。",
+    "{頭|あたま}が{痛|いた}かったから、{休|やす}みました。"
+   ],
+   "target": "ので/から with past い adjective"
+  },
+  {
+   "partner": "{映画|えいが}を{見|み}に{行|い}きませんか？",
+   "cue": "Say you can't because you have work tomorrow.",
+   "answers": [
+    "{明日|あした}は{仕事|しごと}なので、{行|い}けません。",
+    "{明日|あした}は{仕事|しごと}だから、{行|い}けません。"
+   ],
+   "target": "なので/だから with noun"
+  },
+  {
+   "partner": "どうして{遅|おく}れたんですか？",
+   "cue": "Say the train was late, so you were late.",
+   "answers": [
+    "{電車|でんしゃ}が{遅|おく}れたので、{遅|おく}れました。",
+    "{電車|でんしゃ}が{遅|おく}れたから、{遅|おく}れました。"
+   ],
+   "target": "ので/から with verb"
+  },
+  {
+   "partner": "その{店|みせ}はどうですか？",
+   "cue": "Say it's convenient, so you often go there.",
+   "answers": [
+    "{便利|べんり}なので、よく{行|い}きます。",
+    "{便利|べんり}だから、よく{行|い}きます。"
+   ],
+   "target": "なので/だから with な adjective"
+  },
+  {
+   "partner": "{今日|きょう}は{行|い}けません。",
+   "cue": "Say 'So, what will you do?' using それで",
+   "answers": [
+    "それで、どうしますか？"
+   ],
+   "target": "それで"
+  },
+  {
+   "partner": "どうして{日本語|にほんご}を{勉強|べんきょう}しているんですか？",
+   "cue": "Say because you like Japanese movies.",
+   "answers": [
+    "{日本語|にほんご}の{映画|えいが}が{好|す}きなので、{勉強|べんきょう}しています。",
+    "{日本語|にほんご}の{映画|えいが}が{好|す}きだから、{勉強|べんきょう}しています。"
+   ],
+   "target": "なので/だから with な adjective (好き)"
+  },
+  {
+   "partner": "{明日|あした}は{何|なに}をしますか？",
+   "cue": "Say 'I'll study, and then go to the library.' using そして.",
+   "answers": [
+    "{勉強|べんきょう}します。そして、{図書館|としょかん}へ{行|い}きます。"
+   ],
+   "target": "そして for sequence"
+  }
+ ],
+ "convo": {
+  "situation": "You are talking with a colleague about weekend plans and why you can or can't do things.",
+  "partner_role": "Colleague",
+  "partner_plan": "Ask about weekend plans, then ask why to invite explanations with から/ので/で. Ask about a change or a follow-up to encourage そして.",
+  "opener": "{週末|しゅうまつ}は{何|なに}をしますか？",
+  "target": "Use から/ので/で/そして to explain reasons and sequence."
+ },
+ "_review": {
+  "issues": [
+   "Added furigana markup to all kanji in the vocabulary list.",
+   "Made respond item 3 more natural and grammatical by adding は: 明日は仕事なので / 明日は仕事だから.",
+   "Adjusted listen item 6 question and choices to accurately describe そして as a sequence marker, not a conclusion/final event.",
+   "Removed the redundant alternative in respond item 8 that used して、そして; kept the natural sentence with そして."
+  ],
+  "problems": [],
+  "tokens": 31349,
+  "seconds": 251
+ }
+}

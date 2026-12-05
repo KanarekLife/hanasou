@@ -1,0 +1,284 @@
+{
+ "id": "lesson-62",
+ "number": 62,
+ "title": "Time references with 後, 前, 先, and 時",
+ "part": "Part 4: Adding Spices and \"The Rest\"",
+ "url": "https://yoku.bi/Section2/Part4/Lesson62.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice talking about when things happen in relation to each other using 後で, 前に, 先に, and 時. Pay attention to verb tense before 時 and the difference between 後 and 前.",
+ "vocab": [
+  {
+   "ja": "{後|あと}",
+   "en": "after"
+  },
+  {
+   "ja": "{前|まえ}",
+   "en": "before"
+  },
+  {
+   "ja": "{先|さき}",
+   "en": "first, earlier"
+  },
+  {
+   "ja": "{時|とき}",
+   "en": "time, when"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{見|み}る",
+   "en": "to see, watch"
+  },
+  {
+   "ja": "{買|か}い{物|もの}",
+   "en": "shopping"
+  },
+  {
+   "ja": "{宿題|しゅくだい}",
+   "en": "homework"
+  },
+  {
+   "ja": "{寝|ね}る",
+   "en": "to sleep"
+  },
+  {
+   "ja": "{手|て}",
+   "en": "hand"
+  },
+  {
+   "ja": "{洗|あら}う",
+   "en": "to wash"
+  },
+  {
+   "ja": "{会議|かいぎ}",
+   "en": "meeting"
+  },
+  {
+   "ja": "{報告書|ほうこくしょ}",
+   "en": "report"
+  },
+  {
+   "ja": "{書|か}く",
+   "en": "to write"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{夕食|ゆうしょく}を{食|た}べた{後|あと}で、{宿題|しゅくだい}をします。",
+   "en": "After having dinner, I will do homework.",
+   "question": "When will the homework be done?",
+   "choices": [
+    "Before dinner",
+    "After dinner",
+    "During dinner"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{寝|ね}る{前|まえ}に、{歯|は}を{磨|みが}きます。",
+   "en": "Before sleeping, I brush my teeth.",
+   "question": "What happens first?",
+   "choices": [
+    "Brushing teeth",
+    "Sleeping"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}が{先|さき}に{言|い}います。",
+   "en": "I will say it first.",
+   "question": "When will the speaker say it?",
+   "choices": [
+    "After something else",
+    "Before something else",
+    "At the same time"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{日本|にほん}に{来|き}た{時|とき}、{嬉|うれ}しかったです。",
+   "en": "When I came to Japan, I was happy.",
+   "question": "When was the speaker happy?",
+   "choices": [
+    "Before coming to Japan",
+    "After coming to Japan",
+    "While traveling to Japan"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{食|た}べる{前|まえ}に、{手|て}を{洗|あら}います。",
+   "en": "Before eating, I wash my hands.",
+   "question": "What does the speaker do first?",
+   "choices": [
+    "Eat",
+    "Wash hands"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{会議|かいぎ}の{後|あと}で、{報告書|ほうこくしょ}を{書|か}きます。",
+   "en": "After the meeting, I will write the report.",
+   "question": "When will the report be written?",
+   "choices": [
+    "Before the meeting",
+    "After the meeting",
+    "During the meeting"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{映画|えいが}を{見|み}た{後|あと}で、{買|か}い{物|もの}をします。",
+   "en": "After watching a movie, I will go shopping.",
+   "question": "What will happen first?",
+   "choices": [
+    "Watching a movie",
+    "Shopping"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{子|こ}{供|ども}の{時|とき}、よく{遊|あそ}びました。",
+   "en": "When I was a child, I often played.",
+   "question": "When did the speaker play often?",
+   "choices": [
+    "As an adult",
+    "As a child",
+    "Before being a child"
+   ],
+   "answer": 1
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{映画|えいが}を{見|み}た{後|あと}で、{買|か}い{物|もの}をします。",
+    "en": "After watching a movie, I will go shopping."
+   },
+   "b": {
+    "ja": "{映画|えいが}を{見|み}る{前|まえ}に、{買|か}い{物|もの}をします。",
+    "en": "Before watching a movie, I will go shopping."
+   },
+   "contrast": "after vs before (verb tense adjusts)"
+  },
+  {
+   "a": {
+    "ja": "{先|さき}に{言|い}います。",
+    "en": "I will say it first."
+   },
+   "b": {
+    "ja": "{後|あと}で{言|い}います。",
+    "en": "I will say it later."
+   },
+   "contrast": "first vs later (先 vs 後)"
+  },
+  {
+   "a": {
+    "ja": "{帰|かえ}る{時|とき}に{電話|でんわ}します。",
+    "en": "I will call when I go home (while on the way / just before leaving)."
+   },
+   "b": {
+    "ja": "{帰|かえ}った{時|とき}に{電話|でんわ}します。",
+    "en": "I will call when I have gotten home."
+   },
+   "contrast": "non-past vs past before 時 (action not completed vs completed)"
+  },
+  {
+   "a": {
+    "ja": "{前|まえ}に{言|い}いました。",
+    "en": "I said it before."
+   },
+   "b": {
+    "ja": "{先|さき}に{言|い}いました。",
+    "en": "I said it earlier (first)."
+   },
+   "contrast": "前 vs 先 for past time reference"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{宿題|しゅくだい}はいつしますか？",
+   "cue": "Say you'll do it after dinner.",
+   "answers": [
+    "{晩|ばん}ご{飯|はん}の{後|あと}でします。",
+    "{夕食|ゆうしょく}を{食|た}べた{後|あと}でします。"
+   ],
+   "target": "後で"
+  },
+  {
+   "partner": "{歯|は}を{磨|みが}くのはいつですか？",
+   "cue": "Say you brush before bed.",
+   "answers": [
+    "{寝|ね}る{前|まえ}に{磨|みが}きます。"
+   ],
+   "target": "前に"
+  },
+  {
+   "partner": "{誰|だれ}が{先|さき}に{言|い}いますか？",
+   "cue": "Say you will say it first.",
+   "answers": [
+    "{私|わたし}が{先|さき}に{言|い}います。"
+   ],
+   "target": "先に"
+  },
+  {
+   "partner": "いつ{電話|でんわ}しますか？",
+   "cue": "Say you'll call when you get home.",
+   "answers": [
+    "{家|いえ}に{帰|かえ}った{時|とき}に{電話|でんわ}します。"
+   ],
+   "target": "時 (past verb)"
+  },
+  {
+   "partner": "{出|で}かける{時|とき}、{何|なに}をしますか？",
+   "cue": "Say you lock the door when going out.",
+   "answers": [
+    "{出|で}かける{時|とき}に{鍵|かぎ}を{掛|か}けます。"
+   ],
+   "target": "時 (non-past verb)"
+  },
+  {
+   "partner": "{勉強|べんきょう}の{前|まえ}に{何|なに}かしますか？",
+   "cue": "Say you take a break before studying.",
+   "answers": [
+    "{勉強|べんきょう}する{前|まえ}に{休憩|きゅうけい}します。"
+   ],
+   "target": "前に"
+  },
+  {
+   "partner": "{会議|かいぎ}の{後|あと}で{何|なに}をしますか？",
+   "cue": "Say you'll write a report after the meeting.",
+   "answers": [
+    "{会議|かいぎ}の{後|あと}で{報告書|ほうこくしょ}を{書|か}きます。"
+   ],
+   "target": "後で"
+  },
+  {
+   "partner": "{私|わたし}が{先|さき}に{行|い}きましょうか？",
+   "cue": "Say no, you will go first.",
+   "answers": [
+    "いいえ、{私|わたし}が{先|さき}に{行|い}きます。"
+   ],
+   "target": "先に"
+  }
+ ],
+ "convo": {
+  "situation": "You are planning a day trip to the mountains with a colleague. Discuss the schedule and order of activities.",
+  "partner_role": "Colleague",
+  "partner_plan": "Ask about the order of activities to elicit time references: e.g., 'When will we eat lunch?' or 'What will you do before we leave?' React naturally and continue the conversation.",
+  "opener": "{今度|こんど}の{休|やす}みに{一緒|いっしょ}に{山|やま}へ{行|い}きませんか？",
+  "target": "後で, 前に, 先に, 時"
+ },
+ "_review": {
+  "issues": [
+   "Added subject 私が to the listening sentence 先に言います to make the standalone polite sentence natural and clear.",
+   "Changed the partner question in respond #8 from 私が先に行きますか to the volitional 私が先に行きましょうか to sound like a natural offer meaning 'Should I go first?'."
+  ],
+  "problems": [],
+  "tokens": 30748,
+  "seconds": 263
+ }
+}

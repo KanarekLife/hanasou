@@ -1,0 +1,320 @@
+{
+ "id": "lesson-21",
+ "number": 21,
+ "title": "Getting more with も and と",
+ "part": "Part 2: Getting Going",
+ "url": "https://yoku.bi/Section1/Part2/Lesson21.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Notice how も marks something as included—'too/also'—and how と either lists people or marks a companion. Practice choosing between も and と in natural polite sentences.",
+ "vocab": [
+  {
+   "ja": "{私|わたし}",
+   "en": "I/me"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{学校|がっこう}",
+   "en": "school"
+  },
+  {
+   "ja": "{会社|かいしゃ}",
+   "en": "company/workplace"
+  },
+  {
+   "ja": "{魚|さかな}",
+   "en": "fish"
+  },
+  {
+   "ja": "{肉|にく}",
+   "en": "meat"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{行|い}きます",
+   "en": "go (polite)"
+  },
+  {
+   "ja": "{食|た}べます",
+   "en": "eat (polite)"
+  },
+  {
+   "ja": "{勉強|べんきょう}します",
+   "en": "study (polite)"
+  },
+  {
+   "ja": "{見|み}ます",
+   "en": "watch/see (polite)"
+  },
+  {
+   "ja": "{来|き}ます",
+   "en": "come (polite)"
+  },
+  {
+   "ja": "{遊|あそ}びます",
+   "en": "play/hang out (polite)"
+  },
+  {
+   "ja": "{山田|やまだ}",
+   "en": "Yamada (surname)"
+  },
+  {
+   "ja": "{東京|とうきょう}",
+   "en": "Tokyo"
+  },
+  {
+   "ja": "{明日|あした}",
+   "en": "tomorrow"
+  },
+  {
+   "ja": "{週末|しゅうまつ}",
+   "en": "weekend"
+  },
+  {
+   "ja": "{誰|だれ}",
+   "en": "who"
+  },
+  {
+   "ja": "{何|なに}",
+   "en": "what"
+  },
+  {
+   "ja": "みんな",
+   "en": "everyone"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{私|わたし}も{行|い}きます。",
+   "en": "I will go too.",
+   "question": "Who is going?",
+   "choices": [
+    "The speaker, in addition to someone else",
+    "Only the speaker",
+    "The listener"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{魚|さかな}も{食|た}べます。",
+   "en": "I will eat fish too.",
+   "question": "What does the speaker say about fish?",
+   "choices": [
+    "Fish is one of the things they will eat",
+    "They will eat only fish",
+    "They will not eat fish"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{学校|がっこう}にも{行|い}きます。",
+   "en": "I also go to school.",
+   "question": "What does this say about school?",
+   "choices": [
+    "School is one of the places the speaker goes",
+    "The speaker goes only to school",
+    "The speaker does not go to school"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}は{友達|ともだち}と{映画|えいが}を{見|み}ます。",
+   "en": "I will watch a movie with my friend.",
+   "question": "Who will watch the movie?",
+   "choices": [
+    "The speaker and their friend together",
+    "The speaker alone",
+    "Only the friend"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "ジムさんとメアリーさんは{来|き}ません。",
+   "en": "Jim and Mary will not come.",
+   "question": "Who will not come?",
+   "choices": [
+    "Both Jim and Mary",
+    "Only Jim",
+    "Only Mary"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}はヤンさんと{勉強|べんきょう}します。",
+   "en": "I will study with Yan.",
+   "question": "What will happen?",
+   "choices": [
+    "The speaker and Yan will study together",
+    "The speaker will study alone",
+    "Yan will study alone"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}も{食|た}べません。",
+   "en": "I will not eat either.",
+   "question": "What does this mean?",
+   "choices": [
+    "Someone else won't eat, and the speaker won't either",
+    "The speaker will eat",
+    "Only the speaker won't eat"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "みんなと{遊|あそ}びます。",
+   "en": "I will play with everyone.",
+   "question": "Who is playing?",
+   "choices": [
+    "The speaker and everyone else",
+    "Only the speaker",
+    "Only everyone else"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{魚|さかな}も{食|た}べます。",
+    "en": "I will eat fish too."
+   },
+   "b": {
+    "ja": "{魚|さかな}を{食|た}べます。",
+    "en": "I will eat fish."
+   },
+   "contrast": "also fish vs fish as the direct object"
+  },
+  {
+   "a": {
+    "ja": "{学校|がっこう}にも{行|い}きます。",
+    "en": "I also go to school."
+   },
+   "b": {
+    "ja": "{学校|がっこう}に{行|い}きます。",
+    "en": "I go to school."
+   },
+   "contrast": "also to school vs to school"
+  },
+  {
+   "a": {
+    "ja": "{私|わたし}は{友達|ともだち}と{行|い}きます。",
+    "en": "I will go with my friend."
+   },
+   "b": {
+    "ja": "{私|わたし}も{友達|ともだち}と{行|い}きます。",
+    "en": "I will also go with my friend."
+   },
+   "contrast": "topic は vs inclusion も"
+  },
+  {
+   "a": {
+    "ja": "みんなと{遊|あそ}びます。",
+    "en": "I will play with everyone (as a companion group)."
+   },
+   "b": {
+    "ja": "みんなで{遊|あそ}びます。",
+    "en": "We will all play together (as a group including me)."
+   },
+   "contrast": "と marks company; で marks the group as a unit"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{私|わたし}は{明日|あした}{映画|えいが}を{見|み}ます。",
+   "cue": "Say you will watch a movie too.",
+   "answers": [
+    "{私|わたし}も{見|み}ます。",
+    "{私|わたし}も{映画|えいが}を{見|み}ます。",
+    "{私|わたし}も{明日|あした}{映画|えいが}を{見|み}ます。"
+   ],
+   "target": "も on subject"
+  },
+  {
+   "partner": "{私|わたし}は{肉|にく}を{食|た}べます。",
+   "cue": "Say that fish is also something you will eat (in addition to meat).",
+   "answers": [
+    "{魚|さかな}も{食|た}べます。",
+    "{私|わたし}は{魚|さかな}も{食|た}べます。"
+   ],
+   "target": "も replacing を"
+  },
+  {
+   "partner": "{私|わたし}は{会社|かいしゃ}に{行|い}きます。",
+   "cue": "Say you also go to school (in addition to work).",
+   "answers": [
+    "{学校|がっこう}にも{行|い}きます。",
+    "{私|わたし}は{学校|がっこう}にも{行|い}きます。"
+   ],
+   "target": "にも"
+  },
+  {
+   "partner": "{私|わたし}は{東京|とうきょう}へ{行|い}きます。",
+   "cue": "Say you also go to Tokyo (in addition to another place).",
+   "answers": [
+    "{東京|とうきょう}へも{行|い}きます。",
+    "{私|わたし}は{東京|とうきょう}へも{行|い}きます。"
+   ],
+   "target": "へも"
+  },
+  {
+   "partner": "{明日|あした}、{誰|だれ}と{勉強|べんきょう}しますか。",
+   "cue": "Say you will study with Yamada.",
+   "answers": [
+    "{山田|やまだ}さんと{勉強|べんきょう}します。"
+   ],
+   "target": "と with a person"
+  },
+  {
+   "partner": "{週末|しゅうまつ}、{何|なに}をしますか。",
+   "cue": "Say you will watch a movie with a friend.",
+   "answers": [
+    "{友達|ともだち}と{映画|えいが}を{見|み}ます。",
+    "{友達|ともだち}と{映画|えいが}に{行|い}きます。"
+   ],
+   "target": "と with a person"
+  },
+  {
+   "partner": "ジムさんは{来|き}ますか。",
+   "cue": "Say that Jim and Mary will not come.",
+   "answers": [
+    "ジムさんとメアリーさんは{来|き}ません。"
+   ],
+   "target": "と for listing"
+  },
+  {
+   "partner": "{私|わたし}は{食|た}べません。",
+   "cue": "Say you won't eat either.",
+   "answers": [
+    "{私|わたし}も{食|た}べません。"
+   ],
+   "target": "も with negative"
+  }
+ ],
+ "convo": {
+  "situation": "You are at lunch with a colleague. Your colleague asks about your weekend and shares their own plans.",
+  "partner_role": "A friendly colleague",
+  "partner_plan": "Mention your own weekend plan first, then ask the learner about their plans. Ask who they will go with, and whether they will also do another activity, to naturally prompt も and と.",
+  "opener": "{週末|しゅうまつ}は{映画|えいが}を{見|み}ます。",
+  "target": "Use も to say 'also' and と to say 'with' or to list people."
+ },
+ "_review": {
+  "issues": [
+   "Added さん to polite name references (ジムさん, メアリーさん, ヤンさん) for register consistency.",
+   "Added missing common vocabulary: 明日, 週末, 誰, 何, and みんな.",
+   "Fixed respond item 4: removed 私も東京へ行きます because it did not match the cue 'in addition to another place'; replaced with 私は東京へも行きます.",
+   "Removed informal ジムとメアリーは来ません from respond item 7; kept polite ジムさんとメアリーさんは来ません.",
+   "Changed the convo opener from stiff 週末、私は映画を見ます to natural 週末は映画を見ます.",
+   "Added a fuller natural alternative 私も明日映画を見ます to respond item 1."
+  ],
+  "problems": [],
+  "tokens": 35969,
+  "seconds": 303
+ }
+}

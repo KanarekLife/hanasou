@@ -1,0 +1,296 @@
+{
+ "id": "lesson-37",
+ "number": 37,
+ "title": "Adversatives with が, けど, しかし, and ても/でも",
+ "part": "Part 3: Growing Our Sentences",
+ "url": "https://yoku.bi/Section2/Part3/Lesson37.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice expressing contrast and concessions with が, けど, ても, and でも. Notice how が and けど connect two clauses as 'but', while ても means 'even if', and でも starts a new sentence with 'but'. You will also practice しかし (more formal 'however') and けれども (more formal 'but').",
+ "vocab": [
+  {
+   "ja": "{今日|きょう}",
+   "en": "today"
+  },
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "{傘|かさ}",
+   "en": "umbrella"
+  },
+  {
+   "ja": "{高|たか}い",
+   "en": "expensive"
+  },
+  {
+   "ja": "{買|か}います",
+   "en": "to buy"
+  },
+  {
+   "ja": "{忙|いそが}しい",
+   "en": "busy"
+  },
+  {
+   "ja": "{行|い}きます",
+   "en": "to go"
+  },
+  {
+   "ja": "{少|すこ}し",
+   "en": "a little"
+  },
+  {
+   "ja": "{難|むずか}しい",
+   "en": "difficult"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{見|み}ます",
+   "en": "to see/watch"
+  },
+  {
+   "ja": "{時間|じかん}",
+   "en": "time"
+  },
+  {
+   "ja": "{彼|かれ}",
+   "en": "he"
+  },
+  {
+   "ja": "{私|わたし}",
+   "en": "I"
+  },
+  {
+   "ja": "{明日|あした}",
+   "en": "tomorrow"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{今日|きょう}は{雨|あめ}が{降|ふ}っていますが、{傘|かさ}を{持|も}っています。",
+   "en": "It's raining today, but I have an umbrella.",
+   "question": "Does the speaker have an umbrella?",
+   "choices": [
+    "Yes, they do.",
+    "No, they don't.",
+    "They don't say."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{高|たか}いですが、{買|か}います。",
+   "en": "It's expensive, but I'll buy it.",
+   "question": "Will the speaker buy it?",
+   "choices": [
+    "Yes, even though it's expensive.",
+    "No, because it's expensive.",
+    "They're not sure."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{忙|いそが}しいですけど、{行|い}きます。",
+   "en": "I'm busy, but I'll go.",
+   "question": "What will the speaker do?",
+   "choices": [
+    "They'll go even though they're busy.",
+    "They won't go because they're busy.",
+    "They haven't decided."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{少|すこ}し{難|むずか}しいですが、{出来|でき}ます。",
+   "en": "It's a bit difficult, but I can do it.",
+   "question": "Can the speaker do it?",
+   "choices": [
+    "Yes, they can, though it's a bit difficult.",
+    "No, it's too difficult.",
+    "They don't know."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{雨|あめ}が{降|ふ}っても、{行|い}きます。",
+   "en": "Even if it rains, I'll go.",
+   "question": "What will the speaker do if it rains?",
+   "choices": [
+    "They will still go.",
+    "They will not go.",
+    "They will only go if it doesn't rain."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{忙|いそが}しいです。でも、{映画|えいが}を{見|み}ます。",
+   "en": "I'm busy. But I'll watch a movie.",
+   "question": "What does the second sentence mean?",
+   "choices": [
+    "They will watch a movie despite being busy.",
+    "They won't watch a movie because they're busy.",
+    "They are too busy for a movie."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{時間|じかん}がありませんが、{少|すこ}し{話|はな}せます。",
+   "en": "I don't have time, but I can talk a little.",
+   "question": "How much time does the speaker have to talk?",
+   "choices": [
+    "A little time.",
+    "No time at all.",
+    "A lot of time."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{彼|かれ}は{来|き}ません。しかし、{私|わたし}は{行|い}きます。",
+   "en": "He won't come. However, I will go.",
+   "question": "Who is going?",
+   "choices": [
+    "Only the speaker.",
+    "Only the other person.",
+    "Both of them."
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{高|たか}いですが、{買|か}います。",
+    "en": "It's expensive, but I'll buy it."
+   },
+   "b": {
+    "ja": "{高|たか}いですけど、{買|か}います。",
+    "en": "It's expensive, but I'll buy it."
+   },
+   "contrast": "が vs けど: both mean 'but', けど is more casual."
+  },
+  {
+   "a": {
+    "ja": "{忙|いそが}しいですが、{行|い}きます。",
+    "en": "I'm busy, but I'll go."
+   },
+   "b": {
+    "ja": "{忙|いそが}しくても、{行|い}きます。",
+    "en": "Even if I'm busy, I'll go."
+   },
+   "contrast": "が shows contrast, ても shows 'even if' condition."
+  },
+  {
+   "a": {
+    "ja": "{忙|いそが}しいです。しかし、{行|い}きます。",
+    "en": "I'm busy. However, I'll go."
+   },
+   "b": {
+    "ja": "{忙|いそが}しいです。でも、{行|い}きます。",
+    "en": "I'm busy. But I'll go."
+   },
+   "contrast": "しかし is formal, でも is casual."
+  },
+  {
+   "a": {
+    "ja": "{忙|いそが}しいですけど、{行|い}きます。",
+    "en": "I'm busy, but I'll go."
+   },
+   "b": {
+    "ja": "{忙|いそが}しいですけれども、{行|い}きます。",
+    "en": "I'm busy, but I'll go."
+   },
+   "contrast": "けれども is more formal than けど."
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{明日|あした}、{来|こ}られますか？",
+   "cue": "Say you're busy but you will go.",
+   "answers": [
+    "{忙|いそが}しいですが、{行|い}きます。",
+    "{忙|いそが}しいですけど、{行|い}きます。"
+   ],
+   "target": "が/けど (polite)"
+  },
+  {
+   "partner": "この{店|みせ}は{高|たか}いですね。",
+   "cue": "Say it's expensive but you'll buy it.",
+   "answers": [
+    "{高|たか}いですが、{買|か}います。",
+    "{高|たか}いですけど、{買|か}います。"
+   ],
+   "target": "が/けど (polite)"
+  },
+  {
+   "partner": "{雨|あめ}が{降|ふ}りますよ。",
+   "cue": "Say you'll go even if it rains.",
+   "answers": [
+    "{雨|あめ}が{降|ふ}っても、{行|い}きます。"
+   ],
+   "target": "ても"
+  },
+  {
+   "partner": "{時間|じかん}がありますか？",
+   "cue": "Say you don't have time, but you can talk a little.",
+   "answers": [
+    "{時間|じかん}がありませんが、{少|すこ}し{話|はな}せます。"
+   ],
+   "target": "が"
+  },
+  {
+   "partner": "{映画|えいが}を{見|み}ませんか？",
+   "cue": "Say you're tired but you'll go.",
+   "answers": [
+    "{疲|つか}れていますけど、{行|い}きます。"
+   ],
+   "target": "けど"
+  },
+  {
+   "partner": "{彼|かれ}は{来|き}ません。",
+   "cue": "Say 'But I will go.' Start with でも.",
+   "answers": [
+    "でも、{私|わたし}は{行|い}きます。"
+   ],
+   "target": "でも"
+  },
+  {
+   "partner": "この{問題|もんだい}は{難|むずか}しいです。",
+   "cue": "Say even if it's difficult, you can do it.",
+   "answers": [
+    "{難|むずか}しくても、{出来|でき}ます。"
+   ],
+   "target": "ても"
+  },
+  {
+   "partner": "{忙|いそが}しいですか？",
+   "cue": "Say you're busy, but you can help.",
+   "answers": [
+    "{忙|いそが}しいですが、{手伝|てつだ}えます。"
+   ],
+   "target": "が"
+  }
+ ],
+ "convo": {
+  "situation": "Your colleague asks if you can attend tomorrow's meeting. You have a prior engagement, but you can still make it after a short delay. Use 'が' or 'けど' to explain.",
+  "partner_role": "Colleague",
+  "partner_plan": "The partner will ask about attending the meeting, then ask if you can help with a task. They will encourage the learner to use adversatives like 'が', 'けど', or 'ても' to express 'but' or 'even if'.",
+  "opener": "{明日|あした}の{会議|かいぎ}に{来|こ}られますか？",
+  "target": "が/けど/ても"
+ },
+ "_review": {
+  "issues": [
+   "Changed respond exercise 6 partner line from '彼は来ないそうです' to '彼は来ません' to keep the partner input within covered grammar scope while preserving the natural contrast cue.",
+   "Expanded the lesson focus to mention しかし and けれども because the pairs and listen items also drill these forms.",
+   "Clarified the convo partner_plan to include 'ても' alongside 'が' and 'けど' so the described target matches the actual grammar.",
+   "Fixed invalid furigana markup: particle が must not be wrapped in braces because it is kana; changed {が} to plain が in listen[0], listen[1], listen[6], pairs[0].a, pairs[1].a, respond[1].answers[0], respond[3].answers[0], and respond[7].answers[0].",
+   "Made listen[0] more natural: changed '今日は雨ですが、傘を持っています' to '今日は雨が降っていますが、傘を持っています' to match the English 'It's raining today' (ongoing rain) rather than the more forecast-like '雨です'.",
+   "Changed respond[2] partner line from '雨が降っていますよ' to '雨が降りますよ' so the learner's targeted answer '雨が降っても、行きます' (even if it rains) fits a future/possible rain rather than already-ongoing rain."
+  ],
+  "problems": [],
+  "tokens": 51560,
+  "seconds": 450
+ }
+}

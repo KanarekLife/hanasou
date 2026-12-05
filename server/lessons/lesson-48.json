@@ -1,0 +1,302 @@
+{
+ "id": "lesson-48",
+ "number": 48,
+ "title": "Permission with いい and negative invitations with ませんか",
+ "part": "Part 4: Adding Spices and \"The Rest\"",
+ "url": "https://yoku.bi/Section2/Part4/Lesson48.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Notice the pattern 〜てもいい for asking or giving permission, and 〜なくてもいい (or 〜ないでもいい) for saying something is not necessary. Also practice negative questions with 〜ませんか to invite someone or make a polite request.",
+ "vocab": [
+  {
+   "ja": "{写真|しゃしん}",
+   "en": "photo"
+  },
+  {
+   "ja": "{撮|と}る",
+   "en": "to take (a photo)"
+  },
+  {
+   "ja": "{窓|まど}",
+   "en": "window"
+  },
+  {
+   "ja": "{開|あ}ける",
+   "en": "to open"
+  },
+  {
+   "ja": "{明日|あした}",
+   "en": "tomorrow"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{見|み}る",
+   "en": "to see / watch"
+  },
+  {
+   "ja": "{行|い}く",
+   "en": "to go"
+  },
+  {
+   "ja": "{今日|きょう}",
+   "en": "today"
+  },
+  {
+   "ja": "{残業|ざんぎょう}",
+   "en": "overtime"
+  },
+  {
+   "ja": "パソコン",
+   "en": "computer"
+  },
+  {
+   "ja": "{使|つか}う",
+   "en": "to use"
+  },
+  {
+   "ja": "{荷物|にもつ}",
+   "en": "luggage"
+  },
+  {
+   "ja": "{持|も}つ",
+   "en": "to carry"
+  },
+  {
+   "ja": "{一度|いちど}",
+   "en": "once / one time"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{写真|しゃしん}を{撮|と}ってもいいですか。",
+   "en": "Is it okay if I take photos?",
+   "question": "What is the speaker asking for?",
+   "choices": [
+    "Permission to take photos",
+    "If someone took photos",
+    "Whether the photos are good"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{窓|まど}を{開|あ}けてもいいですか。",
+   "en": "May I open the window?",
+   "question": "What does the speaker want to do?",
+   "choices": [
+    "Open the window",
+    "Close the window",
+    "Ask if the window is good"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{明日|あした}、{映画|えいが}を{見|み}に{行|い}きませんか。",
+   "en": "Would you like to go see a movie tomorrow?",
+   "question": "What is the speaker doing?",
+   "choices": [
+    "Inviting someone to see a movie",
+    "Saying they won't see a movie",
+    "Asking if a movie starts tomorrow"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{今日|きょう}は{残業|ざんぎょう}しなくてもいいです。",
+   "en": "You don't have to work overtime today.",
+   "question": "What does this sentence mean?",
+   "choices": [
+    "Working overtime today is not necessary",
+    "Working overtime today is required",
+    "The speaker will work overtime today"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "このパソコンを{使|つか}ってもいいですか。",
+   "en": "May I use this computer?",
+   "question": "What is the speaker asking?",
+   "choices": [
+    "Permission to use the computer",
+    "Whether the computer is good",
+    "If they used the computer"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{荷物|にもつ}を{持|も}たなくてもいいですよ。",
+   "en": "You don't have to carry the luggage.",
+   "question": "What is the listener being told?",
+   "choices": [
+    "They don't need to carry the luggage",
+    "They must carry the luggage",
+    "They should not carry the luggage"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "もう{一度|いちど}{言|い}ってくれませんか。",
+   "en": "Could you say that one more time?",
+   "question": "What is the speaker requesting?",
+   "choices": [
+    "To repeat what was said",
+    "To stop speaking",
+    "To say something different"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "いいえ、いいです。",
+   "en": "No, I'm good.",
+   "question": "The speaker is likely responding to an offer. What are they saying?",
+   "choices": [
+    "No, thank you",
+    "Yes, please",
+    "It is good quality"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "ここで{写真|しゃしん}を{撮|と}ってもいいですか。",
+    "en": "May I take photos here?"
+   },
+   "b": {
+    "ja": "ここで{写真|しゃしん}を{撮|と}らなくてもいいですか。",
+    "en": "Is it okay if I don't take photos here?"
+   },
+   "contrast": "positive permission (てもいい) vs negative permission (なくてもいい)"
+  },
+  {
+   "a": {
+    "ja": "{明日|あした}、{映画|えいが}を{見|み}に{行|い}きますか。",
+    "en": "Are you going to see a movie tomorrow?"
+   },
+   "b": {
+    "ja": "{明日|あした}、{映画|えいが}を{見|み}に{行|い}きませんか。",
+    "en": "Would you like to go see a movie tomorrow?"
+   },
+   "contrast": "neutral yes/no question vs negative invitation"
+  },
+  {
+   "a": {
+    "ja": "ここに{座|すわ}ってもいいですか。",
+    "en": "May I sit here?"
+   },
+   "b": {
+    "ja": "ここに{座|すわ}らなくてもいいですか。",
+    "en": "Is it okay if I don't sit here?"
+   },
+   "contrast": "permission to do vs permission not to do"
+  },
+  {
+   "a": {
+    "ja": "このパソコンを{使|つか}ってもいいです。",
+    "en": "You may use this computer."
+   },
+   "b": {
+    "ja": "このパソコンを{使|つか}わなくてもいいです。",
+    "en": "You don't have to use this computer."
+   },
+   "contrast": "permission granted vs lack of obligation"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "いらっしゃいませ。",
+   "cue": "Ask if you may take photos here.",
+   "answers": [
+    "ここで{写真|しゃしん}を{撮|と}ってもいいですか。"
+   ],
+   "target": "てもいいですか for permission"
+  },
+  {
+   "partner": "{暑|あつ}いですね。",
+   "cue": "Ask if you may open the window.",
+   "answers": [
+    "{窓|まど}を{開|あ}けてもいいですか。"
+   ],
+   "target": "てもいいですか for permission"
+  },
+  {
+   "partner": "{今日|きょう}、{残業|ざんぎょう}しないといけませんか。",
+   "cue": "Tell them they don't have to work overtime today.",
+   "answers": [
+    "いいえ、{今日|きょう}は{残業|ざんぎょう}しなくてもいいです。",
+    "いいえ、{今日|きょう}は{残業|ざんぎょう}しないでもいいです。",
+    "{今日|きょう}は{残業|ざんぎょう}しなくてもいいです。",
+    "{今日|きょう}は{残業|ざんぎょう}しないでもいいです。"
+   ],
+   "target": "なくてもいい / ないでもいい for not necessary"
+  },
+  {
+   "partner": "{荷物|にもつ}、{持|も}ちましょうか。",
+   "cue": "Tell them they don't need to carry the luggage.",
+   "answers": [
+    "いいえ、{荷物|にもつ}を{持|も}たなくてもいいです。",
+    "いいえ、{荷物|にもつ}を{持|も}たないでもいいです。",
+    "{荷物|にもつ}を{持|も}たなくてもいいです。",
+    "{荷物|にもつ}を{持|も}たないでもいいです。"
+   ],
+   "target": "なくてもいい / ないでもいい for not necessary"
+  },
+  {
+   "partner": "{明日|あした}、{予定|よてい}がありますか。",
+   "cue": "Invite them to see a movie tomorrow.",
+   "answers": [
+    "{明日|あした}、{映画|えいが}を{見|み}に{行|い}きませんか。"
+   ],
+   "target": "negative invitation with ませんか"
+  },
+  {
+   "partner": "さっきの{説明|せつめい}、{聞|き}こえましたか。",
+   "cue": "Ask them to say it once more.",
+   "answers": [
+    "もう{一度|いちど}{言|い}ってくれませんか。"
+   ],
+   "target": "polite request with 〜てくれませんか"
+  },
+  {
+   "partner": "コーヒー、もう{一杯|いっぱい}いかがですか。",
+   "cue": "Decline politely: 'I'm good.'",
+   "answers": [
+    "いいえ、いいです。"
+   ],
+   "target": "いいです as polite decline"
+  },
+  {
+   "partner": "この{本|ほん}、{借|か}りてもいいですか。",
+   "cue": "Give permission: 'Sure, go ahead.'",
+   "answers": [
+    "ええ、いいですよ。どうぞ。",
+    "いいですよ。"
+   ],
+   "target": "いいですよ for granting permission"
+  }
+ ],
+ "convo": {
+  "situation": "You are at a cafe with a colleague. You want to take a photo of the food. Later, your colleague mentions a report and asks about overtime, then invites you to a movie.",
+  "partner_role": "Your colleague",
+  "partner_plan": "First ask if the learner wants something (e.g., どうかしましたか). When the learner asks permission to take a photo, say yes. Then mention that the report isn't urgent and the learner doesn't have to work overtime today. Then invite the learner to a movie tomorrow with a negative question, leaving room for the learner to respond.",
+  "opener": "あ、どうかしましたか。",
+  "target": "てもいいですか, なくてもいいです, ませんか"
+ },
+ "_review": {
+  "issues": [
+   "Adjusted English glosses for negative invitations from the stiff 'Won't you...' to the natural 'Would you like to...'.",
+   "Changed pair 2a's English to 'Are you going to see a movie tomorrow?' so the neutral yes/no question is clearly distinct from the invitation.",
+   "Changed pair 3b's English from 'Do I not have to sit here?' to 'Is it okay if I don't sit here?' for naturalness.",
+   "Updated the focus to mention the common alternative form 〜ないでもいい.",
+   "Changed respond item 3's partner line from '今日、残業できますか。' to '今日、残業しないといけませんか。' so the answer '〜なくてもいいです' logically addresses necessity/obligation.",
+   "Changed respond item 5's partner line from '週末、予定がありますか。' to '明日、予定がありますか。' so the cue and answer about tomorrow match.",
+   "Added natural 'いいえ、' alternatives in respond items 3 and 4 where the learner is releasing someone from an obligation or declining help."
+  ],
+  "problems": [],
+  "tokens": 33991,
+  "seconds": 282
+ }
+}

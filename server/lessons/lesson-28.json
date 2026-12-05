@@ -1,0 +1,293 @@
+{
+ "id": "lesson-28",
+ "number": 28,
+ "title": "Verbs Review",
+ "part": "Part 2: Getting Going",
+ "url": "https://yoku.bi/Section1/Part2/Lesson28.html",
+ "register": "polite",
+ "kind": "review",
+ "focus": "Review the core verb endings from earlier lessons: past tense, て form, negative, potential, たい and ほしい, and conditionals. Each item is a tiny real situation; notice how the ending changes what the sentence means.",
+ "vocab": [
+  {
+   "ja": "{食|た}べる",
+   "en": "eat"
+  },
+  {
+   "ja": "{見|み}る",
+   "en": "see / watch"
+  },
+  {
+   "ja": "{行|い}く",
+   "en": "go"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{日本語|にほんご}",
+   "en": "Japanese"
+  },
+  {
+   "ja": "{宿題|しゅくだい}",
+   "en": "homework"
+  },
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "{買|か}い{物|もの}",
+   "en": "shopping"
+  },
+  {
+   "ja": "{時間|じかん}",
+   "en": "time"
+  },
+  {
+   "ja": "{海|うみ}",
+   "en": "sea"
+  },
+  {
+   "ja": "{週末|しゅうまつ}",
+   "en": "weekend"
+  },
+  {
+   "ja": "{誕生日|たんじょうび}",
+   "en": "birthday"
+  },
+  {
+   "ja": "{新|あたら}しい",
+   "en": "new"
+  },
+  {
+   "ja": "かばん",
+   "en": "bag"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{昨日|きのう}、{友達|ともだち}と{映画|えいが}を{見|み}ました。",
+   "en": "Yesterday, I watched a movie with a friend.",
+   "question": "When did the speaker watch the movie?",
+   "choices": [
+    "Tomorrow",
+    "Yesterday",
+    "Now"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{毎朝|まいあさ}、{日本語|にほんご}を{勉強|べんきょう}しています。",
+   "en": "I study Japanese every morning.",
+   "question": "Is this a habit or a one-time event?",
+   "choices": [
+    "A habit",
+    "A one-time past event",
+    "A future plan"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{今|いま}、{雨|あめ}が{降|ふ}っています。",
+   "en": "It is raining now.",
+   "question": "What is happening now?",
+   "choices": [
+    "It is raining",
+    "It was raining",
+    "It will rain"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{明日|あした}は{雨|あめ}が{降|ふ}らないと{思|おも}います。",
+   "en": "I think it will not rain tomorrow.",
+   "question": "What does the speaker think about tomorrow?",
+   "choices": [
+    "It will rain",
+    "It won't rain",
+    "It snowed"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "もっと{日本語|にほんご}が{話|はな}せるようになりたいです。",
+   "en": "I want to become able to speak Japanese more.",
+   "question": "What is the speaker's wish?",
+   "choices": [
+    "To speak more Japanese",
+    "To eat more sushi",
+    "To visit Japan"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{本|ほん}を{読|よ}んで、レポートを{書|か}きます。",
+   "en": "I will read this book and write a report.",
+   "question": "What will the speaker do after reading?",
+   "choices": [
+    "Write a report",
+    "Go to sleep",
+    "Watch TV"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{時間|じかん}があれば、{買|か}い{物|もの}に{行|い}きます。",
+   "en": "If I have time, I will go shopping.",
+   "question": "What condition is needed for shopping?",
+   "choices": [
+    "Having time",
+    "Having money",
+    "Having a car"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{友達|ともだち}が{来|き}て、{勉強|べんきょう}できませんでした。",
+   "en": "My friend came over and I couldn't study.",
+   "question": "Why couldn't the speaker study?",
+   "choices": [
+    "A friend came over",
+    "The speaker was sick",
+    "The speaker had no book"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{毎日|まいにち}、{映画|えいが}を{見|み}ます。",
+    "en": "I watch movies every day."
+   },
+   "b": {
+    "ja": "{毎日|まいにち}、{映画|えいが}を{見|み}ました。",
+    "en": "I watched movies every day."
+   },
+   "contrast": "past vs non-past"
+  },
+  {
+   "a": {
+    "ja": "{今日|きょう}は{雨|あめ}が{降|ふ}りません。",
+    "en": "It will not rain today."
+   },
+   "b": {
+    "ja": "{今日|きょう}は{雨|あめ}が{降|ふ}ります。",
+    "en": "It will rain today."
+   },
+   "contrast": "negative vs affirmative"
+  },
+  {
+   "a": {
+    "ja": "{日本語|にほんご}を{話|はな}します。",
+    "en": "I speak Japanese."
+   },
+   "b": {
+    "ja": "{日本語|にほんご}が{話|はな}せます。",
+    "en": "I can speak Japanese."
+   },
+   "contrast": "plain vs potential"
+  },
+  {
+   "a": {
+    "ja": "{映画|えいが}を{見|み}ます。",
+    "en": "I will watch a movie."
+   },
+   "b": {
+    "ja": "{映画|えいが}が{見|み}たいです。",
+    "en": "I want to watch a movie."
+   },
+   "contrast": "action vs desire"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{週末|しゅうまつ}、{何|なに}をしましたか。",
+   "cue": "Say you watched a movie.",
+   "answers": [
+    "{映画|えいが}を{見|み}ました。"
+   ],
+   "target": "past tense"
+  },
+  {
+   "partner": "もう{宿題|しゅくだい}をしましたか。",
+   "cue": "Say you haven't done it yet.",
+   "answers": [
+    "いいえ、まだしていません。",
+    "まだ{宿題|しゅくだい}はしていません。",
+    "{宿題|しゅくだい}はまだしていません。"
+   ],
+   "target": "ている negative"
+  },
+  {
+   "partner": "{明日|あした}、{何|なに}をしますか。",
+   "cue": "Say you will study Japanese.",
+   "answers": [
+    "{日本語|にほんご}を{勉強|べんきょう}します。"
+   ],
+   "target": "non-past polite"
+  },
+  {
+   "partner": "{日本語|にほんご}が{話|はな}せますか。",
+   "cue": "Say you can speak a little.",
+   "answers": [
+    "はい、{少|すこ}し{話|はな}せます。"
+   ],
+   "target": "potential"
+  },
+  {
+   "partner": "{何|なに}が{食|た}べたいですか。",
+   "cue": "Say you want to eat ramen.",
+   "answers": [
+    "ラーメンが{食|た}べたいです。"
+   ],
+   "target": "たい desire"
+  },
+  {
+   "partner": "{誕生日|たんじょうび}に{何|なに}がほしいですか。",
+   "cue": "Say you want a new bag.",
+   "answers": [
+    "{新|あたら}しいかばんがほしいです。"
+   ],
+   "target": "ほしい desire"
+  },
+  {
+   "partner": "{今度|こんど}の{休|やす}みにどこか{行|い}きますか。",
+   "cue": "Say if you have time, you want to go to the sea.",
+   "answers": [
+    "{時間|じかん}があれば、{海|うみ}に{行|い}きたいです。"
+   ],
+   "target": "conditional ば"
+  },
+  {
+   "partner": "{昨日|きのう}、テレビを{見|み}ましたか。",
+   "cue": "Say no, you didn't watch.",
+   "answers": [
+    "いいえ、{見|み}ませんでした。"
+   ],
+   "target": "past negative"
+  }
+ ],
+ "convo": {
+  "situation": "You run into a friend and talk about your weekend and upcoming plans.",
+  "partner_role": "A friend / acquaintance",
+  "partner_plan": "Ask about what the learner did on the weekend, whether they have eaten, what they want to eat, and their plans for the next day off. Gently lead them to use past tense, negative, たい, and ば conditional.",
+  "opener": "{週末|しゅうまつ}、{何|なに}をしましたか。",
+  "target": "past tense, negative, たい, conditional ば"
+ },
+ "_review": {
+  "issues": [
+   "Listen item 8 used the passive suffering construction (友達に来られて) which is outside the stated review focus and adds an unwanted nuance not present in the English. Replaced with the simple て-form 友達が来て to match the English and keep the review on target.",
+   "Respond item 2's second answer used まだ宿題をしていません; with a negative verb the topic particle は is more natural. Changed to まだ宿題はしていません and added 宿題はまだしていません as a common alternative.",
+   "Respond item 4's answer used fully kana すこし; converted it to the standard kanji 少し with furigana as {少|すこ}し."
+  ],
+  "problems": [],
+  "tokens": 34632,
+  "seconds": 315
+ }
+}

@@ -1,0 +1,298 @@
+{
+ "id": "lesson-41",
+ "number": 41,
+ "title": "Counting things",
+ "part": "Part 3: Growing Our Sentences",
+ "url": "https://yoku.bi/Section2/Part3/Lesson41.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Notice how numbers need a counter like つ, 個, 枚, 人, or 匹, and that the counter phrase can appear before or after the noun it describes.",
+ "vocab": [
+  {
+   "ja": "りんご",
+   "en": "apple"
+  },
+  {
+   "ja": "コーヒー",
+   "en": "coffee"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{紙|かみ}",
+   "en": "paper"
+  },
+  {
+   "ja": "{猫|ねこ}",
+   "en": "cat"
+  },
+  {
+   "ja": "{車|くるま}",
+   "en": "car"
+  },
+  {
+   "ja": "{質問|しつもん}",
+   "en": "question"
+  },
+  {
+   "ja": "{皿|さら}",
+   "en": "plate"
+  },
+  {
+   "ja": "{卵|たまご}",
+   "en": "egg"
+  },
+  {
+   "ja": "{買|か}う",
+   "en": "to buy"
+  },
+  {
+   "ja": "{読|よ}む",
+   "en": "to read"
+  },
+  {
+   "ja": "{兄|あに}",
+   "en": "older brother"
+  },
+  {
+   "ja": "Tシャツ",
+   "en": "T-shirt"
+  },
+  {
+   "ja": "{使|つか}う",
+   "en": "to use"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "りんごを{三|みっ}つ{買|か}いました。",
+   "en": "I bought three apples.",
+   "question": "How many apples did the speaker buy?",
+   "choices": [
+    "Three",
+    "Two",
+    "Eight"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "コーヒーを{二|ふた}つください。",
+   "en": "Please give me two coffees.",
+   "question": "What is the customer asking for?",
+   "choices": [
+    "Two coffees",
+    "Two cups of tea",
+    "One coffee"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}には{三|さん}{人|にん}の{友達|ともだち}がいます。",
+   "en": "I have three friends.",
+   "question": "How many friends does the speaker have?",
+   "choices": [
+    "Three",
+    "Two",
+    "Four"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{紙|かみ}を{四|よん}{枚|まい}ください。",
+   "en": "Please give me four sheets of paper.",
+   "question": "What does the speaker want?",
+   "choices": [
+    "Four sheets of paper",
+    "Four books",
+    "Four pens"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{本|ほん}を{五|ご}{冊|さつ}{読|よ}みました。",
+   "en": "I read five books.",
+   "question": "How many books did the speaker read?",
+   "choices": [
+    "Five",
+    "Six",
+    "Seven"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{店|みせ}に{猫|ねこ}が{六|ろっ}{匹|ぴき}います。",
+   "en": "There are six cats in this shop.",
+   "question": "How many cats are in the shop?",
+   "choices": [
+    "Six",
+    "Eight",
+    "Three"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{車|くるま}が{七|なな}{台|だい}あります。",
+   "en": "There are seven cars.",
+   "question": "How many cars are there?",
+   "choices": [
+    "Seven",
+    "Five",
+    "Nine"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}には{質問|しつもん}が{八|やっ}つあります。",
+   "en": "I have eight questions.",
+   "question": "How many questions does the speaker have?",
+   "choices": [
+    "Eight",
+    "Nine",
+    "One"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "コーヒーを{一|ひと}つください。",
+    "en": "Please give me one coffee."
+   },
+   "b": {
+    "ja": "コーヒーを{二|ふた}つください。",
+    "en": "Please give me two coffees."
+   },
+   "contrast": "one vs two with the つ counter"
+  },
+  {
+   "a": {
+    "ja": "{本|ほん}を{一|いっ}{冊|さつ}{読|よ}みました。",
+    "en": "I read one book."
+   },
+   "b": {
+    "ja": "{本|ほん}を{二|に}{冊|さつ}{読|よ}みました。",
+    "en": "I read two books."
+   },
+   "contrast": "one book vs two books with the 冊 counter"
+  },
+  {
+   "a": {
+    "ja": "{猫|ねこ}が{一|いっ}{匹|ぴき}います。",
+    "en": "There is one cat."
+   },
+   "b": {
+    "ja": "{猫|ねこ}が{二|に}{匹|ひき}います。",
+    "en": "There are two cats."
+   },
+   "contrast": "one cat vs two cats with the 匹 counter"
+  },
+  {
+   "a": {
+    "ja": "{私|わたし}には{友達|ともだち}が{一|ひと}{人|り}います。",
+    "en": "I have one friend."
+   },
+   "b": {
+    "ja": "{私|わたし}には{友達|ともだち}が{二|ふた}{人|り}います。",
+    "en": "I have two friends."
+   },
+   "contrast": "one friend vs two friends with the irregular 人 counter readings"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "コーヒーはいくつにしますか？",
+   "cue": "Say you'll have two.",
+   "answers": [
+    "コーヒーを{二|ふた}つにします。",
+    "{二|ふた}つにします。"
+   ],
+   "target": "二つ"
+  },
+  {
+   "partner": "お{皿|さら}は{何|なん}{枚|まい}{使|つか}いますか？",
+   "cue": "Say you'll use three plates.",
+   "answers": [
+    "{三|さん}{枚|まい}{使|つか}います。",
+    "お{皿|さら}を{三|さん}{枚|まい}{使|つか}います。"
+   ],
+   "target": "三枚"
+  },
+  {
+   "partner": "ご{兄弟|きょうだい}は{何|なん}{人|にん}ですか？",
+   "cue": "Say you have one older brother.",
+   "answers": [
+    "{兄|あに}が{一|ひと}{人|り}います。"
+   ],
+   "target": "一人"
+  },
+  {
+   "partner": "この{本|ほん}、もう{読|よ}みましたか？",
+   "cue": "Say you've read it three times.",
+   "answers": [
+    "はい、{三|さん}{回|かい}{読|よ}みました。",
+    "{三|さん}{回|かい}{読|よ}みました。"
+   ],
+   "target": "三回"
+  },
+  {
+   "partner": "ペンを{何|なん}{本|ぼん}{持|も}っていますか？",
+   "cue": "Say you have two pens.",
+   "answers": [
+    "ペンを{二|に}{本|ほん}{持|も}っています。",
+    "{二|に}{本|ほん}{持|も}っています。"
+   ],
+   "target": "二本"
+  },
+  {
+   "partner": "この{近|ちか}くにコンビニはありますか？",
+   "cue": "Say there are two convenience stores nearby.",
+   "answers": [
+    "はい、コンビニが{二|ふた}つあります。",
+    "コンビニが{二|ふた}つあります。"
+   ],
+   "target": "二つ"
+  },
+  {
+   "partner": "このTシャツ、{何|なん}{枚|まい}{買|か}いますか？",
+   "cue": "Say you'll buy four T-shirts.",
+   "answers": [
+    "このTシャツを{四|よん}{枚|まい}{買|か}います。",
+    "{四|よん}{枚|まい}{買|か}います。"
+   ],
+   "target": "四枚"
+  },
+  {
+   "partner": "{卵|たまご}は{何|なん}{個|こ}{買|か}いますか？",
+   "cue": "Say you'll buy ten eggs.",
+   "answers": [
+    "{卵|たまご}を{十|じゅっ}{個|こ}{買|か}います。",
+    "{十|じゅっ}{個|こ}{買|か}います。"
+   ],
+   "target": "十個"
+  }
+ ],
+ "convo": {
+  "situation": "You are at a bakery. The shop assistant will ask how many items you want. Order food and drinks, and say how many of each you want.",
+  "partner_role": "Shop assistant",
+  "partner_plan": "Ask how many of each item the learner wants using いくつ or 何個/何枚/何本. Confirm the order once. Keep the conversation short and polite.",
+  "opener": "いらっしゃいませ。パンはいくつにしますか？",
+  "target": "numbers with counters such as 二つ, 三個, 一枚"
+ },
+ "_review": {
+  "issues": [
+   "Replaced generic つ with the natural 枚 counter for plates: お皿は何枚使いますか／三枚使います.",
+   "Changed the egg prompt from いくつ to 何個 so it matches the 十個 answer and models the 個 counter.",
+   "Adjusted one listen sentence to show the before-noun counter pattern mentioned in the focus: 私には三人の友達がいます."
+  ],
+  "problems": [],
+  "tokens": 51738,
+  "seconds": 485
+ }
+}

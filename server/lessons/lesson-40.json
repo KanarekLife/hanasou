@@ -1,0 +1,347 @@
+{
+ "id": "lesson-40",
+ "number": 40,
+ "title": "Comparing things with より and の方が",
+ "part": "Part 3: Growing Our Sentences",
+ "url": "https://yoku.bi/Section2/Part3/Lesson40.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice comparing two things with より and の方が. Notice how の方が marks the side that is more of a quality, and how swapping the nouns changes the comparison.",
+ "vocab": [
+  {
+   "ja": "{電車|でんしゃ}",
+   "en": "train"
+  },
+  {
+   "ja": "バス",
+   "en": "bus"
+  },
+  {
+   "ja": "{方|ほう}",
+   "en": "side (in comparisons)"
+  },
+  {
+   "ja": "{安|やす}い",
+   "en": "cheap"
+  },
+  {
+   "ja": "{好|す}き",
+   "en": "like"
+  },
+  {
+   "ja": "{今日|きょう}",
+   "en": "today"
+  },
+  {
+   "ja": "{昨日|きのう}",
+   "en": "yesterday"
+  },
+  {
+   "ja": "{暑|あつ}い",
+   "en": "hot"
+  },
+  {
+   "ja": "{夏|なつ}",
+   "en": "summer"
+  },
+  {
+   "ja": "{冬|ふゆ}",
+   "en": "winter"
+  },
+  {
+   "ja": "{面白|おもしろ}い",
+   "en": "interesting"
+  },
+  {
+   "ja": "{紅茶|こうちゃ}",
+   "en": "black tea"
+  },
+  {
+   "ja": "コーヒー",
+   "en": "coffee"
+  },
+  {
+   "ja": "{速|はや}い",
+   "en": "fast"
+  },
+  {
+   "ja": "{静|しず}か",
+   "en": "quiet"
+  },
+  {
+   "ja": "{朝|あさ}",
+   "en": "morning"
+  },
+  {
+   "ja": "{夜|よる}",
+   "en": "night"
+  },
+  {
+   "ja": "{犬|いぬ}",
+   "en": "dog"
+  },
+  {
+   "ja": "{猫|ねこ}",
+   "en": "cat"
+  },
+  {
+   "ja": "{日本|にほん}",
+   "en": "Japan"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{肉|にく}",
+   "en": "meat"
+  },
+  {
+   "ja": "{魚|さかな}",
+   "en": "fish"
+  },
+  {
+   "ja": "{店|みせ}",
+   "en": "shop, store"
+  },
+  {
+   "ja": "{通勤|つうきん}",
+   "en": "commute"
+  },
+  {
+   "ja": "{行|い}く",
+   "en": "to go"
+  },
+  {
+   "ja": "どちら",
+   "en": "which (polite)"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{電車|でんしゃ}よりバスの{方|ほう}が{安|やす}いです。",
+   "en": "The bus is cheaper than the train.",
+   "question": "Which is cheaper, the train or the bus?",
+   "choices": [
+    "The train",
+    "The bus",
+    "They are the same"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{私|わたし}は{犬|いぬ}より{猫|ねこ}の{方|ほう}が{好|す}きです。",
+   "en": "I like cats more than dogs.",
+   "question": "Does the speaker prefer dogs or cats?",
+   "choices": [
+    "Dogs",
+    "Cats",
+    "Neither"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{今日|きょう}は{昨日|きのう}より{暑|あつ}いです。",
+   "en": "Today is hotter than yesterday.",
+   "question": "Which day is hotter, today or yesterday?",
+   "choices": [
+    "Today",
+    "Yesterday",
+    "Both equally hot"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{日本|にほん}の{夏|なつ}は{冬|ふゆ}より{暑|あつ}いです。",
+   "en": "Summer in Japan is hotter than winter.",
+   "question": "In Japan, which season is hotter, summer or winter?",
+   "choices": [
+    "Summer",
+    "Winter",
+    "Both equally hot"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{本|ほん}はあの{本|ほん}より{面白|おもしろ}いです。",
+   "en": "This book is more interesting than that book.",
+   "question": "Which book is more interesting?",
+   "choices": [
+    "This book",
+    "That book",
+    "Neither"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{紅茶|こうちゃ}よりコーヒーの{方|ほう}が{好|す}きです。",
+   "en": "I like coffee more than black tea.",
+   "question": "Does the speaker prefer coffee or tea?",
+   "choices": [
+    "Tea",
+    "Coffee",
+    "Both equally"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "バスより{電車|でんしゃ}の{方|ほう}が{速|はや}いです。",
+   "en": "The train is faster than the bus.",
+   "question": "Which is faster, the bus or the train?",
+   "choices": [
+    "The bus",
+    "The train",
+    "They are the same speed"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{朝|あさ}より{夜|よる}の{方|ほう}が{静|しず}かです。",
+   "en": "Night is quieter than morning.",
+   "question": "Which time is quieter, morning or night?",
+   "choices": [
+    "Morning",
+    "Night",
+    "Both equally quiet"
+   ],
+   "answer": 1
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{電車|でんしゃ}よりバスの{方|ほう}が{安|やす}いです。",
+    "en": "The bus is cheaper than the train."
+   },
+   "b": {
+    "ja": "{電車|でんしゃ}の{方|ほう}がバスより{安|やす}いです。",
+    "en": "The train is cheaper than the bus."
+   },
+   "contrast": "The side marked by の方が is the one that is more (安い). Swapping which noun is before の方が reverses the comparison."
+  },
+  {
+   "a": {
+    "ja": "{私|わたし}はコーヒーより{紅茶|こうちゃ}の{方|ほう}が{好|す}きです。",
+    "en": "I like black tea more than coffee."
+   },
+   "b": {
+    "ja": "{私|わたし}はコーヒーの{方|ほう}が{紅茶|こうちゃ}より{好|す}きです。",
+    "en": "I like coffee more than black tea."
+   },
+   "contrast": "Which side is preferred (marked by の方が) vs the baseline (marked by より). Swapping the nouns changes which is preferred."
+  },
+  {
+   "a": {
+    "ja": "この{本|ほん}はあの{本|ほん}より{面白|おもしろ}いです。",
+    "en": "This book is more interesting than that book."
+   },
+   "b": {
+    "ja": "この{本|ほん}の{方|ほう}があの{本|ほん}より{面白|おもしろ}いです。",
+    "en": "This book is more interesting than that book."
+   },
+   "contrast": "Both mean the same, but b explicitly marks この本 as the upper side with の方が, adding emphasis. a only uses より to indicate comparison."
+  },
+  {
+   "a": {
+    "ja": "{昨日|きのう}より{今日|きょう}の{方|ほう}が{暑|あつ}いです。",
+    "en": "Today is hotter than yesterday."
+   },
+   "b": {
+    "ja": "{昨日|きのう}の{方|ほう}が{今日|きょう}より{暑|あつ}いです。",
+    "en": "Yesterday is hotter than today."
+   },
+   "contrast": "Swapping which noun is before の方が reverses the comparison: a says today is hotter, b says yesterday is hotter."
+  }
+ ],
+ "respond": [
+  {
+   "partner": "この{店|みせ}のコーヒーと{紅茶|こうちゃ}、どちらが{好|す}きですか。",
+   "cue": "Say you like coffee more than black tea.",
+   "answers": [
+    "{紅茶|こうちゃ}よりコーヒーの{方|ほう}が{好|す}きです。",
+    "コーヒーの{方|ほう}が{紅茶|こうちゃ}より{好|す}きです。"
+   ],
+   "target": "より / の方が for preference"
+  },
+  {
+   "partner": "{電車|でんしゃ}とバス、どちらが{速|はや}いですか。",
+   "cue": "Say the train is faster than the bus.",
+   "answers": [
+    "バスより{電車|でんしゃ}の{方|ほう}が{速|はや}いです。",
+    "{電車|でんしゃ}の{方|ほう}がバスより{速|はや}いです。"
+   ],
+   "target": "より / の方が for speed comparison"
+  },
+  {
+   "partner": "{今日|きょう}と{昨日|きのう}、どちらが{暑|あつ}いですか。",
+   "cue": "Say today is hotter than yesterday.",
+   "answers": [
+    "{昨日|きのう}より{今日|きょう}の{方|ほう}が{暑|あつ}いです。",
+    "{今日|きょう}の{方|ほう}が{昨日|きのう}より{暑|あつ}いです。"
+   ],
+   "target": "より / の方が for temperature comparison"
+  },
+  {
+   "partner": "{朝|あさ}と{夜|よる}、どちらが{静|しず}かですか。",
+   "cue": "Say night is quieter than morning.",
+   "answers": [
+    "{朝|あさ}より{夜|よる}の{方|ほう}が{静|しず}かです。",
+    "{夜|よる}の{方|ほう}が{朝|あさ}より{静|しず}かです。"
+   ],
+   "target": "より / の方が for quietness comparison"
+  },
+  {
+   "partner": "この{本|ほん}とあの{本|ほん}、どちらが{面白|おもしろ}いですか。",
+   "cue": "Say this book is more interesting than that book.",
+   "answers": [
+    "あの{本|ほん}よりこの{本|ほん}の{方|ほう}が{面白|おもしろ}いです。",
+    "この{本|ほん}の{方|ほう}があの{本|ほん}より{面白|おもしろ}いです。"
+   ],
+   "target": "より / の方が for interest comparison"
+  },
+  {
+   "partner": "{犬|いぬ}と{猫|ねこ}、どちらが{好|す}きですか。",
+   "cue": "Say you like cats more than dogs.",
+   "answers": [
+    "{犬|いぬ}より{猫|ねこ}の{方|ほう}が{好|す}きです。",
+    "{猫|ねこ}の{方|ほう}が{犬|いぬ}より{好|す}きです。"
+   ],
+   "target": "より / の方が for preference"
+  },
+  {
+   "partner": "{肉|にく}と{魚|さかな}、どちらが{好|す}きですか。",
+   "cue": "Say you like fish more than meat.",
+   "answers": [
+    "{肉|にく}より{魚|さかな}の{方|ほう}が{好|す}きです。",
+    "{魚|さかな}の{方|ほう}が{肉|にく}より{好|す}きです。"
+   ],
+   "target": "より / の方が for food preference"
+  },
+  {
+   "partner": "{夏|なつ}と{冬|ふゆ}、どちらが{好|す}きですか。",
+   "cue": "Say you like winter more than summer.",
+   "answers": [
+    "{夏|なつ}より{冬|ふゆ}の{方|ほう}が{好|す}きです。",
+    "{冬|ふゆ}の{方|ほう}が{夏|なつ}より{好|す}きです。"
+   ],
+   "target": "より / の方が for season preference"
+  }
+ ],
+ "convo": {
+  "situation": "You are chatting with a colleague about daily preferences.",
+  "partner_role": "Colleague",
+  "partner_plan": "Ask your conversation partner comparison questions about commuting, food, and free time. After they answer, share your own preference using の方が, then ask another comparison question.",
+  "opener": "{通勤|つうきん}は{電車|でんしゃ}とバス、どちらで{行|い}きますか。",
+  "target": "Comparing with より or の方が"
+ },
+ "_review": {
+  "issues": [
+   "Added missing vocabulary entries for words used in listen/respond/convo (朝, 夜, 犬, 猫, 日本, 本, 肉, 魚, 店, 通勤, 行く, どちら) so learners are not ambushed by unlisted words.",
+   "Clarified 紅茶 as 'black tea' and updated related English glosses/cues to avoid ambiguity with generic tea.",
+   "Adjusted convo partner_plan wording from 'your colleague' to 'your conversation partner' since the partner is the colleague."
+  ],
+  "problems": [],
+  "tokens": 39034,
+  "seconds": 307
+ }
+}

@@ -1,0 +1,295 @@
+{
+ "id": "lesson-15",
+ "number": 15,
+ "title": "な adjectives",
+ "part": "Part 1: Getting Started",
+ "url": "https://yoku.bi/Section1/Part1/Lesson15.html",
+ "register": "casual",
+ "kind": "full",
+ "focus": "Practice attaching な adjectives to nouns with な, and ending sentences with だ or dropping it in casual speech. Notice the difference between describing a noun before it and making a statement about it.",
+ "vocab": [
+  {
+   "ja": "{部屋|へや}",
+   "en": "room"
+  },
+  {
+   "ja": "{人|ひと}",
+   "en": "person"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{店|みせ}",
+   "en": "shop/store"
+  },
+  {
+   "ja": "{町|まち}",
+   "en": "town"
+  },
+  {
+   "ja": "{問題|もんだい}",
+   "en": "problem"
+  },
+  {
+   "ja": "{元気|げんき}",
+   "en": "energetic/healthy"
+  },
+  {
+   "ja": "{静|しず}か",
+   "en": "quiet"
+  },
+  {
+   "ja": "{好|す}き",
+   "en": "liked/favorite"
+  },
+  {
+   "ja": "{大切|たいせつ}",
+   "en": "important/precious"
+  },
+  {
+   "ja": "{便利|べんり}",
+   "en": "convenient"
+  },
+  {
+   "ja": "{親切|しんせつ}",
+   "en": "kind"
+  },
+  {
+   "ja": "{簡単|かんたん}",
+   "en": "easy/simple"
+  },
+  {
+   "ja": "{有名|ゆうめい}",
+   "en": "famous"
+  },
+  {
+   "ja": "きれい",
+   "en": "pretty/clean"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "この{部屋|へや}は{静|しず}かだ。",
+   "en": "This room is quiet.",
+   "question": "How does the speaker describe the room?",
+   "choices": [
+    "Quiet",
+    "Noisy",
+    "Busy"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{元気|げんき}な{人|ひと}が{好|す}きだ。",
+   "en": "I like energetic people.",
+   "question": "What kind of people does the speaker like?",
+   "choices": [
+    "Energetic people",
+    "Quiet people",
+    "Famous people"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "これは{大切|たいせつ}な{本|ほん}だ。",
+   "en": "This is an important book.",
+   "question": "What is this?",
+   "choices": [
+    "An important book",
+    "A boring book",
+    "A new book"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{店|みせ}は{便利|べんり}だ。",
+   "en": "This shop is convenient.",
+   "question": "What is the shop like?",
+   "choices": [
+    "Convenient",
+    "Far away",
+    "Expensive"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "あの{人|ひと}は{親切|しんせつ}だ。",
+   "en": "That person is kind.",
+   "question": "What is that person like?",
+   "choices": [
+    "Kind",
+    "Strange",
+    "Famous"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "これは{簡単|かんたん}な{問題|もんだい}だ。",
+   "en": "This is an easy problem.",
+   "question": "How is the problem?",
+   "choices": [
+    "Easy",
+    "Difficult",
+    "Important"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{町|まち}は{静|しず}かじゃない。",
+   "en": "This town is not quiet.",
+   "question": "What does the speaker say about the town?",
+   "choices": [
+    "It's not quiet",
+    "It's quiet",
+    "It's convenient"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "あの{店|みせ}は{有名|ゆうめい}だ。",
+   "en": "That shop is famous.",
+   "question": "What does the speaker say about that shop?",
+   "choices": [
+    "It's famous",
+    "It's quiet",
+    "It's convenient"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "これは{静|しず}かな{部屋|へや}だ。",
+    "en": "This is a quiet room."
+   },
+   "b": {
+    "ja": "この{部屋|へや}は{静|しず}かだ。",
+    "en": "This room is quiet."
+   },
+   "contrast": "attributive な + noun vs predicate だ"
+  },
+  {
+   "a": {
+    "ja": "この{町|まち}は{静|しず}かだ。",
+    "en": "This town is quiet."
+   },
+   "b": {
+    "ja": "この{町|まち}は{静|しず}かじゃない。",
+    "en": "This town is not quiet."
+   },
+   "contrast": "positive vs negative"
+  },
+  {
+   "a": {
+    "ja": "この{店|みせ}は{便利|べんり}だ。",
+    "en": "This shop is convenient."
+   },
+   "b": {
+    "ja": "この{店|みせ}は{便利|べんり}。",
+    "en": "This shop is convenient."
+   },
+   "contrast": "sentence-final だ vs omitted だ (casual)"
+  },
+  {
+   "a": {
+    "ja": "これは{大切|たいせつ}な{本|ほん}だ。",
+    "en": "This is an important book."
+   },
+   "b": {
+    "ja": "この{本|ほん}は{大切|たいせつ}だ。",
+    "en": "This book is important."
+   },
+   "contrast": "attributive な + noun vs predicate だ"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "どんな{人|ひと}が{好|す}き？",
+   "cue": "Say you like quiet people.",
+   "answers": [
+    "{静|しず}かな{人|ひと}が{好|す}き。",
+    "{静|しず}かな{人|ひと}が{好|す}きだよ。"
+   ],
+   "target": "な-adjective before a noun"
+  },
+  {
+   "partner": "この{部屋|へや}、うるさい？",
+   "cue": "Say it's quiet.",
+   "answers": [
+    "{静|しず}かだよ。",
+    "{静|しず}か。"
+   ],
+   "target": "な-adjective predicate"
+  },
+  {
+   "partner": "あの{人|ひと}、どう？",
+   "cue": "Say they're famous.",
+   "answers": [
+    "{有名|ゆうめい}だよ。",
+    "{有名|ゆうめい}。"
+   ],
+   "target": "な-adjective predicate"
+  },
+  {
+   "partner": "これ、{大切|たいせつ}？",
+   "cue": "Say it's not important.",
+   "answers": [
+    "{大切|たいせつ}じゃないよ。",
+    "{大切|たいせつ}じゃない。"
+   ],
+   "target": "negative predicate"
+  },
+  {
+   "partner": "この{本|ほん}、{難|むずか}しい？",
+   "cue": "Say it's easy.",
+   "answers": [
+    "{簡単|かんたん}だよ。",
+    "{簡単|かんたん}。"
+   ],
+   "target": "な-adjective predicate"
+  },
+  {
+   "partner": "その{店|みせ}、どう？",
+   "cue": "Say it's convenient.",
+   "answers": [
+    "{便利|べんり}だよ。",
+    "{便利|べんり}。"
+   ],
+   "target": "な-adjective predicate"
+  },
+  {
+   "partner": "この{町|まち}、どう？",
+   "cue": "Say it's pretty/clean.",
+   "answers": [
+    "きれいだよ。",
+    "きれい。"
+   ],
+   "target": "な-adjective predicate"
+  },
+  {
+   "partner": "どんな{本|ほん}が{好|す}き？",
+   "cue": "Say you like easy books.",
+   "answers": [
+    "{簡単|かんたん}な{本|ほん}が{好|す}き。",
+    "{簡単|かんたん}な{本|ほん}が{好|す}きだよ。"
+   ],
+   "target": "な-adjective before a noun"
+  }
+ ],
+ "convo": {
+  "situation": "You're talking with a friend about a new shop you went to.",
+  "partner_role": "friend",
+  "partner_plan": "Ask about the shop and the people there so the learner can use な adjectives to describe them.",
+  "opener": "その{店|みせ}、どう？",
+  "target": "な-adjective predicate and attributive forms"
+ },
+ "_review": {
+  "issues": [],
+  "problems": [],
+  "tokens": 43771,
+  "seconds": 421
+ }
+}

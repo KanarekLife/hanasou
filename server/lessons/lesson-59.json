@@ -1,0 +1,244 @@
+{
+ "id": "lesson-59",
+ "number": 59,
+ "title": "The colloquial usages of だって",
+ "part": "Part 4: Adding Spices and \"The Rest\"",
+ "url": "https://yoku.bi/Section2/Part4/Lesson59.html",
+ "register": "polite",
+ "kind": "understand",
+ "focus": "Practice recognizing the two casual uses of だって: at the start of a sentence for an excuse or 'I mean', and after nouns/verbs (as たって) to mean 'even' or 'even if'. These are casual, so listen for the tone of friendly spoken Japanese.",
+ "vocab": [
+  {
+   "ja": "{私|わたし}",
+   "en": "I"
+  },
+  {
+   "ja": "{お腹|おなか}",
+   "en": "belly; stomach"
+  },
+  {
+   "ja": "{行|い}く",
+   "en": "to go"
+  },
+  {
+   "ja": "{高|たか}い",
+   "en": "expensive, high"
+  },
+  {
+   "ja": "{買|か}う",
+   "en": "to buy"
+  },
+  {
+   "ja": "{変|へん}",
+   "en": "weird, strange"
+  },
+  {
+   "ja": "{子供|こども}",
+   "en": "child"
+  },
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "{忙|いそが}しい",
+   "en": "busy"
+  },
+  {
+   "ja": "{分|わ}かる",
+   "en": "to understand, to know"
+  },
+  {
+   "ja": "{疲|つか}れる",
+   "en": "to get tired"
+  },
+  {
+   "ja": "{眠|ねむ}い",
+   "en": "sleepy"
+  },
+  {
+   "ja": "{宿題|しゅくだい}",
+   "en": "homework"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "だって、{お腹|おなか}が{空|す}いたんだもん。",
+   "en": "But I'm hungry...",
+   "question": "What is the speaker doing with だって?",
+   "choices": [
+    "Giving a reason/excuse",
+    "Saying 'even'",
+    "Quoting someone"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}だって{行|い}きたいよ。",
+   "en": "Even I want to go.",
+   "question": "What does the speaker imply about other people?",
+   "choices": [
+    "Others probably want to go too",
+    "Only the speaker wants to go",
+    "The speaker does not want to go"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "どんなに{高|たか}くたって{買|か}うよ。",
+   "en": "No matter how expensive it is, I'll buy it.",
+   "question": "What does たって mean here?",
+   "choices": [
+    "Even if / no matter",
+    "Because",
+    "Quoting"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "だって、{変|へん}じゃない？",
+   "en": "I mean, don't you think it's weird?",
+   "question": "What is the speaker doing with だって?",
+   "choices": [
+    "Introducing an opinion/reason",
+    "Saying 'even'",
+    "Asking a yes/no question"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{子供|こども}だってできるよ。",
+   "en": "Even a child can do it.",
+   "question": "What does this imply about adults?",
+   "choices": [
+    "Adults can definitely do it",
+    "Adults cannot do it",
+    "Only children can do it"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{雨|あめ}が{降|ふ}ったって{行|い}くよ。",
+   "en": "Even if it rains, I'll go.",
+   "question": "What will the speaker do if it rains?",
+   "choices": [
+    "They will still go",
+    "They will not go",
+    "They will wait"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "だって、{忙|いそが}しかったんだよ。",
+   "en": "But I was busy!",
+   "question": "Why does the speaker say だって?",
+   "choices": [
+    "To give an excuse",
+    "To say 'even'",
+    "To quote someone"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}だって{分|わ}からないよ。",
+   "en": "Even I don't know.",
+   "question": "What does だって add to the meaning?",
+   "choices": [
+    "Emphasizes that the speaker also doesn't know",
+    "Says only the speaker doesn't know",
+    "Says the speaker knows"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "だって、{疲|つか}れてるんだ。",
+    "en": "But I'm tired..."
+   },
+   "b": {
+    "ja": "でも、{疲|つか}れてるんだ。",
+    "en": "But I'm tired..."
+   },
+   "contrast": "だって as a casual excuse vs でも as a neutral 'but'"
+  },
+  {
+   "a": {
+    "ja": "{私|わたし}だってできるよ。",
+    "en": "Even I can do it."
+   },
+   "b": {
+    "ja": "{私|わたし}でもできるよ。",
+    "en": "Even I can do it."
+   },
+   "contrast": "だって as casual 'even' vs でも as standard 'even'"
+  },
+  {
+   "a": {
+    "ja": "{高|たか}くたって{買|か}うよ。",
+    "en": "Even if it's expensive, I'll buy it."
+   },
+   "b": {
+    "ja": "{高|たか}くても{買|か}うよ。",
+    "en": "Even if it's expensive, I'll buy it."
+   },
+   "contrast": "たって casual 'even if' vs ても standard 'even if'"
+  },
+  {
+   "a": {
+    "ja": "{私|わたし}だって{行|い}くよ。",
+    "en": "Even I'm going."
+   },
+   "b": {
+    "ja": "{私|わたし}も{行|い}くよ。",
+    "en": "I'm going too."
+   },
+   "contrast": "だって adds 'even' emphasis vs も neutral 'also'"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{宿題|しゅくだい}やった？",
+   "cue": "Say that even you haven't done it (you are usually diligent).",
+   "answers": [
+    "{私|わたし}だってやってないよ。",
+    "{私|わたし}だってまだやってないよ。"
+   ],
+   "target": "だって (even) after noun"
+  },
+  {
+   "partner": "{早|はや}く{起|お}きて！",
+   "cue": "Give an excuse: you're still sleepy.",
+   "answers": [
+    "だって、まだ{眠|ねむ}いんだもん。",
+    "だって、まだ{眠|ねむ}いんだ。"
+   ],
+   "target": "だって as excuse at sentence start"
+  },
+  {
+   "partner": "このケーキ、{食|た}べてもいい？",
+   "cue": "Say that it's okay even if you eat it, using casual 'even if'.",
+   "answers": [
+    "{食|た}べたっていいよ。",
+    "{食|た}べたっていいんだよ。"
+   ],
+   "target": "たって (even if) after verb"
+  }
+ ],
+ "convo": null,
+ "_review": {
+  "issues": [
+   "Fixed pair 1 to use んだ instead of んだもん in both lines, so the minimal pair contrasts only だって/でも and both lines sound natural.",
+   "Clarified the gloss for お腹 from 'stomach (when hungry)' to 'belly; stomach' to match actual meaning.",
+   "Added common natural alternatives to respond answers where only one answer was listed."
+  ],
+  "problems": [],
+  "tokens": 25719,
+  "seconds": 229
+ }
+}

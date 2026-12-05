@@ -1,0 +1,301 @@
+{
+ "id": "lesson-43",
+ "number": 43,
+ "title": "Likeness and hearsay with みたい, らしい, ぽい, and そう",
+ "part": "Part 3: Growing Our Sentences",
+ "url": "https://yoku.bi/Section2/Part3/Lesson43.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice expressing likeness, seeming, and hearsay with みたい, らしい, っぽい, and そう. Notice which one fits: みたい for looks like, らしい for typical/seems based on evidence or hearsay, っぽい for -ish, and そう for seeming from impression or hearsay.",
+ "vocab": [
+  {
+   "ja": "{先生|せんせい}",
+   "en": "teacher"
+  },
+  {
+   "ja": "{今日|きょう}",
+   "en": "today"
+  },
+  {
+   "ja": "{来|く}る",
+   "en": "to come"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{大人|おとな}",
+   "en": "adult"
+  },
+  {
+   "ja": "{子供|こども}",
+   "en": "child"
+  },
+  {
+   "ja": "おいしい",
+   "en": "delicious"
+  },
+  {
+   "ja": "{店|みせ}",
+   "en": "shop"
+  },
+  {
+   "ja": "{休|やす}み",
+   "en": "rest, closed"
+  },
+  {
+   "ja": "{名前|なまえ}",
+   "en": "name"
+  },
+  {
+   "ja": "{日本人|にほんじん}",
+   "en": "Japanese person"
+  },
+  {
+   "ja": "{話|はな}す",
+   "en": "to speak"
+  },
+  {
+   "ja": "{女|おんな}",
+   "en": "woman, female"
+  },
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "ケーキ",
+   "en": "cake"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "あの{人|ひと}は{日本人|にほんじん}みたいです。",
+   "en": "That person seems Japanese.",
+   "question": "What does the speaker think about that person?",
+   "choices": [
+    "They are definitely Japanese",
+    "They look Japanese, but the speaker is not sure",
+    "They are not Japanese"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "これは{子供|こども}っぽい{映画|えいが}ですね。",
+   "en": "This is a childish movie, isn't it?",
+   "question": "What does the speaker think of the movie?",
+   "choices": [
+    "It is a movie made for adults",
+    "It has a childish feel",
+    "It is a movie about children"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "あの{店|みせ}のケーキはおいしそうです。",
+   "en": "That shop's cake looks delicious.",
+   "question": "How does the speaker know about the cake?",
+   "choices": [
+    "They heard about it from someone",
+    "They saw it and got an impression",
+    "They tasted it already"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{明日|あした}は{雨|あめ}が{降|ふ}るそうです。",
+   "en": "I heard that it will rain tomorrow.",
+   "question": "How did the speaker get this information?",
+   "choices": [
+    "They saw dark clouds",
+    "Someone told them",
+    "They are guessing from the weather now"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "この{名前|なまえ}は{日本人|にほんじん}らしい{名前|なまえ}ですね。",
+   "en": "This name seems like a typical Japanese name, doesn't it?",
+   "question": "What does the speaker think about the name?",
+   "choices": [
+    "It sounds like a typical Japanese name",
+    "It is definitely a Japanese name",
+    "It does not sound Japanese at all"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "あの{子|こ}は{大人|おとな}みたいに{話|はな}します。",
+   "en": "That child speaks like an adult.",
+   "question": "How does that child speak?",
+   "choices": [
+    "In a childish way",
+    "In a way that resembles an adult",
+    "Only to adults"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{田中|たなか}さんは{今日|きょう}{来|こ}ないらしいです。",
+   "en": "I heard that Tanaka-san is not coming today.",
+   "question": "How does the speaker know that Tanaka-san is not coming?",
+   "choices": [
+    "They saw him absent",
+    "Someone told them",
+    "They are guessing"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "あの{子|こ}はあまり{女|おんな}の{子|こ}っぽくないですね。",
+   "en": "That child does not seem very feminine, does she?",
+   "question": "What does the speaker think about the child?",
+   "choices": [
+    "The child looks very feminine",
+    "The child does not look feminine",
+    "The child is definitely a boy"
+   ],
+   "answer": 1
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "あの{人|ひと}は{日本人|にほんじん}みたいです。",
+    "en": "That person looks Japanese."
+   },
+   "b": {
+    "ja": "あの{人|ひと}は{日本人|にほんじん}らしいです。",
+    "en": "That person seems Japanese (based on typical traits or hearsay)."
+   },
+   "contrast": "みたい (appearance) vs らしい (typical/hearsay)"
+  },
+  {
+   "a": {
+    "ja": "あの{人|ひと}は{子供|こども}っぽいです。",
+    "en": "That person is childish."
+   },
+   "b": {
+    "ja": "あの{人|ひと}は{子供|こども}みたいです。",
+    "en": "That person is like a child."
+   },
+   "contrast": "っぽい (subjective -ish) vs みたい (resembles)"
+  },
+  {
+   "a": {
+    "ja": "このスープはおいしそうです。",
+    "en": "This soup looks delicious."
+   },
+   "b": {
+    "ja": "このスープはおいしいそうです。",
+    "en": "I heard that this soup is delicious."
+   },
+   "contrast": "そう (impression from appearance) vs そう (hearsay)"
+  },
+  {
+   "a": {
+    "ja": "あの{人|ひと}は{女|おんな}っぽいです。",
+    "en": "That person is womanish (subjective)."
+   },
+   "b": {
+    "ja": "あの{人|ひと}は{女|おんな}らしいです。",
+    "en": "That person is womanly (typical of a woman)."
+   },
+   "contrast": "っぽい (subjective -ish) vs らしい (typical of)"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "あの{人|ひと}は{先生|せんせい}ですか？",
+   "cue": "Say 'He seems like a teacher' (based on how he looks).",
+   "answers": [
+    "あの{人|ひと}は{先生|せんせい}みたいです。",
+    "はい、{先生|せんせい}みたいです。"
+   ],
+   "target": "みたい"
+  },
+  {
+   "partner": "{田中|たなか}さんは{今日|きょう}、{来|き}ますか？",
+   "cue": "Say 'I heard that Tanaka-san is not coming today.'",
+   "answers": [
+    "{田中|たなか}さんは{今日|きょう}{来|こ}ないらしいです。",
+    "いいえ、{田中|たなか}さんは{今日|きょう}{来|こ}ないらしいです。"
+   ],
+   "target": "らしい (hearsay)"
+  },
+  {
+   "partner": "この{映画|えいが}は{大人|おとな}の{映画|えいが}ですか？",
+   "cue": "Say 'No, it is a childish movie.'",
+   "answers": [
+    "いいえ、{子供|こども}っぽい{映画|えいが}です。",
+    "いいえ、{子供|こども}っぽいです。"
+   ],
+   "target": "っぽい"
+  },
+  {
+   "partner": "このケーキはどうですか？",
+   "cue": "Say 'It looks delicious.'",
+   "answers": [
+    "おいしそうです。",
+    "このケーキはおいしそうです。"
+   ],
+   "target": "そう (impression)"
+  },
+  {
+   "partner": "あの{店|みせ}は{今日|きょう}{休|やす}みですか？",
+   "cue": "Say 'I heard that shop is closed today.'",
+   "answers": [
+    "あの{店|みせ}は{今日|きょう}{休|やす}みだそうです。",
+    "はい、{休|やす}みだそうです。"
+   ],
+   "target": "そう (hearsay)"
+  },
+  {
+   "partner": "この{名前|なまえ}は{変|へん}ですか？",
+   "cue": "Say 'No, it is a very Japanese-like name.'",
+   "answers": [
+    "いいえ、とても{日本人|にほんじん}らしい{名前|なまえ}です。",
+    "いいえ、{日本人|にほんじん}らしい{名前|なまえ}です。"
+   ],
+   "target": "らしい (typical)"
+  },
+  {
+   "partner": "あの{子|こ}は{大人|おとな}ですか？",
+   "cue": "Say 'No, but he speaks like an adult.'",
+   "answers": [
+    "いいえ、でも{大人|おとな}みたいに{話|はな}します。",
+    "いいえ、{大人|おとな}みたいに{話|はな}します。"
+   ],
+   "target": "みたい (adverbial)"
+  },
+  {
+   "partner": "あの{子|こ}はまだ{子供|こども}ですか？",
+   "cue": "Say 'No, he seems mature (adult-like).'",
+   "answers": [
+    "いいえ、{大人|おとな}っぽいです。",
+    "いいえ、{大人|おとな}っぽい{子|こ}です。"
+   ],
+   "target": "っぽい"
+  }
+ ],
+ "convo": {
+  "situation": "You are chatting with a colleague about a new coworker you haven't met. Your colleague has heard about the coworker and will ask for your impressions from a photo.",
+  "partner_role": "Colleague",
+  "partner_plan": "Ask the learner what the new coworker looks like in the photo, mention something you heard about the coworker, and react naturally when the learner uses みたい, らしい, っぽい, or そう. Keep turns short and polite.",
+  "opener": "あの{新|あたら}しい{人|ひと}の{写真|しゃしん}、{見|み}ましたか？",
+  "target": "みたい, らしい, っぽい, そう for impressions and hearsay"
+ },
+ "_review": {
+  "issues": [
+   "Listen item 5: この名前は日本人らしいですね is slightly unnatural/ambiguous for 'typical Japanese name'; changed to この名前は日本人らしい名前ですね.",
+   "Listen item 8: added あまり to better match 'not very feminine' and sound more natural.",
+   "Pair 1b: reworded English gloss for clarity and naturalness.",
+   "Respond item 1: removed 新しい from the partner's question so it matches the cue and target answer without introducing irrelevant newness.",
+   "Respond item 8: added まだ to the partner's question to make 'Is that child still a child?' natural."
+  ],
+  "problems": [],
+  "tokens": 36681,
+  "seconds": 306
+ }
+}

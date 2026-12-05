@@ -1,0 +1,293 @@
+{
+ "id": "lesson-57",
+ "number": 57,
+ "title": "Auxiliaries of regret and peace of mind with てしまう and ておく",
+ "part": "Part 4: Adding Spices and \"The Rest\"",
+ "url": "https://yoku.bi/Section2/Part4/Lesson57.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice using てしまう to mark an action as complete and often regrettable, and ておく to mark an action done in advance or left as is for later. Notice how てしまう implies an irreversible result, while ておく implies purposeful preparation.",
+ "vocab": [
+  {
+   "ja": "{宿題|しゅくだい}",
+   "en": "homework"
+  },
+  {
+   "ja": "{財布|さいふ}",
+   "en": "wallet"
+  },
+  {
+   "ja": "{鍵|かぎ}",
+   "en": "key"
+  },
+  {
+   "ja": "{準備|じゅんび}",
+   "en": "preparation"
+  },
+  {
+   "ja": "{忘|わす}れる",
+   "en": "to forget"
+  },
+  {
+   "ja": "なくす",
+   "en": "to lose"
+  },
+  {
+   "ja": "{読|よ}む",
+   "en": "to read"
+  },
+  {
+   "ja": "{書|か}く",
+   "en": "to write"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{全部|ぜんぶ}",
+   "en": "all"
+  },
+  {
+   "ja": "{窓|まど}",
+   "en": "window"
+  },
+  {
+   "ja": "{閉|し}める",
+   "en": "to close"
+  },
+  {
+   "ja": "{写真|しゃしん}",
+   "en": "photo"
+  },
+  {
+   "ja": "{撮|と}る",
+   "en": "to take (a photo)"
+  },
+  {
+   "ja": "{買|か}う",
+   "en": "to buy"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{財布|さいふ}を{忘|わす}れてしまいました。",
+   "en": "I ended up forgetting my wallet.",
+   "question": "Did the speaker intend to forget the wallet?",
+   "choices": [
+    "No, it was an accident",
+    "Yes, they meant to",
+    "They still have it"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{準備|じゅんび}しておきます。",
+   "en": "I will prepare (in advance).",
+   "question": "When is the preparation being done?",
+   "choices": [
+    "After the event",
+    "Before the event",
+    "Not at all"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "ケーキを{全部|ぜんぶ}{食|た}べてしまいました。",
+   "en": "I ended up eating all the cake.",
+   "question": "How does the speaker probably feel?",
+   "choices": [
+    "Regretful",
+    "Hungry",
+    "Bored"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{窓|まど}を{閉|し}めておきました。",
+   "en": "I closed the window (and left it closed).",
+   "question": "What is the state of the window now?",
+   "choices": [
+    "Open",
+    "Closed",
+    "Broken"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{宿題|しゅくだい}を{全部|ぜんぶ}やってしまいました。",
+   "en": "I ended up doing all my homework (completely).",
+   "question": "Is the homework finished?",
+   "choices": [
+    "Yes, completely",
+    "No, not started",
+    "Only partly"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{本|ほん}を{読|よ}んでおいてください。",
+   "en": "Please read this book (in advance).",
+   "question": "Why should the listener read the book?",
+   "choices": [
+    "To prepare for something later",
+    "To forget it",
+    "To return it"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{鍵|かぎ}をなくしてしまいました。",
+   "en": "I lost my key (and it's gone).",
+   "question": "What is the situation with the key?",
+   "choices": [
+    "It is safely kept",
+    "It is lost and gone",
+    "It was never owned"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "メモを{書|か}いておきました。",
+   "en": "I wrote a memo (and left it for later).",
+   "question": "Why did the speaker write the memo?",
+   "choices": [
+    "To remember later",
+    "To throw away",
+    "To send now"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{窓|まど}を{閉|し}めてしまいました。",
+    "en": "I ended up closing the window (and regret it)."
+   },
+   "b": {
+    "ja": "{窓|まど}を{閉|し}めておきました。",
+    "en": "I closed the window (and left it closed in preparation)."
+   },
+   "contrast": "てしまう (accidental/unwanted result) vs ておく (intentional preparation)"
+  },
+  {
+   "a": {
+    "ja": "{写真|しゃしん}を{撮|と}ってしまいました。",
+    "en": "I ended up taking a photo (maybe by mistake)."
+   },
+   "b": {
+    "ja": "{写真|しゃしん}を{撮|と}っておきました。",
+    "en": "I took a photo (and saved it for later)."
+   },
+   "contrast": "てしまう (unintended) vs ておく (purposeful advance action)"
+  },
+  {
+   "a": {
+    "ja": "パンを{買|か}ってしまいました。",
+    "en": "I ended up buying bread (impulse buy)."
+   },
+   "b": {
+    "ja": "パンを{買|か}っておきました。",
+    "en": "I bought bread (and set it aside for later)."
+   },
+   "contrast": "てしまう (impulsive/regrettable) vs ておく (planned preparation)"
+  },
+  {
+   "a": {
+    "ja": "メモを{書|か}いてしまいました。",
+    "en": "I ended up writing a memo (maybe I didn't need to)."
+   },
+   "b": {
+    "ja": "メモを{書|か}いておきました。",
+    "en": "I wrote a memo (for later use)."
+   },
+   "contrast": "てしまう (unwanted/unnecessary completion) vs ておく (purposeful advance action)"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "あ、{財布|さいふ}は？",
+   "cue": "Say you accidentally left it at home.",
+   "answers": [
+    "{家|いえ}に{忘|わす}れてきてしまいました。",
+    "{家|いえ}に{置|お}いてきてしまいました。"
+   ],
+   "target": "てしまう"
+  },
+  {
+   "partner": "{明日|あした}の{準備|じゅんび}、{大丈夫|だいじょうぶ}ですか。",
+   "cue": "Say you'll prepare now in advance.",
+   "answers": [
+    "これから{準備|じゅんび}しておきます。"
+   ],
+   "target": "ておく"
+  },
+  {
+   "partner": "この{本|ほん}、どうしますか。",
+   "cue": "Tell them to read it beforehand.",
+   "answers": [
+    "{読|よ}んでおいてください。"
+   ],
+   "target": "ておく"
+  },
+  {
+   "partner": "ケーキ、まだありますか。",
+   "cue": "Say you ended up eating it all.",
+   "answers": [
+    "すみません、{全部|ぜんぶ}{食|た}べてしまいました。"
+   ],
+   "target": "てしまう"
+  },
+  {
+   "partner": "この{部屋|へや}、{寒|さむ}いですね。",
+   "cue": "Say you'll close the window and leave it closed.",
+   "answers": [
+    "{窓|まど}を{閉|し}めておきます。"
+   ],
+   "target": "ておく"
+  },
+  {
+   "partner": "あれ、{鍵|かぎ}は？",
+   "cue": "Say you lost it and it's gone.",
+   "answers": [
+    "{鍵|かぎ}をなくしてしまいました。"
+   ],
+   "target": "てしまう"
+  },
+  {
+   "partner": "もう{読|よ}みましたか。",
+   "cue": "Say you ended up reading it all in one day.",
+   "answers": [
+    "はい、{一日|いちにち}で{全部|ぜんぶ}{読|よ}んでしまいました。"
+   ],
+   "target": "てしまう"
+  },
+  {
+   "partner": "メモ、いりますか。",
+   "cue": "Say you already wrote it down for later.",
+   "answers": [
+    "もうメモを{書|か}いておきました。",
+    "メモしておきました。"
+   ],
+   "target": "ておく"
+  }
+ ],
+ "convo": {
+  "situation": "You are getting ready for a trip with a friend. Your friend asks about the preparations.",
+  "partner_role": "Your friend",
+  "partner_plan": "Ask if the learner has prepared things like tickets, snacks, or camera. After the learner says they did something in advance, mention that you forgot something or did something accidentally, prompting the learner to react using てしまう or ておく.",
+  "opener": "{明日|あした}の{準備|じゅんび}、できていますか。",
+  "target": "てしまう / ておく"
+ },
+ "_review": {
+  "issues": [
+   "Changed listen #2 from 準備をしておきます to 準備しておきます for naturalness.",
+   "Added 全部 to listen #5 so the Japanese matches the English 'completely' and the comprehension answer.",
+   "Fixed pair #4's English and contrast to better match the Japanese: 'maybe I wrote it by mistake' was unnatural for メモを書く, so it is now 'maybe I didn't need to' and the contrast is 'unwanted/unnecessary completion' vs 'purposeful advance action'."
+  ],
+  "problems": [],
+  "tokens": 35223,
+  "seconds": 327
+ }
+}

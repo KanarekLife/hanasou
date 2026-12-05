@@ -1,0 +1,292 @@
+{
+ "id": "lesson-35",
+ "number": 35,
+ "title": "Generic nouns and nominalization with 事, 物, ところ, and の",
+ "part": "Part 3: Growing Our Sentences",
+ "url": "https://yoku.bi/Section2/Part3/Lesson35.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "This lesson is about turning actions and descriptions into nouns with こと, の, もの, and ところ. Notice how こと and の work like English '-ing', while もの points to tangible things and ところ to places or moments.",
+ "vocab": [
+  {
+   "ja": "{事|こと}",
+   "en": "thing (intangible)"
+  },
+  {
+   "ja": "{物|もの}",
+   "en": "thing (tangible)"
+  },
+  {
+   "ja": "{所|ところ}",
+   "en": "place/moment"
+  },
+  {
+   "ja": "{歌|うた}",
+   "en": "song"
+  },
+  {
+   "ja": "{歌|うた}う",
+   "en": "to sing"
+  },
+  {
+   "ja": "{好|す}き",
+   "en": "liking"
+  },
+  {
+   "ja": "{甘|あま}い",
+   "en": "sweet"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{赤|あか}い",
+   "en": "red"
+  },
+  {
+   "ja": "{買|か}う",
+   "en": "to buy"
+  },
+  {
+   "ja": "{見|み}る",
+   "en": "to see/watch"
+  },
+  {
+   "ja": "{待|ま}つ",
+   "en": "to wait"
+  },
+  {
+   "ja": "{来|く}る",
+   "en": "to come"
+  },
+  {
+   "ja": "{聞|き}く",
+   "en": "to hear/listen"
+  },
+  {
+   "ja": "{静|しず}か",
+   "en": "quiet"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{歌|うた}を{歌|うた}うのが{好|す}きです。",
+   "en": "I like singing songs.",
+   "question": "What does the speaker like doing?",
+   "choices": [
+    "Singing songs",
+    "Listening to songs",
+    "Writing songs"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{甘|あま}い{物|もの}が{食|た}べたいです。",
+   "en": "I want to eat something sweet.",
+   "question": "What does the speaker want to do?",
+   "choices": [
+    "Eat something sweet",
+    "Drink something sweet",
+    "Buy something sweet"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "ちょうどいい{所|ところ}に{来|き}ました。",
+   "en": "You came at just the right moment.",
+   "question": "What does the speaker mean?",
+   "choices": [
+    "The person arrived at the right moment",
+    "The person arrived at the wrong place",
+    "The person is late"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{赤|あか}いのを{買|か}いました。",
+   "en": "I bought the red one.",
+   "question": "What did the speaker buy?",
+   "choices": [
+    "The red one",
+    "A red thing",
+    "Red paper"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{彼|かれ}が{来|く}るのを{待|ま}っています。",
+   "en": "I am waiting for him to come.",
+   "question": "What is the speaker doing?",
+   "choices": [
+    "Waiting for him to come",
+    "Waiting for him to leave",
+    "Waiting for the bus"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{歌|うた}を{聞|き}いたことがあります。",
+   "en": "I have heard this song before.",
+   "question": "What does the speaker say?",
+   "choices": [
+    "They have heard this song before",
+    "They will hear this song soon",
+    "They don't know this song"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{静|しず}かな{所|ところ}が{好|す}きです。",
+   "en": "I like quiet places.",
+   "question": "What does the speaker like?",
+   "choices": [
+    "Quiet places",
+    "Quiet things",
+    "Quiet times"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{食|た}べる{物|もの}を{買|か}いました。",
+   "en": "I bought something to eat.",
+   "question": "What did the speaker buy?",
+   "choices": [
+    "Something to eat",
+    "Something to drink",
+    "Something to wear"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{甘|あま}い{物|もの}が{食|た}べたいです。",
+    "en": "I want to eat something sweet."
+   },
+   "b": {
+    "ja": "{甘|あま}いのが{食|た}べたいです。",
+    "en": "I want to eat the sweet one."
+   },
+   "contrast": "もの (tangible thing) vs の (replacing an understood thing)"
+  },
+  {
+   "a": {
+    "ja": "{歌|うた}を{歌|うた}うことが{好|す}きです。",
+    "en": "I like singing songs."
+   },
+   "b": {
+    "ja": "{歌|うた}を{歌|うた}うのが{好|す}きです。",
+    "en": "I like singing songs."
+   },
+   "contrast": "こと vs の as nominalizer for an action"
+  },
+  {
+   "a": {
+    "ja": "{見|み}たい{所|ところ}があります。",
+    "en": "There is a place I want to see."
+   },
+   "b": {
+    "ja": "{見|み}たい{物|もの}があります。",
+    "en": "There is something I want to see."
+   },
+   "contrast": "ところ (place) vs もの (tangible thing)"
+  },
+  {
+   "a": {
+    "ja": "{見|み}たことを{話|はな}しました。",
+    "en": "I talked about what I saw."
+   },
+   "b": {
+    "ja": "{見|み}たのを{話|はな}しました。",
+    "en": "I talked about what I saw."
+   },
+   "contrast": "こと vs の as nominalizer for a past action"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{甘|あま}い{物|もの}はお{好|す}きですか。",
+   "cue": "Say you want to eat something sweet.",
+   "answers": [
+    "はい、{甘|あま}い{物|もの}が{食|た}べたいです。"
+   ],
+   "target": "もの for tangible thing"
+  },
+  {
+   "partner": "{週末|しゅうまつ}は{何|なに}をしますか。",
+   "cue": "Say you like watching movies.",
+   "answers": [
+    "{映画|えいが}を{見|み}ることが{好|す}きです。",
+    "{映画|えいが}を{見|み}るのが{好|す}きです。"
+   ],
+   "target": "こと/の nominalizer"
+  },
+  {
+   "partner": "どこか{行|い}きたい{所|ところ}はありますか。",
+   "cue": "Say there is a place you want to go.",
+   "answers": [
+    "{行|い}きたい{所|ところ}があります。"
+   ],
+   "target": "ところ for place"
+  },
+  {
+   "partner": "ペンは{赤|あか}いのと{黒|くろ}いのがありますが、どちらがいいですか。",
+   "cue": "Say you want the red one.",
+   "answers": [
+    "{赤|あか}いのをお{願|ねが}いします。",
+    "{赤|あか}いのがいいです。"
+   ],
+   "target": "の as replacement"
+  },
+  {
+   "partner": "{日本|にほん}の{食|た}べ{物|もの}で{何|なに}が{食|た}べたいですか。",
+   "cue": "Say you want to eat something delicious.",
+   "answers": [
+    "{美味|おい}しい{物|もの}が{食|た}べたいです。"
+   ],
+   "target": "もの for tangible thing"
+  },
+  {
+   "partner": "この{歌|うた}を{聞|き}いたことはありますか。",
+   "cue": "Say yes, you have heard it before.",
+   "answers": [
+    "はい、{聞|き}いたことがあります。"
+   ],
+   "target": "たことがある"
+  },
+  {
+   "partner": "{今|いま}どこにいますか。",
+   "cue": "Say you are in a quiet place.",
+   "answers": [
+    "{静|しず}かな{所|ところ}にいます。"
+   ],
+   "target": "ところ for place"
+  },
+  {
+   "partner": "{何|なに}を{待|ま}っていますか。",
+   "cue": "Say you are waiting for the bus to come.",
+   "answers": [
+    "バスが{来|く}るのを{待|ま}っています。"
+   ],
+   "target": "の as nominalizer with verb"
+  }
+ ],
+ "convo": {
+  "situation": "A colleague is asking about your weekend and your tastes while you wait for a meeting to start.",
+  "partner_role": "Colleague",
+  "partner_plan": "Ask what the learner likes to do, what food they want, what kind of place they like, and whether they have done something before, so the learner can use こと, の, もの, ところ naturally.",
+  "opener": "{週末|しゅうまつ}は{何|なに}をしましたか。",
+  "target": "こと / の / もの / ところ in polite speech"
+ },
+ "_review": {
+  "issues": [
+   "Changed kanji 事 to hiragana こと in grammatical patterns (ことがある, nominalizer こと) because native Japanese normally writes these as kana; the vocabulary entry 事/こと remains for recognition.",
+   "Changed the English gloss for 見たい物があります from 'There is a thing I want to see' to 'There is something I want to see' to match natural English usage."
+  ],
+  "problems": [],
+  "tokens": 33020,
+  "seconds": 280
+ }
+}

@@ -1,0 +1,297 @@
+{
+ "id": "lesson-36",
+ "number": 36,
+ "title": "Making lists with や, とか, など, と, か, and に",
+ "part": "Part 3: Growing Our Sentences",
+ "url": "https://yoku.bi/Section2/Part3/Lesson36.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Notice how different listing particles change the meaning of a list: と states every item, や and とか leave the list open, か offers alternatives, and に groups items as a set. Practice hearing and producing these distinctions in polite everyday situations.",
+ "vocab": [
+  {
+   "ja": "パン",
+   "en": "bread"
+  },
+  {
+   "ja": "{卵|たまご}",
+   "en": "egg"
+  },
+  {
+   "ja": "{食|た}べます",
+   "en": "to eat"
+  },
+  {
+   "ja": "{行|い}きます",
+   "en": "to go"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{買|か}い{物|もの}",
+   "en": "shopping"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "ペン",
+   "en": "pen"
+  },
+  {
+   "ja": "かばん",
+   "en": "bag"
+  },
+  {
+   "ja": "サンドイッチ",
+   "en": "sandwich"
+  },
+  {
+   "ja": "ミルク",
+   "en": "milk"
+  },
+  {
+   "ja": "コーヒー",
+   "en": "coffee"
+  },
+  {
+   "ja": "{野菜|やさい}",
+   "en": "vegetables"
+  },
+  {
+   "ja": "{冷蔵庫|れいぞうこ}",
+   "en": "fridge"
+  },
+  {
+   "ja": "ケーキ",
+   "en": "cake"
+  },
+  {
+   "ja": "{休|やす}み",
+   "en": "rest; day off"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "パンや{卵|たまご}を{食|た}べます。",
+   "en": "I eat bread, eggs, and such.",
+   "question": "Does the speaker eat only bread and eggs?",
+   "choices": [
+    "Yes, only those two.",
+    "No, also other similar things.",
+    "No, they eat neither."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "パンと{卵|たまご}を{食|た}べます。",
+   "en": "I eat bread and eggs.",
+   "question": "Is the list of foods complete?",
+   "choices": [
+    "Yes, exactly bread and eggs.",
+    "No, also other similar things.",
+    "It means bread or eggs."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "パンか{卵|たまご}を{食|た}べます。",
+   "en": "I eat bread or eggs.",
+   "question": "Does the speaker eat both bread and eggs?",
+   "choices": [
+    "Yes, both together.",
+    "No, one of the two.",
+    "No, neither."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{休|やす}みの{日|ひ}は{映画|えいが}とか{買|か}い{物|もの}に{行|い}きます。",
+   "en": "On days off I go to movies, shopping, and such.",
+   "question": "Does the speaker go only to movies and shopping on days off?",
+   "choices": [
+    "Yes, only those two activities.",
+    "No, also other similar activities.",
+    "No, they stay home all day."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "かばんに{本|ほん}やペンなどがあります。",
+   "en": "In my bag there are books, pens, and so on.",
+   "question": "Does the speaker list every item in the bag?",
+   "choices": [
+    "Yes, every item is listed.",
+    "No, there are other similar items too.",
+    "No, the bag is empty."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "サンドイッチにミルクにコーヒーです。",
+   "en": "It's a sandwich, milk, and coffee.",
+   "question": "How are the items presented?",
+   "choices": [
+    "As separate alternatives to choose one from.",
+    "As items that come together as a set.",
+    "As only the last item being real."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{冷蔵庫|れいぞうこ}に{野菜|やさい}やミルクなどがあります。",
+   "en": "In the fridge there are vegetables, milk, and such.",
+   "question": "Is this list exhaustive?",
+   "choices": [
+    "Yes, only vegetables and milk are in the fridge.",
+    "No, there are other similar things too.",
+    "It means 'vegetables or milk'."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "ケーキとか{食|た}べませんか。",
+   "en": "Would you like to eat something like cake?",
+   "question": "Is cake the only option being offered?",
+   "choices": [
+    "Yes, only cake and nothing else.",
+    "No, cake is one example.",
+    "No, the speaker doesn't want cake."
+   ],
+   "answer": 1
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "パンや{卵|たまご}を{食|た}べます。",
+    "en": "I eat bread, eggs, and such."
+   },
+   "b": {
+    "ja": "パンと{卵|たまご}を{食|た}べます。",
+    "en": "I eat bread and eggs."
+   },
+   "contrast": "や (non-exhaustive) vs と (exhaustive list)"
+  },
+  {
+   "a": {
+    "ja": "パンか{卵|たまご}を{食|た}べます。",
+    "en": "I eat bread or eggs."
+   },
+   "b": {
+    "ja": "パンとか{卵|たまご}とかを{食|た}べます。",
+    "en": "I eat things like bread and eggs."
+   },
+   "contrast": "か (alternative) vs とか (vague non-exhaustive list)"
+  },
+  {
+   "a": {
+    "ja": "{本|ほん}やペンがあります。",
+    "en": "There are books, pens, and such."
+   },
+   "b": {
+    "ja": "{本|ほん}とペンがあります。",
+    "en": "There are books and pens."
+   },
+   "contrast": "や (implies other items) vs と (exactly these items)"
+  },
+  {
+   "a": {
+    "ja": "サンドイッチにミルクにコーヒーです。",
+    "en": "It's a sandwich, milk, and coffee (as a set)."
+   },
+   "b": {
+    "ja": "サンドイッチとミルクとコーヒーです。",
+    "en": "It's a sandwich, milk, and coffee (an exhaustive list)."
+   },
+   "contrast": "に (items as a set/chain) vs と (exhaustive list)"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{朝|あさ}ごはんは{何|なに}を{食|た}べますか。",
+   "cue": "Say you eat bread, eggs, and that kind of thing.",
+   "answers": [
+    "パンや{卵|たまご}を{食|た}べます。"
+   ],
+   "target": "や (non-exhaustive list)"
+  },
+  {
+   "partner": "{毎朝|まいあさ}、{何|なに}を{食|た}べますか。",
+   "cue": "Say you eat exactly bread and eggs, nothing else.",
+   "answers": [
+    "パンと{卵|たまご}を{食|た}べます。"
+   ],
+   "target": "と (exhaustive list)"
+  },
+  {
+   "partner": "{何|なに}を{食|た}べたいですか。",
+   "cue": "Say you want bread or eggs; either one is fine.",
+   "answers": [
+    "パンか{卵|たまご}を{食|た}べたいです。"
+   ],
+   "target": "か (alternatives)"
+  },
+  {
+   "partner": "{休|やす}みの{日|ひ}は{何|なに}をしますか。",
+   "cue": "Say you go to movies, shopping, and that kind of thing.",
+   "answers": [
+    "{映画|えいが}とか{買|か}い{物|もの}に{行|い}きます。"
+   ],
+   "target": "とか (vague list)"
+  },
+  {
+   "partner": "パンが{好|す}きですか。",
+   "cue": "Say you like bread and things like that.",
+   "answers": [
+    "パンなどが{好|す}きです。"
+   ],
+   "target": "など (etc.)"
+  },
+  {
+   "partner": "ご{注文|ちゅうもん}は？",
+   "cue": "Order a sandwich, milk, and coffee as one set.",
+   "answers": [
+    "サンドイッチにミルクにコーヒーをお{願|ねが}いします。"
+   ],
+   "target": "に (listing a set)"
+  },
+  {
+   "partner": "お{腹|なか}がすきましたね。",
+   "cue": "Suggest getting something like cake.",
+   "answers": [
+    "ケーキとか{食|た}べませんか。"
+   ],
+   "target": "とか (one vague example)"
+  },
+  {
+   "partner": "この{仕事|しごと}、できますか。",
+   "cue": "Say you don't know yet whether you can do it or not.",
+   "answers": [
+    "できるかできないか、まだわかりません。"
+   ],
+   "target": "か (alternatives in an embedded question)"
+  }
+ ],
+ "convo": {
+  "situation": "You are chatting with a colleague during a break. Your colleague asks about your eating habits and days off.",
+  "partner_role": "A friendly colleague",
+  "partner_plan": "Ask the learner what they usually eat for breakfast, what they like, or what they do on days off. If the learner lists only one thing, ask 'ほかには？' or 'それだけですか？' to prompt a longer list. Use polite Japanese and keep questions simple.",
+  "opener": "{朝|あさ}ごはんはいつも{何|なに}を{食|た}べますか。",
+  "target": "Use listing particles naturally: や / とか / など for non-exhaustive lists, と for an exhaustive list, か for alternatives."
+ },
+ "_review": {
+  "issues": [
+   "Changed '{休|やす}みの{日|ひ}は{映画|えいが}とか{買|か}い{物|もの}をします' to '{休|やす}みの{日|ひ}は{映画|えいが}とか{買|か}い{物|もの}に{行|い}きます' because 映画 is not a する-verb; updated English and question to match 'go'.",
+   "In pair 2b, changed 'パンとか{卵|たまご}を{食|た}べます' to 'パンとか{卵|たまご}とかを{食|た}べます' for a natural とか listing.",
+   "In respond item 8, replaced unnatural 'できるとかできないとか、まだわかりません' with 'できるかできないか、まだわかりません', using か for the two alternatives; target updated.",
+   "Changed respond item 3 answer from 'パンか{卵|たまご}が{食|た}べたいです' to 'パンか{卵|たまご}を{食|た}べたいです' to match the question's を and sound more natural.",
+   "Added '{行|い}きます' to vocab and checked furigana markup on all kanji."
+  ],
+  "problems": [],
+  "tokens": 46393,
+  "seconds": 429
+ }
+}

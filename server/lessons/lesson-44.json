@@ -1,0 +1,317 @@
+{
+ "id": "lesson-44",
+ "number": 44,
+ "title": "Wrongness with だめ, いけない, ならない, and how to say \"must\"",
+ "part": "Part 3: Growing Our Sentences",
+ "url": "https://yoku.bi/Section2/Part3/Lesson44.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "This lesson is about saying something is bad or not allowed with てはだめ/いけない/ならない, and expressing 'must' by using a negative conditional plus a negative judgment (e.g. なければならない). Notice the contractions なきゃ and ちゃ, and how the second half is often dropped when the meaning is clear.",
+ "vocab": [
+  {
+   "ja": "{宿題|しゅくだい}",
+   "en": "homework"
+  },
+  {
+   "ja": "{薬|くすり}",
+   "en": "medicine"
+  },
+  {
+   "ja": "{写真|しゃしん}",
+   "en": "photo"
+  },
+  {
+   "ja": "{撮|と}る",
+   "en": "to take (a photo)"
+  },
+  {
+   "ja": "{会議|かいぎ}",
+   "en": "meeting"
+  },
+  {
+   "ja": "{準備|じゅんび}",
+   "en": "preparation"
+  },
+  {
+   "ja": "{遅|おく}れる",
+   "en": "to be late"
+  },
+  {
+   "ja": "{早|はや}く",
+   "en": "early"
+  },
+  {
+   "ja": "{寝|ね}る",
+   "en": "to sleep"
+  },
+  {
+   "ja": "{飲|の}む",
+   "en": "to drink / take (medicine)"
+  },
+  {
+   "ja": "{返|かえ}す",
+   "en": "to return (something)"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{入|はい}る",
+   "en": "to enter"
+  },
+  {
+   "ja": "{明日|あした}",
+   "en": "tomorrow"
+  },
+  {
+   "ja": "{帰|かえ}る",
+   "en": "to go home / return"
+  },
+  {
+   "ja": "{出|だ}す",
+   "en": "to submit / turn in"
+  },
+  {
+   "ja": "{書類|しょるい}",
+   "en": "document"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{明日|あした}までに{宿題|しゅくだい}を{出|だ}さなければなりません。",
+   "en": "You must submit the homework by tomorrow.",
+   "question": "Is submitting the homework optional?",
+   "choices": [
+    "No, it is required.",
+    "Yes, it is optional.",
+    "Only if there is time."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "ここで{写真|しゃしん}を{撮|と}ってはいけません。",
+   "en": "You must not take photos here.",
+   "question": "What is the rule about taking photos here?",
+   "choices": [
+    "It is allowed.",
+    "It is not allowed.",
+    "It is recommended."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{薬|くすり}を{飲|の}まないとだめです。",
+   "en": "You must take the medicine.",
+   "question": "What does the speaker think about taking the medicine?",
+   "choices": [
+    "It is unnecessary.",
+    "It is necessary.",
+    "It is already done."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{早|はや}く{寝|ね}なければいけません。",
+   "en": "You must go to bed early.",
+   "question": "Is it okay to stay up late?",
+   "choices": [
+    "Yes, it is okay.",
+    "No, it is not okay.",
+    "It does not matter."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "ここに{入|はい}ってはなりません。",
+   "en": "You must not enter here.",
+   "question": "Can you go inside?",
+   "choices": [
+    "Yes, you can.",
+    "No, you cannot.",
+    "Only if you ask first."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{会議|かいぎ}に{遅|おく}れてはいけません。",
+   "en": "You must not be late to the meeting.",
+   "question": "What should you do about the meeting time?",
+   "choices": [
+    "You can be late.",
+    "You must arrive on time.",
+    "You do not need to go."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "この{本|ほん}を{返|かえ}さなければなりません。",
+   "en": "I must return this book.",
+   "question": "What does the speaker need to do?",
+   "choices": [
+    "Borrow the book.",
+    "Return the book.",
+    "Buy the book."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{宿題|しゅくだい}をしなくてはいけません。",
+   "en": "You must do your homework.",
+   "question": "Can the listener skip the homework?",
+   "choices": [
+    "Yes, they can skip it.",
+    "No, they must do it.",
+    "Only if it is easy."
+   ],
+   "answer": 1
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "ここで{写真|しゃしん}を{撮|と}ってはだめです。",
+    "en": "Taking photos here is not good (not allowed)."
+   },
+   "b": {
+    "ja": "ここで{写真|しゃしん}を{撮|と}ってはいけません。",
+    "en": "You must not take photos here."
+   },
+   "contrast": "だめ vs いけない (direct vs polite prohibition)"
+  },
+  {
+   "a": {
+    "ja": "{宿題|しゅくだい}をしなければなりません。",
+    "en": "You must do your homework."
+   },
+   "b": {
+    "ja": "{宿題|しゅくだい}をしなくてはいけません。",
+    "en": "You must do your homework."
+   },
+   "contrast": "なければ vs なくては (two ways to build 'must')"
+  },
+  {
+   "a": {
+    "ja": "{早|はや}く{寝|ね}ないとだめです。",
+    "en": "You must go to bed early."
+   },
+   "b": {
+    "ja": "{早|はや}く{寝|ね}なければなりません。",
+    "en": "You must go to bed early."
+   },
+   "contrast": "ないとだめ vs なければならない (colloquial vs formal 'must')"
+  },
+  {
+   "a": {
+    "ja": "{会議|かいぎ}に{遅|おく}れてはなりません。",
+    "en": "You must not be late to the meeting."
+   },
+   "b": {
+    "ja": "{会議|かいぎ}に{遅|おく}れてはいけません。",
+    "en": "You must not be late to the meeting."
+   },
+   "contrast": "ならない vs いけない (stronger vs more common prohibition)"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "まだ{宿題|しゅくだい}をしていません。",
+   "cue": "Tell them they must do their homework.",
+   "answers": [
+    "{宿題|しゅくだい}をしなければなりません。",
+    "{宿題|しゅくだい}をしなくてはいけません。",
+    "{宿題|しゅくだい}をしないとだめです。"
+   ],
+   "target": "must do"
+  },
+  {
+   "partner": "ここで{写真|しゃしん}を{撮|と}ってもいいですか。",
+   "cue": "Say it is not allowed to take photos here.",
+   "answers": [
+    "ここで{写真|しゃしん}を{撮|と}ってはいけません。",
+    "ここで{写真|しゃしん}を{撮|と}ってはだめです。",
+    "ここで{写真|しゃしん}を{撮|と}ってはなりません。"
+   ],
+   "target": "prohibition with ては"
+  },
+  {
+   "partner": "{明日|あした}までにこの{本|ほん}を{返|かえ}さなければなりませんか。",
+   "cue": "Yes, you must return it by tomorrow.",
+   "answers": [
+    "はい、{返|かえ}さなければなりません。",
+    "はい、{返|かえ}さなくてはいけません。",
+    "はい、{返|かえ}さないとだめです。"
+   ],
+   "target": "must return"
+  },
+  {
+   "partner": "{薬|くすり}を{飲|の}みましたか。",
+   "cue": "Say you haven't taken it yet, and you must take it.",
+   "answers": [
+    "いいえ、まだです。{飲|の}まなければなりません。",
+    "いいえ、まだです。{飲|の}まなくてはいけません。",
+    "いいえ、まだです。{飲|の}まないとだめです。"
+   ],
+   "target": "must take medicine"
+  },
+  {
+   "partner": "ここに{入|はい}ってもいいですか。",
+   "cue": "Say it is not allowed to enter here.",
+   "answers": [
+    "ここに{入|はい}ってはいけません。",
+    "ここに{入|はい}ってはだめです。",
+    "ここに{入|はい}ってはなりません。"
+   ],
+   "target": "prohibition with ては"
+  },
+  {
+   "partner": "もう{帰|かえ}ってもいいですか。",
+   "cue": "No, you must not go home yet.",
+   "answers": [
+    "いいえ、まだ{帰|かえ}ってはいけません。",
+    "いいえ、まだ{帰|かえ}ってはだめです。",
+    "いいえ、まだ{帰|かえ}ってはなりません。"
+   ],
+   "target": "prohibition with まだ"
+  },
+  {
+   "partner": "この{書類|しょるい}を{出|だ}さなければなりませんか。",
+   "cue": "Yes, you must submit this document.",
+   "answers": [
+    "はい、{出|だ}さなければなりません。",
+    "はい、{出|だ}さなくてはいけません。",
+    "はい、{出|だ}さないとだめです。"
+   ],
+   "target": "must submit"
+  },
+  {
+   "partner": "パーティーに{行|い}かなくてもいいですか。",
+   "cue": "No, you must go to the party.",
+   "answers": [
+    "いいえ、{行|い}かなければなりません。",
+    "いいえ、{行|い}かなくてはいけません。",
+    "いいえ、{行|い}かないとだめです。"
+   ],
+   "target": "must go (negative permission)"
+  }
+ ],
+ "convo": {
+  "situation": "You are at work. Your colleague asks about your tasks and reminds you of a rule.",
+  "partner_role": "Colleague",
+  "partner_plan": "Ask if the learner has done certain tasks, then ask about what they still have to do, and remind them of one office rule, giving chances to use 'must' and 'must not' expressions.",
+  "opener": "もう{会議|かいぎ}の{準備|じゅんび}をしましたか。",
+  "target": "must / must not expressions"
+ },
+ "_review": {
+  "issues": [
+   "Added 出す to vocabulary because it appears in listen and respond items without being listed.",
+   "Changed この紙 to この書類 in respond item 7: 紙 means a sheet of paper, not a document to submit; 書類 is natural for a work document.",
+   "Added 書類 to vocabulary for the revised respond item.",
+   "Adjusted pair 1 contrast from 'softer vs stronger prohibition' to 'direct vs polite prohibition' because だめ is more direct than いけない, not softer.",
+   "Clarified pair 2 English gloss from 'I/You must do the homework' to 'You must do your homework' to avoid an ambiguous subject."
+  ],
+  "problems": [],
+  "tokens": 37435,
+  "seconds": 329
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "id": "lesson-22",
+ "number": 22,
+ "title": "Enduring actions and state with ている and てある",
+ "part": "Part 2: Getting Going",
+ "url": "https://yoku.bi/Section1/Part2/Lesson22.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice using ています for actions in progress and for states that remain after something happens, and てあります for things someone has prepared or put in place. Notice how intransitive ています like 開いています or 止まっています describes a current state, while てあります describes the result of an earlier action.",
+ "vocab": [
+  {
+   "ja": "{食|た}べます",
+   "en": "to eat"
+  },
+  {
+   "ja": "{作|つく}ります",
+   "en": "to make"
+  },
+  {
+   "ja": "{買|か}います",
+   "en": "to buy"
+  },
+  {
+   "ja": "{開|あ}きます",
+   "en": "to open"
+  },
+  {
+   "ja": "{降|ふ}ります",
+   "en": "to rain"
+  },
+  {
+   "ja": "{止|と}まります",
+   "en": "to stop"
+  },
+  {
+   "ja": "{結婚|けっこん}します",
+   "en": "to get married"
+  },
+  {
+   "ja": "{勉強|べんきょう}します",
+   "en": "to study"
+  },
+  {
+   "ja": "{日本語|にほんご}",
+   "en": "Japanese language"
+  },
+  {
+   "ja": "{晩|ばん}ご{飯|はん}",
+   "en": "dinner"
+  },
+  {
+   "ja": "パン",
+   "en": "bread"
+  },
+  {
+   "ja": "ドア",
+   "en": "door"
+  },
+  {
+   "ja": "{電車|でんしゃ}",
+   "en": "train"
+  },
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "{電気|でんき}",
+   "en": "light/electricity"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{今|いま}、{食|た}べています。",
+   "en": "I am eating now.",
+   "question": "Is the action happening right now, or is it already finished?",
+   "choices": [
+    "It is happening right now",
+    "It is already finished"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{電車|でんしゃ}が{止|と}まっています。",
+   "en": "The train is stopped.",
+   "question": "Which is true right now?",
+   "choices": [
+    "The train is stopped",
+    "The train is moving"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "まだ{雨|あめ}が{降|ふ}っています。",
+   "en": "It is still raining.",
+   "question": "What does this say about the rain?",
+   "choices": [
+    "It is raining now",
+    "It has stopped raining",
+    "It will rain later"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "ドアが{開|あ}いています。",
+   "en": "The door is open.",
+   "question": "Which is true right now?",
+   "choices": [
+    "The door is open",
+    "Someone is opening the door"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "パンが{買|か}ってあります。",
+   "en": "Bread has been bought.",
+   "question": "Has someone already bought the bread?",
+   "choices": [
+    "Yes, it has already been bought",
+    "No, someone is buying it now"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{電気|でんき}がついています。",
+   "en": "The light is on.",
+   "question": "What state is the light in?",
+   "choices": [
+    "It is on now",
+    "Someone is turning it on now"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{晩|ばん}ご{飯|はん}はもう{作|つく}ってあります。",
+   "en": "Dinner has already been made.",
+   "question": "Is dinner ready now?",
+   "choices": [
+    "Yes, it is already made",
+    "No, someone is making it now"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{田中|たなか}さんは{結婚|けっこん}しています。",
+   "en": "Tanaka is married.",
+   "question": "What does this say about Tanaka?",
+   "choices": [
+    "Tanaka is married",
+    "Tanaka is getting married right now"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "ドアが{開|あ}きます。",
+    "en": "The door opens."
+   },
+   "b": {
+    "ja": "ドアが{開|あ}いています。",
+    "en": "The door is open."
+   },
+   "contrast": "action vs resulting state"
+  },
+  {
+   "a": {
+    "ja": "{電車|でんしゃ}が{止|と}まります。",
+    "en": "The train stops."
+   },
+   "b": {
+    "ja": "{電車|でんしゃ}が{止|と}まっています。",
+    "en": "The train is stopped."
+   },
+   "contrast": "action vs state"
+  },
+  {
+   "a": {
+    "ja": "{今|いま}、パンを{買|か}っています。",
+    "en": "I am buying bread now."
+   },
+   "b": {
+    "ja": "パンが{買|か}ってあります。",
+    "en": "Bread has been bought."
+   },
+   "contrast": "ongoing action vs resulting state"
+  },
+  {
+   "a": {
+    "ja": "パンを{食|た}べます。",
+    "en": "I eat bread."
+   },
+   "b": {
+    "ja": "パンを{食|た}べています。",
+    "en": "I am eating bread."
+   },
+   "contrast": "non-past vs ongoing action"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{今|いま}、{外|そと}はどうですか？",
+   "cue": "Say it is raining now.",
+   "answers": [
+    "{雨|あめ}が{降|ふ}っています。"
+   ],
+   "target": "ています for ongoing action"
+  },
+  {
+   "partner": "すみません、ドアを{開|あ}けてもいいですか？",
+   "cue": "Say the door is already open.",
+   "answers": [
+    "ドアが{開|あ}いています。",
+    "ドアはもう{開|あ}いています。"
+   ],
+   "target": "ています for enduring state"
+  },
+  {
+   "partner": "{今|いま}、{何|なに}をしていますか？",
+   "cue": "Say you are studying Japanese.",
+   "answers": [
+    "{日本語|にほんご}を{勉強|べんきょう}しています。",
+    "{勉強|べんきょう}しています。"
+   ],
+   "target": "ています for ongoing action"
+  },
+  {
+   "partner": "{晩|ばん}ご{飯|はん}はまだですか？",
+   "cue": "Say dinner has already been made.",
+   "answers": [
+    "{晩|ばん}ご{飯|はん}はもう{作|つく}ってあります。",
+    "もう{作|つく}ってあります。"
+   ],
+   "target": "てあります for prepared state"
+  },
+  {
+   "partner": "パンを{買|か}ってきましょうか？",
+   "cue": "Say bread has already been bought.",
+   "answers": [
+    "パンが{買|か}ってあります。",
+    "パンはもう{買|か}ってあります。"
+   ],
+   "target": "てあります for bought state"
+  },
+  {
+   "partner": "テレビを{見|み}ていますか？",
+   "cue": "Say yes, you are watching it now.",
+   "answers": [
+    "はい、{見|み}ています。",
+    "はい、テレビを{見|み}ています。"
+   ],
+   "target": "ています for ongoing action"
+  },
+  {
+   "partner": "{電気|でんき}をつけましょうか？",
+   "cue": "Say the light is already on.",
+   "answers": [
+    "{電気|でんき}がついています。",
+    "{電気|でんき}はもうついています。"
+   ],
+   "target": "ています for enduring state"
+  },
+  {
+   "partner": "{田中|たなか}さんは{独身|どくしん}ですか？",
+   "cue": "Say Tanaka is married.",
+   "answers": [
+    "{田中|たなか}さんは{結婚|けっこん}しています。",
+    "{結婚|けっこん}しています。"
+   ],
+   "target": "ています for enduring state"
+  }
+ ],
+ "convo": {
+  "situation": "You are at a friend's house helping get ready for a small party. Your friend speaks politely.",
+  "partner_role": "Your friend",
+  "partner_plan": "Ask what the learner is doing now to prompt ています. Then ask about preparations such as food, drinks, and bread so the learner can say something has already been bought or made with てあります. Also ask about the door or window so the learner can use ています for a current state. Keep turns short and natural.",
+  "opener": "ありがとうございます。{今|いま}、{何|なに}をしていますか？",
+  "target": "ています for current actions and てあります for prepared states"
+ },
+ "_review": {
+  "issues": [
+   "Added 今 to the a-side of the third pair so パンを買っています clearly means an action in progress, not an already completed purchase.",
+   "Added the topic particle は in respond item 4's partner line to make 晩ご飯はまだですか？ more natural in polite speech."
+  ],
+  "problems": [],
+  "tokens": 39457,
+  "seconds": 366
+ }
+}

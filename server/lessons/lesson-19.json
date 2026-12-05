@@ -1,0 +1,294 @@
+{
+ "id": "lesson-19",
+ "number": 19,
+ "title": "Questions with か",
+ "part": "Part 2: Getting Going",
+ "url": "https://yoku.bi/Section1/Part2/Lesson19.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice turning polite statements into yes/no questions by adding か after です/ます. Listen for the question tone and notice how か marks a question in polite Japanese.",
+ "vocab": [
+  {
+   "ja": "{暑|あつ}い",
+   "en": "hot (weather)"
+  },
+  {
+   "ja": "{新|あたら}しい",
+   "en": "new"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{飲|の}む",
+   "en": "to drink"
+  },
+  {
+   "ja": "{学生|がくせい}",
+   "en": "student"
+  },
+  {
+   "ja": "{先生|せんせい}",
+   "en": "teacher"
+  },
+  {
+   "ja": "{人|ひと}",
+   "en": "person"
+  },
+  {
+   "ja": "{店|みせ}",
+   "en": "store"
+  },
+  {
+   "ja": "{水|みず}",
+   "en": "water"
+  },
+  {
+   "ja": "{時間|じかん}",
+   "en": "time"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{面白|おもしろ}い",
+   "en": "interesting"
+  },
+  {
+   "ja": "おいしい",
+   "en": "delicious"
+  },
+  {
+   "ja": "{安|やす}い",
+   "en": "cheap"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{暑|あつ}いですか。",
+   "en": "Is it hot?",
+   "question": "What is the speaker asking about?",
+   "choices": [
+    "The temperature",
+    "The time",
+    "The price"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "これは{安|やす}いですか。",
+   "en": "Is this cheap?",
+   "question": "What does the speaker want to know?",
+   "choices": [
+    "Whether it is cheap",
+    "Whether it is new",
+    "Where it is sold"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "あの{人|ひと}は{学生|がくせい}ですか。",
+   "en": "Is that person a student?",
+   "question": "What is the speaker asking?",
+   "choices": [
+    "Whether that person is a student",
+    "Whether that person is a teacher",
+    "What that person's name is"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{食|た}べますか。",
+   "en": "Will you eat?",
+   "question": "What is the speaker asking?",
+   "choices": [
+    "Whether the listener will eat",
+    "Whether the listener will drink",
+    "What the listener will eat"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{店|みせ}は{新|あたら}しいですか。",
+   "en": "Is this store new?",
+   "question": "What does the speaker want to know?",
+   "choices": [
+    "Whether the store is new",
+    "Whether the store is cheap",
+    "Where the store is"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{映画|えいが}は{面白|おもしろ}いですか。",
+   "en": "Is this movie interesting?",
+   "question": "What is the speaker asking about?",
+   "choices": [
+    "Whether the movie is interesting",
+    "Whether the movie is new",
+    "How long the movie is"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{時間|じかん}がありますか。",
+   "en": "Do you have time?",
+   "question": "What does the speaker want to know?",
+   "choices": [
+    "Whether the listener has time",
+    "Whether the listener has money",
+    "What time it is"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{水|みず}を{飲|の}みますか。",
+   "en": "Do you drink water?",
+   "question": "What is the speaker asking?",
+   "choices": [
+    "Whether the listener drinks water",
+    "Whether the listener drinks tea",
+    "Where the listener drinks water"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{暑|あつ}いです。",
+    "en": "It is hot."
+   },
+   "b": {
+    "ja": "{暑|あつ}いですか。",
+    "en": "Is it hot?"
+   },
+   "contrast": "statement vs yes/no question"
+  },
+  {
+   "a": {
+    "ja": "{食|た}べます。",
+    "en": "I will eat."
+   },
+   "b": {
+    "ja": "{食|た}べますか。",
+    "en": "Will you eat?"
+   },
+   "contrast": "statement vs yes/no question"
+  },
+  {
+   "a": {
+    "ja": "{学生|がくせい}です。",
+    "en": "He is a student."
+   },
+   "b": {
+    "ja": "{学生|がくせい}ですか。",
+    "en": "Is he a student?"
+   },
+   "contrast": "statement vs yes/no question"
+  },
+  {
+   "a": {
+    "ja": "{水|みず}を{飲|の}みます。",
+    "en": "I drink water."
+   },
+   "b": {
+    "ja": "{水|みず}を{飲|の}みますか。",
+    "en": "Do you drink water?"
+   },
+   "contrast": "statement vs yes/no question"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "これは{本|ほん}です。",
+   "cue": "Ask if it's interesting.",
+   "answers": [
+    "{面白|おもしろ}いですか。",
+    "その{本|ほん}は{面白|おもしろ}いですか。"
+   ],
+   "target": "い-adjective + か"
+  },
+  {
+   "partner": "これから{食|た}べます。",
+   "cue": "Ask if it's delicious.",
+   "answers": [
+    "おいしいですか。"
+   ],
+   "target": "い-adjective + か"
+  },
+  {
+   "partner": "あの{店|みせ}は{新|あたら}しいです。",
+   "cue": "Ask if it's cheap.",
+   "answers": [
+    "{安|やすい}ですか。",
+    "あの{店|みせ}は{安|やすい}ですか。"
+   ],
+   "target": "い-adjective + か"
+  },
+  {
+   "partner": "あの{人|ひと}は{学生|がくせい}です。",
+   "cue": "Ask if that person is a teacher.",
+   "answers": [
+    "あの{人|ひと}は{先生|せんせい}ですか。"
+   ],
+   "target": "noun + です + か"
+  },
+  {
+   "partner": "これは{水|みず}です。",
+   "cue": "Ask if they drink water.",
+   "answers": [
+    "{水|みず}を{飲|の}みますか。"
+   ],
+   "target": "verb + ます + か"
+  },
+  {
+   "partner": "この{映画|えいが}は{新|あたら}しいです。",
+   "cue": "Ask if it's interesting.",
+   "answers": [
+    "{面白|おもしろ}いですか。",
+    "この{映画|えいが}は{面白|おもしろ}いですか。"
+   ],
+   "target": "い-adjective + か"
+  },
+  {
+   "partner": "{今日|きょう}は{暑|あつ}いです。",
+   "cue": "Ask if tomorrow will be hot.",
+   "answers": [
+    "{明日|あした}は{暑|あつ}いですか。"
+   ],
+   "target": "い-adjective + か"
+  },
+  {
+   "partner": "あの{人|ひと}は{先生|せんせい}です。",
+   "cue": "Ask if that person is a new teacher.",
+   "answers": [
+    "あの{人|ひと}は{新|あたら}しい{先生|せんせい}ですか。"
+   ],
+   "target": "adjective + noun + です + か"
+  }
+ ],
+ "convo": {
+  "situation": "You are at a small shop. Ask the staff polite yes/no questions to find out about the items before you buy.",
+  "partner_role": "Shop staff",
+  "partner_plan": "Answer the learner's questions with short polite answers like はい、そうです or いいえ、{違|ちが}います. Add a little extra information to keep the conversation going, then let the learner ask the next question. Aim for 3-5 turns.",
+  "opener": "いらっしゃいませ。",
+  "target": "Asking polite yes/no questions with か, e.g. これは{新|あたら}しいですか、{安|やすい}ですか。"
+ },
+ "_review": {
+  "issues": [
+   "Converted きょう and あした in respond item 7 to kanji with furigana (今日/明日).",
+   "Marked 違います in convo.partner_plan with furigana as {違|ちが}います.",
+   "Added natural full-sentence alternatives in respond items 1 and 3 so the expected answers include common fuller forms."
+  ],
+  "problems": [],
+  "tokens": 43864,
+  "seconds": 405
+ }
+}

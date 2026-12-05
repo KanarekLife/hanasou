@@ -1,0 +1,298 @@
+{
+ "id": "lesson-30",
+ "number": 30,
+ "title": "Quotes with と, って, and という",
+ "part": "Part 3: Growing Our Sentences",
+ "url": "https://yoku.bi/Section2/Part3/Lesson30.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice reporting speech and thoughts with と and casual って, and using という to ask what something is called. Notice that a quoted noun or な-adjective ends in だ before と or って.",
+ "vocab": [
+  {
+   "ja": "{言|い}う",
+   "en": "to say"
+  },
+  {
+   "ja": "{思|おも}う",
+   "en": "to think"
+  },
+  {
+   "ja": "{聞|き}く",
+   "en": "to hear / ask"
+  },
+  {
+   "ja": "{明日|あした}",
+   "en": "tomorrow"
+  },
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{学生|がくせい}",
+   "en": "student"
+  },
+  {
+   "ja": "{先生|せんせい}",
+   "en": "teacher"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{忙|いそが}しい",
+   "en": "busy"
+  },
+  {
+   "ja": "{店|みせ}",
+   "en": "shop"
+  },
+  {
+   "ja": "{安|やす}い",
+   "en": "cheap"
+  },
+  {
+   "ja": "{料理|りょうり}",
+   "en": "dish / cuisine"
+  },
+  {
+   "ja": "{人|ひと}",
+   "en": "person"
+  },
+  {
+   "ja": "{会|あ}う",
+   "en": "to meet"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{明日|あした}は{雨|あめ}だと{思|おも}います。",
+   "en": "I think it will rain tomorrow.",
+   "question": "What does the speaker think about tomorrow?",
+   "choices": [
+    "It will rain.",
+    "It rained.",
+    "It will be sunny."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{田中|たなか}さんは{来|く}ると{言|い}いました。",
+   "en": "Tanaka-san said he will come.",
+   "question": "What did Tanaka-san say?",
+   "choices": [
+    "He will come.",
+    "He won't come.",
+    "He came."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{映画|えいが}は{面白|おもしろ}いと{聞|き}きました。",
+   "en": "I heard this movie is interesting.",
+   "question": "What did the speaker hear about the movie?",
+   "choices": [
+    "It is interesting.",
+    "It is boring.",
+    "It is long."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{彼|かれ}は{学生|がくせい}だと{言|い}いました。",
+   "en": "He said he is a student.",
+   "question": "What did he say about himself?",
+   "choices": [
+    "He is a student.",
+    "He is a teacher.",
+    "He was a student."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{先生|せんせい}は{明日|あした}{試験|しけん}があると{言|い}いました。",
+   "en": "The teacher said there will be an exam tomorrow.",
+   "question": "What did the teacher say?",
+   "choices": [
+    "There is an exam tomorrow.",
+    "There is no exam tomorrow.",
+    "The exam is today."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "これは{何|なん}という{花|はな}ですか。",
+   "en": "What is this flower called?",
+   "question": "What is the speaker asking about?",
+   "choices": [
+    "The name of the flower.",
+    "The color of the flower.",
+    "Where to buy the flower."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{友達|ともだち}は{明日|あした}{忙|いそが}しいって{言|い}っていました。",
+   "en": "My friend said he is busy tomorrow.",
+   "question": "What did the friend say?",
+   "choices": [
+    "He is busy tomorrow.",
+    "He is free tomorrow.",
+    "He is busy today."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "ここは{静|しず}かだと{思|おも}いました。",
+   "en": "I thought it was quiet here.",
+   "question": "What did the speaker think about this place?",
+   "choices": [
+    "It was quiet.",
+    "It was noisy.",
+    "It will be quiet."
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{田中|たなか}さんは{来|く}ると{言|い}いました。",
+    "en": "Tanaka-san said he will come."
+   },
+   "b": {
+    "ja": "{田中|たなか}さんは{来|く}るって{言|い}いました。",
+    "en": "Tanaka-san said he will come."
+   },
+   "contrast": "formal と vs casual って"
+  },
+  {
+   "a": {
+    "ja": "この{店|みせ}は{安|やす}いと{聞|き}きました。",
+    "en": "I heard this shop is cheap."
+   },
+   "b": {
+    "ja": "この{店|みせ}は{安|やす}いって{聞|き}きました。",
+    "en": "I heard this shop is cheap."
+   },
+   "contrast": "formal と vs casual って"
+  },
+  {
+   "a": {
+    "ja": "{彼|かれ}は{学生|がくせい}だと{言|い}いました。",
+    "en": "He said he is a student."
+   },
+   "b": {
+    "ja": "{彼|かれ}は{学生|がくせい}だって。",
+    "en": "He said he's a student."
+   },
+   "contrast": "full verb after と vs dropped verb after casual って"
+  },
+  {
+   "a": {
+    "ja": "{田中|たなか}さんという{人|ひと}に{会|あ}いました。",
+    "en": "I met a person called Tanaka-san."
+   },
+   "b": {
+    "ja": "{田中|たなか}さんっていう{人|ひと}に{会|あ}いました。",
+    "en": "I met a person called Tanaka-san."
+   },
+   "contrast": "formal という vs casual っていう"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{田中|たなか}さんは{何|なん}と{言|い}っていましたか？",
+   "cue": "Say: 'He said he is busy.'",
+   "answers": [
+    "{忙|いそが}しいと{言|い}っていました。",
+    "{忙|いそが}しいって{言|い}っていました。"
+   ],
+   "target": "quote + 言っていました"
+  },
+  {
+   "partner": "この{映画|えいが}は{面白|おもしろ}いですか？",
+   "cue": "Say: 'I heard it's interesting.'",
+   "answers": [
+    "{面白|おもしろ}いと{聞|き}きました。",
+    "{面白|おもしろ}いって{聞|き}ました。"
+   ],
+   "target": "quote + 聞きました"
+  },
+  {
+   "partner": "{明日|あした}の{天気|てんき}はどうですか？",
+   "cue": "Say: 'I think it will be sunny.'",
+   "answers": [
+    "{晴|は}れると{思|おも}います。"
+   ],
+   "target": "quote + 思います"
+  },
+  {
+   "partner": "あの{人|ひと}は{学生|がくせい}ですか？",
+   "cue": "Say: 'He said he is a student.'",
+   "answers": [
+    "{学生|がくせい}だと{言|い}いました。",
+    "{学生|がくせい}だって{言|い}いました。"
+   ],
+   "target": "だ + と/って"
+  },
+  {
+   "partner": "{先生|せんせい}は{何|なん}と{言|い}いましたか？",
+   "cue": "Say: 'The teacher said there is a test tomorrow.'",
+   "answers": [
+    "{明日|あした}{試験|しけん}があると{言|い}いました。",
+    "{明日|あした}{試験|しけん}があるって{言|い}いました。"
+   ],
+   "target": "と/って + 言いました"
+  },
+  {
+   "partner": "この{料理|りょうり}は{初|はじ}めて{見|み}ました。",
+   "cue": "Ask what this dish is called.",
+   "answers": [
+    "これは{何|なん}という{料理|りょうり}ですか。",
+    "これは{何|なん}ていう{料理|りょうり}ですか。"
+   ],
+   "target": "何という / 何ていう"
+  },
+  {
+   "partner": "お{母|かあ}さんは{何|なん}と{言|い}っていましたか？",
+   "cue": "Say: 'My mother said to come home early.'",
+   "answers": [
+    "{母|はは}は{早|はや}く{帰|かえ}ってと{言|い}いました。",
+    "{母|はは}は{早|はや}く{帰|かえ}ってって{言|い}いました。"
+   ],
+   "target": "quote with と after request"
+  },
+  {
+   "partner": "あの{店|みせ}はどうですか？",
+   "cue": "Say: 'I heard that shop is cheap.'",
+   "answers": [
+    "{安|やす}いと{聞|き}きました。",
+    "{安|やす}いって{聞|き}ました。"
+   ],
+   "target": "と/って + 聞きました"
+  }
+ ],
+ "convo": {
+  "situation": "You are talking with a colleague in the office about tomorrow's meeting.",
+  "partner_role": "Colleague",
+  "partner_plan": "Ask what the manager said about the meeting time, then ask if the learner thinks tomorrow will be busy, then ask what a friend said about a nearby restaurant. Encourage the learner to use と言いました/って, と思います, and と聞きました naturally.",
+  "opener": "{明日|あした}の{会議|かいぎ}、{部長|ぶちょう}は{何|なん}と{言|い}っていましたか？",
+  "target": "quotes with と / って / という"
+ },
+ "_review": {
+  "issues": [
+   "Added a natural casual って alternative to respond 7 (mother's request quote), since the lesson covers って and the instructions ask for common natural alternatives.",
+   "Marked missing furigana on 言いました, 思いました, and 言っていました in listen[3], listen[4], listen[7], pairs[2].a, respond[0] answers, respond[3] answers, and respond[4] answers.",
+   "Removed the unnatural polite-context alternative 晴れるって思います from respond[2]; kept only 晴れると思います."
+  ],
+  "problems": [],
+  "tokens": 62594,
+  "seconds": 585
+ }
+}

@@ -1,0 +1,297 @@
+{
+ "id": "lesson-34",
+ "number": 34,
+ "title": "か, も, and でも as question word modifiers",
+ "part": "Part 3: Growing Our Sentences",
+ "url": "https://yoku.bi/Section2/Part3/Lesson34.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "This lesson attaches か, も, or でも to question words to make 'some-', 'no-/every-', and 'any-' words. Notice whether the verb is affirmative or negative, and practice choosing the right word in tiny real situations.",
+ "vocab": [
+  {
+   "ja": "{何|なに}",
+   "en": "what"
+  },
+  {
+   "ja": "{誰|だれ}",
+   "en": "who"
+  },
+  {
+   "ja": "どこ",
+   "en": "where"
+  },
+  {
+   "ja": "いつ",
+   "en": "when"
+  },
+  {
+   "ja": "どれ",
+   "en": "which one"
+  },
+  {
+   "ja": "{飲|の}みます",
+   "en": "drink"
+  },
+  {
+   "ja": "{食|た}べます",
+   "en": "eat"
+  },
+  {
+   "ja": "{行|い}きます",
+   "en": "go"
+  },
+  {
+   "ja": "{来|き}ます",
+   "en": "come"
+  },
+  {
+   "ja": "{好|す}き",
+   "en": "liked"
+  },
+  {
+   "ja": "{大|だい}{丈|じょう}{夫|ぶ}",
+   "en": "okay"
+  },
+  {
+   "ja": "いい",
+   "en": "good"
+  },
+  {
+   "ja": "{部|へ}{屋|や}",
+   "en": "room"
+  },
+  {
+   "ja": "{聞|き}きます",
+   "en": "ask/listen"
+  },
+  {
+   "ja": "お{昼|ひる}ご{飯|はん}",
+   "en": "lunch"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{何|なに}か{飲|の}みますか。",
+   "en": "Would you like something to drink?",
+   "question": "What is the speaker asking?",
+   "choices": [
+    "Whether the listener would like something to drink",
+    "What the listener would like to drink",
+    "Whether the listener drank something"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{誰|だれ}か{来|き}ました。",
+   "en": "Someone came.",
+   "question": "Does the speaker say who came?",
+   "choices": [
+    "Yes, a specific person",
+    "No, it is not specified",
+    "Nobody came"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{何|なに}もありません。",
+   "en": "There is nothing.",
+   "question": "What is there?",
+   "choices": [
+    "Something",
+    "Nothing",
+    "Everything"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{誰|だれ}も{来|き}ませんでした。",
+   "en": "Nobody came.",
+   "question": "How many people came?",
+   "choices": [
+    "One",
+    "Nobody",
+    "Everyone"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "どこかへ{行|い}きたいです。",
+   "en": "I want to go somewhere.",
+   "question": "Does the speaker have a specific destination?",
+   "choices": [
+    "Yes, a fixed place",
+    "No, just some place",
+    "They don't want to go"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "どれも{好|す}きです。",
+   "en": "I like all of them.",
+   "question": "Which ones does the speaker like?",
+   "choices": [
+    "Only one",
+    "All of them",
+    "None of them"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{誰|だれ}でもできます。",
+   "en": "Anyone can do it.",
+   "question": "Who can do it?",
+   "choices": [
+    "Only one particular person",
+    "No one",
+    "Any person at all"
+   ],
+   "answer": 2
+  },
+  {
+   "ja": "どこでもいいです。",
+   "en": "Anywhere is fine.",
+   "question": "What place is acceptable?",
+   "choices": [
+    "One particular place",
+    "No place",
+    "Any place at all"
+   ],
+   "answer": 2
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{何|なに}か{食|た}べます。",
+    "en": "I will eat something."
+   },
+   "b": {
+    "ja": "{何|なに}も{食|た}べません。",
+    "en": "I will not eat anything."
+   },
+   "contrast": "か with affirmative vs も with negative: 'something' vs 'nothing'"
+  },
+  {
+   "a": {
+    "ja": "{誰|だれ}か{来|き}ました。",
+    "en": "Someone came."
+   },
+   "b": {
+    "ja": "{誰|だれ}も{来|き}ませんでした。",
+    "en": "Nobody came."
+   },
+   "contrast": "か with affirmative past vs も with negative past: 'someone' vs 'nobody'"
+  },
+  {
+   "a": {
+    "ja": "{誰|だれ}かができます。",
+    "en": "Someone can do it."
+   },
+   "b": {
+    "ja": "{誰|だれ}でもできます。",
+    "en": "Anyone can do it."
+   },
+   "contrast": "か vs でも: 'someone' vs 'anyone'"
+  },
+  {
+   "a": {
+    "ja": "どれもいいです。",
+    "en": "All of them are fine."
+   },
+   "b": {
+    "ja": "どれでもいいです。",
+    "en": "Any of them is fine."
+   },
+   "contrast": "も vs でも: 'all' vs 'any one'"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{何|なに}か{飲|の}みますか。",
+   "cue": "Say yes, you'd like something to drink.",
+   "answers": [
+    "はい、{何|なに}か{飲|の}みたいです。",
+    "はい、{何|なに}か{飲|の}みます。"
+   ],
+   "target": "なにか (something)"
+  },
+  {
+   "partner": "{部|へ}{屋|や}に{誰|だれ}かいますか。",
+   "cue": "Say yes, someone is in the room.",
+   "answers": [
+    "はい、{誰|だれ}かいます。"
+   ],
+   "target": "だれか (someone)"
+  },
+  {
+   "partner": "どこかへ{行|い}きたいですか。",
+   "cue": "Say yes, you want to go somewhere.",
+   "answers": [
+    "はい、どこかへ{行|い}きたいです。"
+   ],
+   "target": "どこか (somewhere)"
+  },
+  {
+   "partner": "{何|なに}か{食|た}べましたか。",
+   "cue": "Say no, you didn't eat anything.",
+   "answers": [
+    "いいえ、{何|なに}も{食|た}べませんでした。"
+   ],
+   "target": "なにも (nothing)"
+  },
+  {
+   "partner": "{誰|だれ}か{来|き}ましたか。",
+   "cue": "Say no, nobody came.",
+   "answers": [
+    "いいえ、{誰|だれ}も{来|き}ませんでした。"
+   ],
+   "target": "だれも (nobody)"
+  },
+  {
+   "partner": "いつがいいですか。",
+   "cue": "Say any time is fine.",
+   "answers": [
+    "いつでもいいです。",
+    "いつでも{大|だい}{丈|じょう}{夫|ぶ}です。"
+   ],
+   "target": "いつでも (anytime)"
+  },
+  {
+   "partner": "{誰|だれ}に{聞|き}きますか。",
+   "cue": "Say anyone is fine to ask.",
+   "answers": [
+    "{誰|だれ}でもいいです。",
+    "{誰|だれ}でも{大|だい}{丈|じょう}{夫|ぶ}です。"
+   ],
+   "target": "だれでも (anyone)"
+  },
+  {
+   "partner": "どこがいいですか。",
+   "cue": "Say anywhere is fine.",
+   "answers": [
+    "どこでもいいです。",
+    "どこでも{大|だい}{丈|じょう}{夫|ぶ}です。"
+   ],
+   "target": "どこでも (anywhere)"
+  }
+ ],
+ "convo": {
+  "situation": "You are choosing a place for lunch with a coworker. You are easygoing and open to suggestions.",
+  "partner_role": "Coworker",
+  "partner_plan": "Ask whether the learner wants something to eat or drink, ask if any place is okay, and ask if someone else is joining. Keep it simple and polite, and react naturally so the learner can use forms like 何か, どこでも, 誰も, いつでも.",
+  "opener": "お{昼|ひる}ご{飯|はん}、{何|なに}か{食|た}べたいですか。",
+  "target": "question word + か/も/でも (e.g., 何か, どこでも, 誰も, いつでも)"
+ },
+ "_review": {
+  "issues": [
+   "Added へ to どこか行きたいです / どこか行きたいですか so the sentence is grammatical and natural in polite speech.",
+   "Added が after 誰か in the pair sentence 誰かができます to make the subject clear and natural.",
+   "Replaced 誰でも聞けます with 誰でも大丈夫です in the respond exercise to avoid ambiguity with 'can hear' and better match 'anyone is fine to ask'.",
+   "Fixed broken furigana markup throughout: replaced missing-pipe forms like 何{なに} with {何|なに} and marked each kanji character with its reading while leaving kana unmarked.",
+   "Changed the English gloss and listen choices for 何か飲みますか from the unnatural literal 'Will you drink something?' to the natural offer-style 'Would you like something to drink?'"
+  ],
+  "problems": [],
+  "tokens": 48215,
+  "seconds": 400
+ }
+}

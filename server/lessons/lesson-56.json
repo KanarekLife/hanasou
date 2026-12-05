@@ -1,0 +1,309 @@
+{
+ "id": "lesson-56",
+ "number": 56,
+ "title": "More negatives with なくて, ないで, ず and ずに",
+ "part": "Part 4: Adding Spices and \"The Rest\"",
+ "url": "https://yoku.bi/Section2/Part4/Lesson56.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice connecting negative verbs to what follows: なくて shows a reason or sequence, ないで means “without doing,” and ず/ずに are formal written-style alternatives. Notice the small meaning change between “not doing and then…” and “without doing….”",
+ "vocab": [
+  {
+   "ja": "{朝|あさ}ご{飯|はん}",
+   "en": "breakfast"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{学校|がっこう}",
+   "en": "school"
+  },
+  {
+   "ja": "{行|い}く",
+   "en": "to go"
+  },
+  {
+   "ja": "{部屋|へや}",
+   "en": "room"
+  },
+  {
+   "ja": "{入|はい}る",
+   "en": "to enter"
+  },
+  {
+   "ja": "{宿題|しゅくだい}",
+   "en": "homework"
+  },
+  {
+   "ja": "{電車|でんしゃ}",
+   "en": "train"
+  },
+  {
+   "ja": "{来|く}る",
+   "en": "to come"
+  },
+  {
+   "ja": "{遅刻|ちこく}する",
+   "en": "to be late"
+  },
+  {
+   "ja": "{傘|かさ}",
+   "en": "umbrella"
+  },
+  {
+   "ja": "{出|で}かける",
+   "en": "to go out"
+  },
+  {
+   "ja": "{薬|くすり}",
+   "en": "medicine"
+  },
+  {
+   "ja": "{飲|の}む",
+   "en": "to drink / to take (medicine)"
+  },
+  {
+   "ja": "{寝|ね}る",
+   "en": "to sleep"
+  },
+  {
+   "ja": "{倒|たお}れる",
+   "en": "to collapse"
+  },
+  {
+   "ja": "{先生|せんせい}",
+   "en": "teacher"
+  },
+  {
+   "ja": "{怒|おこ}られる",
+   "en": "to be scolded"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{朝|あさ}ご{飯|はん}を{食|た}べないで{学校|がっこう}に{行|い}きました。",
+   "en": "I went to school without eating breakfast.",
+   "question": "What did I do?",
+   "choices": [
+    "I ate breakfast at school.",
+    "I went to school without eating breakfast.",
+    "I didn't go to school."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "お{役|やく}に{立|た}てなくて、すみません。",
+   "en": "I'm sorry I couldn't be of help.",
+   "question": "Why am I apologizing?",
+   "choices": [
+    "I was able to help.",
+    "I couldn't be of help.",
+    "I am not sorry."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "ノックをしないで{部屋|へや}に{入|はい}りました。",
+   "en": "I entered the room without knocking.",
+   "question": "Did I knock before entering?",
+   "choices": [
+    "Yes, I knocked first.",
+    "No, I entered without knocking.",
+    "I knocked after entering."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{宿題|しゅくだい}をしなくて、{先生|せんせい}に{怒|おこ}られました。",
+   "en": "I didn't do my homework, so I was scolded by the teacher.",
+   "question": "Why was I scolded?",
+   "choices": [
+    "I did my homework.",
+    "I didn't do my homework.",
+    "The teacher didn't come."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{何|なに}も{食|た}べずに{寝|ね}てしまいました。",
+   "en": "I fell asleep without eating anything.",
+   "question": "What happened?",
+   "choices": [
+    "I ate something and slept.",
+    "I slept without eating anything.",
+    "I ate after sleeping."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{電車|でんしゃ}が{来|こ}なくて、{遅刻|ちこく}しました。",
+   "en": "The train didn't come, so I was late.",
+   "question": "Why was I late?",
+   "choices": [
+    "The train came.",
+    "The train didn't come.",
+    "I missed the train."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "お{役|やく}に{立|た}てず、{申|もう}し{訳|わけ}ございません。",
+   "en": "I am very sorry I couldn't be of help.",
+   "question": "Why is the speaker apologizing?",
+   "choices": [
+    "For being helpful.",
+    "For not being helpful.",
+    "For not apologizing."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{傘|かさ}を{持|も}たないで{出|で}かけました。",
+   "en": "I went out without taking an umbrella.",
+   "question": "Did I take an umbrella?",
+   "choices": [
+    "Yes, I took an umbrella.",
+    "No, I went out without an umbrella.",
+    "I bought an umbrella."
+   ],
+   "answer": 1
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{薬|くすり}を{飲|の}まなくて、{寝|ね}られませんでした。",
+    "en": "I didn't take medicine, so I couldn't sleep."
+   },
+   "b": {
+    "ja": "{薬|くすり}を{飲|の}まないで、{寝|ね}られませんでした。",
+    "en": "I couldn't sleep without taking medicine."
+   },
+   "contrast": "なくて (reason) vs ないで (without doing)"
+  },
+  {
+   "a": {
+    "ja": "{宿題|しゅくだい}をしなくて、{先生|せんせい}に{怒|おこ}られました。",
+    "en": "I didn't do my homework, so I was scolded by the teacher."
+   },
+   "b": {
+    "ja": "{宿題|しゅくだい}をしないで、{先生|せんせい}に{怒|おこ}られました。",
+    "en": "I was scolded by the teacher without doing my homework."
+   },
+   "contrast": "なくて (reason) vs ないで (without doing)"
+  },
+  {
+   "a": {
+    "ja": "{朝|あさ}ご{飯|はん}を{食|た}べなくて、{学校|がっこう}で{倒|たお}れました。",
+    "en": "I didn't eat breakfast, so I collapsed at school."
+   },
+   "b": {
+    "ja": "{朝|あさ}ご{飯|はん}を{食|た}べないで、{学校|がっこう}で{倒|たお}れました。",
+    "en": "I collapsed at school without eating breakfast."
+   },
+   "contrast": "なくて (reason) vs ないで (without doing)"
+  },
+  {
+   "a": {
+    "ja": "{何|なに}も{食|た}べず、{寝|ね}ました。",
+    "en": "I didn't eat anything and slept."
+   },
+   "b": {
+    "ja": "{何|なに}も{食|た}べずに{寝|ね}ました。",
+    "en": "I slept without eating anything."
+   },
+   "contrast": "ず vs ずに (formal written-style negative linking)"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{朝|あさ}ご{飯|はん}を{食|た}べましたか。",
+   "cue": "Say that you went to school without eating breakfast.",
+   "answers": [
+    "{朝|あさ}ご{飯|はん}を{食|た}べないで{学校|がっこう}に{行|い}きました。",
+    "{朝|あさ}ご{飯|はん}を{食|た}べずに{学校|がっこう}に{行|い}きました。"
+   ],
+   "target": "ないで / ずに"
+  },
+  {
+   "partner": "どうして{謝|あやま}っているのですか。",
+   "cue": "Say you're sorry because you weren't helpful.",
+   "answers": [
+    "お{役|やく}に{立|た}てなくて、すみません。",
+    "お{役|やく}に{立|た}てず、すみません。"
+   ],
+   "target": "なくて / ず"
+  },
+  {
+   "partner": "{薬|くすり}を{飲|の}みましたか。",
+   "cue": "Say you slept without taking medicine.",
+   "answers": [
+    "{薬|くすり}を{飲|の}まないで{寝|ね}ました。",
+    "{薬|くすり}を{飲|の}まずに{寝|ね}ました。"
+   ],
+   "target": "ないで / ずに"
+  },
+  {
+   "partner": "{昨日|きのう}、{何|なに}をしましたか。",
+   "cue": "Say you fell asleep without eating anything.",
+   "answers": [
+    "{何|なに}も{食|た}べないで{寝|ね}てしまいました。",
+    "{何|なに}も{食|た}べずに{寝|ね}てしまいました。"
+   ],
+   "target": "ないで / ずに"
+  },
+  {
+   "partner": "{部屋|へや}に{入|はい}る{時|とき}、ノックをしましたか。",
+   "cue": "Say you entered the room without knocking.",
+   "answers": [
+    "ノックをしないで{部屋|へや}に{入|はい}りました。",
+    "ノックをせずに{部屋|へや}に{入|はい}りました。"
+   ],
+   "target": "ないで / ずに"
+  },
+  {
+   "partner": "どうして{疲|つか}れていますか。",
+   "cue": "Say you didn't sleep, so you're tired.",
+   "answers": [
+    "{寝|ね}なくて、{疲|つか}れています。"
+   ],
+   "target": "なくて"
+  },
+  {
+   "partner": "{宿題|しゅくだい}をしましたか。",
+   "cue": "Say you went to school without doing homework.",
+   "answers": [
+    "{宿題|しゅくだい}をしないで{学校|がっこう}に{行|い}きました。",
+    "{宿題|しゅくだい}をせずに{学校|がっこう}に{行|い}きました。"
+   ],
+   "target": "ないで / ずに"
+  },
+  {
+   "partner": "どうして{遅|おく}れましたか。",
+   "cue": "Say the train didn't come, so you were late.",
+   "answers": [
+    "{電車|でんしゃ}が{来|こ}なくて、{遅|おく}れました。"
+   ],
+   "target": "なくて"
+  }
+ ],
+ "convo": {
+  "situation": "Your colleague notices you seem tired and asks about your morning.",
+  "partner_role": "Colleague",
+  "partner_plan": "Ask about breakfast, homework, medicine, or why the learner is tired/late. Encourage the learner to answer with なくて (reason/sequence) or ないで/ずに (without doing), and ask natural follow-up questions to prompt negative connections.",
+  "opener": "おはようございます。{今日|きょう}は{元気|げんき}がありませんね。",
+  "target": "なくて / ないで / ずに"
+ },
+ "_review": {
+  "issues": [
+   "Pairs 1–3 used なくて with an action verb followed by another action as a simple sequence (e.g., 歯を磨かなくて寝ました, 傘を持たなくて出かけました), which a native speaker would normally express with ないで. Replaced them with reason-based なくて sentences that remain minimal pairs with ないで (e.g., 薬を飲まなくて寝られませんでした vs 薬を飲まないで寝られませんでした).",
+   "Added 倒れる, 先生, and 怒られる to the vocabulary list because they appear in the corrected pair sentences or in listen/pair content and are needed for a beginner.",
+   "Updated listen items 2 and 7 to translate お役に立てる more accurately as 'couldn't be of help' and changed the question/choices to focus on the apology rather than the odd 'How do I feel?' wording."
+  ],
+  "problems": [],
+  "tokens": 52077,
+  "seconds": 535
+ }
+}

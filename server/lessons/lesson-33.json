@@ -1,0 +1,301 @@
+{
+ "id": "lesson-33",
+ "number": 33,
+ "title": "Question words: なに, だれ, どれ, いつ, etc",
+ "part": "Part 3: Growing Our Sentences",
+ "url": "https://yoku.bi/Section2/Part3/Lesson33.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Question words (なに, だれ, どれ, いつ, etc.) ask for specific information. Notice which particle follows each word (を, が, と, で, に) and practice using them in polite questions. Remember that question words are not marked with は.",
+ "vocab": [
+  {
+   "ja": "{何|なに}",
+   "en": "what"
+  },
+  {
+   "ja": "{誰|だれ}",
+   "en": "who"
+  },
+  {
+   "ja": "どれ",
+   "en": "which one"
+  },
+  {
+   "ja": "いつ",
+   "en": "when"
+  },
+  {
+   "ja": "どこ",
+   "en": "where"
+  },
+  {
+   "ja": "いくら",
+   "en": "how much (price)"
+  },
+  {
+   "ja": "いくつ",
+   "en": "how many"
+  },
+  {
+   "ja": "どうして",
+   "en": "why"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{飲|の}む",
+   "en": "to drink"
+  },
+  {
+   "ja": "{買|か}う",
+   "en": "to buy"
+  },
+  {
+   "ja": "{行|い}く",
+   "en": "to go"
+  },
+  {
+   "ja": "{来|く}る",
+   "en": "to come"
+  },
+  {
+   "ja": "{住|す}む",
+   "en": "to live"
+  },
+  {
+   "ja": "{話|はな}す",
+   "en": "to talk"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{何|なに}を{飲|の}みますか。",
+   "en": "What will you drink?",
+   "question": "What is the speaker asking about?",
+   "choices": [
+    "The drink",
+    "The person",
+    "The time"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{誰|だれ}が{来|き}ましたか。",
+   "en": "Who came?",
+   "question": "What does the speaker want to know?",
+   "choices": [
+    "The person who came",
+    "The time of arrival",
+    "The place of arrival"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "どれがあなたの{傘|かさ}ですか。",
+   "en": "Which one is your umbrella?",
+   "question": "What does the speaker want to identify?",
+   "choices": [
+    "One item among several",
+    "The owner of an umbrella",
+    "The size of an umbrella"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "いつ{日本|にほん}へ{来|き}ますか。",
+   "en": "When will you come to Japan?",
+   "question": "What is the speaker asking about?",
+   "choices": [
+    "The time of arrival",
+    "The destination",
+    "The means of travel"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "どこに{住|す}んでいますか。",
+   "en": "Where do you live?",
+   "question": "What does the speaker want to know?",
+   "choices": [
+    "The place of residence",
+    "The length of stay",
+    "The type of house"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "いくらですか。",
+   "en": "How much is it?",
+   "question": "What is being asked?",
+   "choices": [
+    "The price",
+    "The quantity",
+    "The size"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "いくつ{欲|ほ}しいですか。",
+   "en": "How many do you want?",
+   "question": "What does the speaker want to know?",
+   "choices": [
+    "The number",
+    "The price",
+    "The color"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "どうして{遅|おく}れましたか。",
+   "en": "Why were you late?",
+   "question": "What is the speaker asking about?",
+   "choices": [
+    "The reason for being late",
+    "The time of arrival",
+    "The person who was late"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{何|なに}を{食|た}べますか。",
+    "en": "What will you eat?"
+   },
+   "b": {
+    "ja": "どれを{食|た}べますか。",
+    "en": "Which one will you eat?"
+   },
+   "contrast": "what vs which (open choice vs limited set)"
+  },
+  {
+   "a": {
+    "ja": "どこで{買|か}いますか。",
+    "en": "Where will you buy it?"
+   },
+   "b": {
+    "ja": "いつ{買|か}いますか。",
+    "en": "When will you buy it?"
+   },
+   "contrast": "where vs when"
+  },
+  {
+   "a": {
+    "ja": "{誰|だれ}と{話|はな}しますか。",
+    "en": "Who will you talk with?"
+   },
+   "b": {
+    "ja": "{何|なに}を{話|はな}しますか。",
+    "en": "What will you talk about?"
+   },
+   "contrast": "who with vs what about"
+  },
+  {
+   "a": {
+    "ja": "{誰|だれ}が{一番|いちばん}{好|す}きですか。",
+    "en": "Who do you like the most?"
+   },
+   "b": {
+    "ja": "{何|なに}が{一番|いちばん}{好|す}きですか。",
+    "en": "What do you like the most?"
+   },
+   "contrast": "who vs what as the object of liking"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{京都|きょうと}へ{行|い}きます。",
+   "cue": "Ask when they will go to Kyoto.",
+   "answers": [
+    "いつ{京都|きょうと}へ{行|い}きますか。",
+    "いつ{京都|きょうと}に{行|い}きますか。",
+    "いつ{行|い}きますか。"
+   ],
+   "target": "いつ"
+  },
+  {
+   "partner": "{昨日|きのう}、{晩|ばん}ご{飯|はん}を{食|た}べました。",
+   "cue": "Ask who they ate dinner with.",
+   "answers": [
+    "{誰|だれ}と{晩|ばん}ご{飯|はん}を{食|た}べましたか。",
+    "{誰|だれ}と{食|た}べましたか。"
+   ],
+   "target": "誰"
+  },
+  {
+   "partner": "{新|あたら}しい{靴|くつ}を{買|か}いました。",
+   "cue": "Ask where they bought the new shoes.",
+   "answers": [
+    "どこで{新|あたら}しい{靴|くつ}を{買|か}いましたか。",
+    "どこで{買|か}いましたか。"
+   ],
+   "target": "どこ"
+  },
+  {
+   "partner": "{今朝|けさ}、{何|なに}か{食|た}べました。",
+   "cue": "Ask what they ate this morning.",
+   "answers": [
+    "{何|なに}を{食|た}べましたか。",
+    "{今朝|けさ}、{何|なに}を{食|た}べましたか。"
+   ],
+   "target": "何"
+  },
+  {
+   "partner": "この{中|なか}から{一|ひと}つ{選|えら}んでください。",
+   "cue": "Ask which one is good.",
+   "answers": [
+    "どれがいいですか。",
+    "どれがおすすめですか。"
+   ],
+   "target": "どれ"
+  },
+  {
+   "partner": "この{時計|とけい}、{素敵|すてき}ですね。",
+   "cue": "Ask how much it is.",
+   "answers": [
+    "いくらですか。",
+    "この{時計|とけい}はいくらですか。"
+   ],
+   "target": "いくら"
+  },
+  {
+   "partner": "みかんを{買|か}いました。",
+   "cue": "Ask how many they bought.",
+   "answers": [
+    "いくつ{買|か}いましたか。"
+   ],
+   "target": "いくつ"
+  },
+  {
+   "partner": "{昨日|きのう}、{会社|かいしゃ}を{休|やす}みました。",
+   "cue": "Ask why they took the day off.",
+   "answers": [
+    "どうして{会社|かいしゃ}を{休|やす}みましたか。",
+    "なぜ{会社|かいしゃ}を{休|やす}みましたか。"
+   ],
+   "target": "どうして/なぜ"
+  }
+ ],
+ "convo": {
+  "situation": "You are at a small gift shop. You want to buy a small present for a friend. Ask the staff about the items.",
+  "partner_role": "shop staff",
+  "partner_plan": "Show the learner a few items (e.g. keychains, cups). Answer their questions simply, then ask if they want to see another item to keep the conversation going. Encourage them to ask about which one, what it is, and the price.",
+  "opener": "いらっしゃいませ。{何|なに}かお{探|さが}しですか。",
+  "target": "question words to ask about items and prices (何, どれ, いくら)"
+ },
+ "_review": {
+  "issues": [
+   "Respond 1: partner line already contained the time 週末に, which answered the target question. Changed partner line to 京都へ行きます so asking いつ is meaningful.",
+   "Respond 2: partner line already contained 友達と, which answered the target question. Changed partner line to 昨日、晩ご飯を食べました so asking 誰 is meaningful.",
+   "Respond 3: partner line already contained この店で, which answered the target question. Changed partner line to 新しい靴を買いました so asking どこ is meaningful.",
+   "Pair 2 and Pair 3 English glosses were stiff or had unnecessary parentheses. Made them more natural: 'Where will you buy it?' / 'When will you buy it?' and 'Who will you talk with?' / 'What will you talk about?'",
+   "Respond 1 answer list only had へ, but に is also a common natural alternative; added いつ京都に行きますか。"
+  ],
+  "problems": [],
+  "tokens": 36027,
+  "seconds": 334
+ }
+}

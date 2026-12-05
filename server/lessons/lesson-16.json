@@ -1,0 +1,298 @@
+{
+ "id": "lesson-16",
+ "number": 16,
+ "title": "Irregular and する verbs",
+ "part": "Part 1: Getting Started",
+ "url": "https://yoku.bi/Section1/Part1/Lesson16.html",
+ "register": "casual",
+ "kind": "full",
+ "focus": "Practice the irregular verbs する and 来る and common noun+する verbs like 勉強する and 料理する. Listen and speak casual sentences about studying, coming, and daily tasks.",
+ "vocab": [
+  {
+   "ja": "{勉強|べんきょう}",
+   "en": "study"
+  },
+  {
+   "ja": "{料理|りょうり}",
+   "en": "cooking, cuisine"
+  },
+  {
+   "ja": "{買|か}い{物|もの}",
+   "en": "shopping"
+  },
+  {
+   "ja": "{宿題|しゅくだい}",
+   "en": "homework"
+  },
+  {
+   "ja": "{洗|せん}{濯|たく}",
+   "en": "laundry"
+  },
+  {
+   "ja": "{日本語|にほんご}",
+   "en": "Japanese language"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{来|く}る",
+   "en": "to come"
+  },
+  {
+   "ja": "する",
+   "en": "to do"
+  },
+  {
+   "ja": "{今日|きょう}",
+   "en": "today"
+  },
+  {
+   "ja": "{昨日|きのう}",
+   "en": "yesterday"
+  },
+  {
+   "ja": "{明日|あした}",
+   "en": "tomorrow"
+  },
+  {
+   "ja": "{母|はは}",
+   "en": "mother"
+  },
+  {
+   "ja": "{今週|こんしゅう}",
+   "en": "this week"
+  },
+  {
+   "ja": "{何|なに}",
+   "en": "what"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{明日|あした}{勉強|べんきょう}する。",
+   "en": "I will study tomorrow.",
+   "question": "When will the speaker study?",
+   "choices": [
+    "Tomorrow",
+    "Today",
+    "Yesterday"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{昨日|きのう}{宿題|しゅくだい}をした。",
+   "en": "I did homework yesterday.",
+   "question": "When did the speaker do homework?",
+   "choices": [
+    "Yesterday",
+    "Today",
+    "Tomorrow"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{今日|きょう}{勉強|べんきょう}しない。",
+   "en": "I won't study today.",
+   "question": "What does the speaker say about studying today?",
+   "choices": [
+    "They will study",
+    "They won't study",
+    "They studied"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{友達|ともだち}が{来|く}る。",
+   "en": "A friend is coming.",
+   "question": "What is going to happen?",
+   "choices": [
+    "A friend came",
+    "A friend is coming",
+    "A friend won't come"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{昨日|きのう}{友達|ともだち}が{来|き}た。",
+   "en": "A friend came yesterday.",
+   "question": "When did the friend come?",
+   "choices": [
+    "Today",
+    "Tomorrow",
+    "Yesterday"
+   ],
+   "answer": 2
+  },
+  {
+   "ja": "{今日|きょう}{友達|ともだち}が{来|こ}ない。",
+   "en": "A friend isn't coming today.",
+   "question": "Is the friend coming today?",
+   "choices": [
+    "Yes",
+    "No",
+    "Already came"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{母|はは}は{料理|りょうり}する。",
+   "en": "My mother cooks.",
+   "question": "What does the mother do?",
+   "choices": [
+    "She studies",
+    "She cooks",
+    "She does laundry"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{昨日|きのう}{買|か}い{物|もの}した。",
+   "en": "I went shopping yesterday.",
+   "question": "What did the speaker do yesterday?",
+   "choices": [
+    "Went shopping",
+    "Studied",
+    "Cooked"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{今日|きょう}{勉強|べんきょう}する。",
+    "en": "I will study today."
+   },
+   "b": {
+    "ja": "{今日|きょう}{勉強|べんきょう}した。",
+    "en": "I studied today."
+   },
+   "contrast": "non-past vs past"
+  },
+  {
+   "a": {
+    "ja": "{今日|きょう}{勉強|べんきょう}する。",
+    "en": "I will study today."
+   },
+   "b": {
+    "ja": "{今日|きょう}{勉強|べんきょう}しない。",
+    "en": "I won't study today."
+   },
+   "contrast": "affirmative vs negative non-past"
+  },
+  {
+   "a": {
+    "ja": "{友達|ともだち}が{来|く}る。",
+    "en": "A friend is coming."
+   },
+   "b": {
+    "ja": "{友達|ともだち}が{来|き}た。",
+    "en": "A friend came."
+   },
+   "contrast": "non-past vs past"
+  },
+  {
+   "a": {
+    "ja": "{友達|ともだち}が{来|く}る。",
+    "en": "A friend is coming."
+   },
+   "b": {
+    "ja": "{友達|ともだち}が{来|こ}ない。",
+    "en": "A friend isn't coming."
+   },
+   "contrast": "affirmative vs negative non-past"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{今日|きょう}{何|なに}する？",
+   "cue": "Say you'll do homework.",
+   "answers": [
+    "{宿題|しゅくだい}をする。",
+    "{宿題|しゅくだい}する。"
+   ],
+   "target": "する with noun object"
+  },
+  {
+   "partner": "{昨日|きのう}{何|なに}した？",
+   "cue": "Say you did laundry.",
+   "answers": [
+    "{洗|せん}{濯|たく}した。",
+    "{洗|せん}{濯|たく}をした。"
+   ],
+   "target": "した past"
+  },
+  {
+   "partner": "{今日|きょう}{勉強|べんきょう}する？",
+   "cue": "Say you won't study today.",
+   "answers": [
+    "ううん、{今日|きょう}は{勉強|べんきょう}しない。",
+    "{今日|きょう}は{勉強|べんきょう}しない。"
+   ],
+   "target": "しない negative"
+  },
+  {
+   "partner": "{明日|あした}{友達|ともだち}が{来|く}る？",
+   "cue": "Say yes, a friend is coming tomorrow.",
+   "answers": [
+    "うん、{明日|あした}{友達|ともだち}が{来|く}る。",
+    "{友達|ともだち}が{来|く}る。"
+   ],
+   "target": "来る non-past"
+  },
+  {
+   "partner": "{昨日|きのう}{友達|ともだち}が{来|き}た？",
+   "cue": "Say yes, a friend came yesterday.",
+   "answers": [
+    "うん、{昨日|きのう}{友達|ともだち}が{来|き}た。",
+    "{友達|ともだち}が{来|き}た。"
+   ],
+   "target": "来た past"
+  },
+  {
+   "partner": "{今週|こんしゅう}{友達|ともだち}が{来|く}る？",
+   "cue": "Say no, a friend isn't coming this week.",
+   "answers": [
+    "ううん、{今週|こんしゅう}は{友達|ともだち}が{来|こ}ない。",
+    "{友達|ともだち}が{来|こ}ない。"
+   ],
+   "target": "こない negative"
+  },
+  {
+   "partner": "だれが{料理|りょうり}する？",
+   "cue": "Say your mother will cook.",
+   "answers": [
+    "{母|はは}が{料理|りょうり}する。",
+    "{母|はは}が{料理|りょうり}するよ。"
+   ],
+   "target": "料理する non-past"
+  },
+  {
+   "partner": "{何|なに}を{勉強|べんきょう}する？",
+   "cue": "Say you study Japanese.",
+   "answers": [
+    "{日本語|にほんご}を{勉強|べんきょう}する。"
+   ],
+   "target": "勉強する non-past"
+  }
+ ],
+ "convo": {
+  "situation": "You are talking with a friend about your plans for this week and what you did yesterday.",
+  "partner_role": "Your friend",
+  "partner_plan": "Ask what the learner will do this week, whether they will study, whether a friend is coming over, ask about yesterday's activities, and follow up naturally. Use casual Japanese and keep turns short.",
+  "opener": "{今週|こんしゅう}{何|なに}する？",
+  "target": "する and 来る (and する verbs) in plain non-past, past, and negative"
+ },
+ "_review": {
+  "issues": [
+   "Changed 母が料理する to 母は料理する in the listen item; the standalone statement describes what mother does, so は is more natural than が (which would imply 'it is my mother who cooks').",
+   "Added 宿題する as a common casual alternative in the first respond item.",
+   "Updated the convo situation and partner plan to explicitly include asking about yesterday so the past-tense target is actually practiced."
+  ],
+  "problems": [],
+  "tokens": 43890,
+  "seconds": 420
+ }
+}

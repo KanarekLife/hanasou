@@ -1,0 +1,293 @@
+{
+ "id": "lesson-42",
+ "number": 42,
+ "title": "Linking conjunctions のに, ように, ために, せいで, and おかげで",
+ "part": "Part 3: Growing Our Sentences",
+ "url": "https://yoku.bi/Section2/Part3/Lesson42.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice expressing unexpected contrasts with のに, purpose or manner with ように and ために, and positive or negative cause with おかげで and せいで. Notice how のに attaches to nouns and な adjectives with な, and feel the positive/negative nuance of おかげで and せいで.",
+ "vocab": [
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "{出|で}かける",
+   "en": "to go out"
+  },
+  {
+   "ja": "{電車|でんしゃ}",
+   "en": "train"
+  },
+  {
+   "ja": "{間|ま}に{合|あ}う",
+   "en": "to be in time for"
+  },
+  {
+   "ja": "{走|はし}る",
+   "en": "to run"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{作|つく}る",
+   "en": "to make"
+  },
+  {
+   "ja": "{寝坊|ねぼう}する",
+   "en": "to oversleep"
+  },
+  {
+   "ja": "{遅|おく}れる",
+   "en": "to be late"
+  },
+  {
+   "ja": "{薬|くすり}",
+   "en": "medicine"
+  },
+  {
+   "ja": "{飲|の}む",
+   "en": "to drink / take (medicine)"
+  },
+  {
+   "ja": "{元気|げんき}",
+   "en": "healthy, energetic"
+  },
+  {
+   "ja": "{静|しず}か",
+   "en": "quiet"
+  },
+  {
+   "ja": "{忘れ物|わすれもの}",
+   "en": "something forgotten"
+  },
+  {
+   "ja": "{台風|たいふう}",
+   "en": "typhoon"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{雨|あめ}が{降|ふ}っているのに、{出|で}かけます。",
+   "en": "Even though it is raining, I will go out.",
+   "question": "How does the speaker feel about going out in the rain?",
+   "choices": [
+    "They are going out because of the rain",
+    "They are going out despite the rain",
+    "They will go out after the rain stops"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{電車|でんしゃ}に{間|ま}に{合|あ}うように{走|はし}りました。",
+   "en": "I ran so that I could catch the train.",
+   "question": "Why did the person run?",
+   "choices": [
+    "To catch the train",
+    "Because they missed the train",
+    "While riding the train"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{友達|ともだち}のためにケーキを{作|つく}りました。",
+   "en": "I made a cake for my friend.",
+   "question": "Who was the cake made for?",
+   "choices": [
+    "For the speaker",
+    "For a friend",
+    "For a shop"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{寝坊|ねぼう}したせいで、{電車|でんしゃ}に{遅|おく}れました。",
+   "en": "Because I overslept, I was late for the train.",
+   "question": "What was the result of oversleeping?",
+   "choices": [
+    "I caught the train",
+    "I was late for the train",
+    "The train was early"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{薬|くすり}を{飲|の}んだおかげで、{元気|げんき}になりました。",
+   "en": "Thanks to taking the medicine, I got better.",
+   "question": "How does the speaker feel about the medicine?",
+   "choices": [
+    "Thankful",
+    "Angry",
+    "Worried"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{静|しず}かなのに、{眠|ねむ}れません。",
+   "en": "Even though it is quiet, I cannot sleep.",
+   "question": "What is unexpected?",
+   "choices": [
+    "It is quiet but they cannot sleep",
+    "It is noisy and they cannot sleep",
+    "It is quiet so they can sleep"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{忘れ物|わすれもの}をしないように{気|き}をつけます。",
+   "en": "I will be careful so that I do not forget things.",
+   "question": "Why is the person being careful?",
+   "choices": [
+    "To avoid forgetting things",
+    "Because they forgot something",
+    "To buy something"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "あなたのおかげで、{合格|ごうかく}できました。",
+   "en": "Thanks to you, I passed.",
+   "question": "What is the speaker expressing?",
+   "choices": [
+    "Thanks to the listener",
+    "Blame toward the listener",
+    "A question to the listener"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{雨|あめ}が{降|ふ}っているのに、{出|で}かけます。",
+    "en": "Even though it is raining, I will go out."
+   },
+   "b": {
+    "ja": "{雨|あめ}が{降|ふ}っていても、{出|で}かけます。",
+    "en": "Even if it is raining, I will go out."
+   },
+   "contrast": "のに: it is already raining; ても: even if it is raining"
+  },
+  {
+   "a": {
+    "ja": "{電車|でんしゃ}に{間|ま}に{合|あ}うように{走|はし}ります。",
+    "en": "I run so that I can catch the train."
+   },
+   "b": {
+    "ja": "{電車|でんしゃ}に{間|ま}に{合|あ}うために{走|はし}ります。",
+    "en": "I run in order to catch the train."
+   },
+   "contrast": "ように: so that I can; ために: in order to"
+  },
+  {
+   "a": {
+    "ja": "{台風|たいふう}のせいで、{学校|がっこう}が{休|やす}みになりました。",
+    "en": "Because of the typhoon, school was closed."
+   },
+   "b": {
+    "ja": "{台風|たいふう}のおかげで、{学校|がっこう}が{休|やす}みになりました。",
+    "en": "Thanks to the typhoon, school was closed."
+   },
+   "contrast": "せいで: the typhoon is felt as a bad cause; おかげで: the typhoon is felt as a good cause"
+  },
+  {
+   "a": {
+    "ja": "{日曜日|にちようび}なのに、{働|はたら}きます。",
+    "en": "Even though it is Sunday, I work."
+   },
+   "b": {
+    "ja": "{日曜日|にちようび}でも、{働|はたら}きます。",
+    "en": "Even if it is Sunday, I work."
+   },
+   "contrast": "のに: it is actually Sunday; でも: even if it is Sunday"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{雨|あめ}が{降|ふ}っていますよ。{出|で}かけますか。",
+   "cue": "Say: Even though it's raining, I will go out.",
+   "answers": [
+    "{雨|あめ}が{降|ふ}っているのに、{出|で}かけます。"
+   ],
+   "target": "のに"
+  },
+  {
+   "partner": "どうして{走|はし}っているんですか。",
+   "cue": "Say: I'm running so that I can catch the train.",
+   "answers": [
+    "{電車|でんしゃ}に{間|ま}に{合|あ}うように{走|はし}っています。"
+   ],
+   "target": "ように"
+  },
+  {
+   "partner": "{何|なに}をしているんですか。",
+   "cue": "Say: I'm making a cake for my friend.",
+   "answers": [
+    "{友達|ともだち}のためにケーキを{作|つく}っています。"
+   ],
+   "target": "ために"
+  },
+  {
+   "partner": "{電車|でんしゃ}に{遅|おく}れましたね。どうしたんですか。",
+   "cue": "Say: I was late because I overslept.",
+   "answers": [
+    "{寝坊|ねぼう}したせいで、{電車|でんしゃ}に{遅|おく}れました。"
+   ],
+   "target": "せいで"
+  },
+  {
+   "partner": "{元気|げんき}になりましたね。",
+   "cue": "Say: Thanks to the medicine, I got better.",
+   "answers": [
+    "{薬|くすり}のおかげで、{元気|げんき}になりました。",
+    "{薬|くすり}を{飲|の}んだおかげで、{元気|げんき}になりました。"
+   ],
+   "target": "おかげで"
+  },
+  {
+   "partner": "{昨日|きのう}、よく{寝|ね}られましたか。",
+   "cue": "Say: Even though it was quiet, I couldn't sleep.",
+   "answers": [
+    "{静|しず}かだったのに、{眠|ねむ}れませんでした。"
+   ],
+   "target": "のに with past な adjective"
+  },
+  {
+   "partner": "よく{忘れ物|わすれもの}をしますね。",
+   "cue": "Say: I'm careful so that I don't forget things.",
+   "answers": [
+    "{忘れ物|わすれもの}をしないように{気|き}をつけています。"
+   ],
+   "target": "ように with negative"
+  },
+  {
+   "partner": "どうしてそんなに{働|はたら}くんですか。",
+   "cue": "Say: I work for my family.",
+   "answers": [
+    "{家族|かぞく}のために{働|はたら}いています。"
+   ],
+   "target": "ために for the sake of"
+  }
+ ],
+ "convo": {
+  "situation": "You are talking with a classmate about studying Japanese.",
+  "partner_role": "A classmate",
+  "partner_plan": "Open by asking why the learner studies Japanese every day. After they answer with ために, ask what they do to improve. Then ask what they want to do with Japanese in the future, and react positively. Encourage the learner to use ために and ように naturally.",
+  "opener": "{毎日|まいにち}、{日本語|にほんご}を{勉強|べんきょう}しているんですね。どうしてですか。",
+  "target": "ために and ように"
+ },
+ "_review": {
+  "issues": [
+   "Improved unnatural English glosses/cues, e.g. changed 'make the train' to 'catch the train' and matched pair 1b to the Japanese progressive 'is raining'.",
+   "Fixed respond item 6 to use past tense '静かだったのに' because the partner asks about yesterday; the non-past '静かなのに' was tense-inconsistent.",
+   "Changed respond item 7 partner line from '忘れ物が多いですね' to the more natural 'よく忘れ物をしますね'.",
+   "Made the convo opener more conversational and natural by using '勉強しているんですね'."
+  ],
+  "problems": [],
+  "tokens": 44152,
+  "seconds": 393
+ }
+}

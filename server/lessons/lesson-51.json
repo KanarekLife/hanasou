@@ -1,0 +1,292 @@
+{
+ "id": "lesson-51",
+ "number": 51,
+ "title": "Thinking and feeling with と思う and と考える",
+ "part": "Part 4: Adding Spices and \"The Rest\"",
+ "url": "https://yoku.bi/Section2/Part4/Lesson51.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Use と思う for thoughts and feelings that come naturally, and と考える for opinions you arrive at by thinking things over. Notice that 思っている is often used for other people's thoughts, while 〜ようと思う expresses a concrete plan.",
+ "vocab": [
+  {
+   "ja": "{思|おも}う",
+   "en": "to think (spontaneously)"
+  },
+  {
+   "ja": "{考|かんが}える",
+   "en": "to consider, think deliberately"
+  },
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{面白|おもしろ}い",
+   "en": "interesting"
+  },
+  {
+   "ja": "{問題|もんだい}",
+   "en": "problem"
+  },
+  {
+   "ja": "{彼|かれ}",
+   "en": "he"
+  },
+  {
+   "ja": "{彼女|かのじょ}",
+   "en": "she"
+  },
+  {
+   "ja": "{来週|らいしゅう}",
+   "en": "next week"
+  },
+  {
+   "ja": "{日本|にほん}",
+   "en": "Japan"
+  },
+  {
+   "ja": "{行|い}く",
+   "en": "to go"
+  },
+  {
+   "ja": "{店|みせ}",
+   "en": "shop; restaurant"
+  },
+  {
+   "ja": "{高|たか}い",
+   "en": "expensive"
+  },
+  {
+   "ja": "{料理|りょうり}",
+   "en": "food; cuisine"
+  },
+  {
+   "ja": "{計画|けいかく}",
+   "en": "plan"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "この{映画|えいが}は{面白|おもしろ}いと{思|おも}います。",
+   "en": "I think this movie is interesting.",
+   "question": "What does the speaker think about the movie?",
+   "choices": [
+    "It is interesting.",
+    "It was boring.",
+    "It is too long."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{問題|もんだい}は{難|むずか}しいと{考|かんが}えています。",
+   "en": "I consider this problem to be difficult.",
+   "question": "How did the speaker reach this opinion?",
+   "choices": [
+    "By thinking it over carefully.",
+    "By feeling it suddenly.",
+    "By asking someone else."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{彼|かれ}は{来|く}ると{思|おも}います。",
+   "en": "I think he will come.",
+   "question": "What does the speaker believe?",
+   "choices": [
+    "He will come.",
+    "He won't come.",
+    "He already came."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{彼女|かのじょ}は{行|い}きたいと{思|おも}っています。",
+   "en": "She wants to go.",
+   "question": "Whose wish is being reported?",
+   "choices": [
+    "The speaker's wish",
+    "Her wish",
+    "Your wish"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{明日|あした}は{早|はや}く{起|お}きようと{思|おも}います。",
+   "en": "I plan to wake up early tomorrow.",
+   "question": "What is the speaker planning to do?",
+   "choices": [
+    "Wake up early",
+    "Go to bed early",
+    "Skip breakfast"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{店|みせ}の{料理|りょうり}はおいしいと{思|おも}いました。",
+   "en": "I thought this restaurant's food was delicious.",
+   "question": "When did the speaker think this?",
+   "choices": [
+    "In the past",
+    "Right now",
+    "Never"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{今|いま}の{話|はなし}は{本当|ほんとう}だと{考|かんが}えています。",
+   "en": "I consider that story to be true.",
+   "question": "What does the speaker conclude about the story?",
+   "choices": [
+    "It is true.",
+    "It is false.",
+    "It is funny."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{日本語|にほんご}は{難|むずか}しいと{思|おも}いますか。",
+   "en": "Do you think Japanese is difficult?",
+   "question": "What is the speaker asking for?",
+   "choices": [
+    "The listener's opinion",
+    "The listener's ability",
+    "The time of the lesson"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "この{映画|えいが}は{面白|おもしろ}いと{思|おも}います。",
+    "en": "I think this movie is interesting."
+   },
+   "b": {
+    "ja": "この{映画|えいが}は{面白|おもしろ}いと{考|かんが}えています。",
+    "en": "I consider this movie to be interesting."
+   },
+   "contrast": "spontaneous feeling (思う) vs deliberate judgment (考える)"
+  },
+  {
+   "a": {
+    "ja": "{彼|かれ}は{来|く}ると{思|おも}います。",
+    "en": "I think he will come."
+   },
+   "b": {
+    "ja": "{彼|かれ}は{来|く}ると{思|おも}っています。",
+    "en": "He thinks he will come."
+   },
+   "contrast": "speaker's thought vs the other person's thought"
+  },
+  {
+   "a": {
+    "ja": "{食|た}べたいと{思|おも}います。",
+    "en": "I would like to eat."
+   },
+   "b": {
+    "ja": "{食|た}べようと{思|おも}います。",
+    "en": "I plan to eat."
+   },
+   "contrast": "desire (たい) vs plan (volitional + 思う)"
+  },
+  {
+   "a": {
+    "ja": "{面白|おもしろ}いと{思|おも}います。",
+    "en": "I think it is interesting."
+   },
+   "b": {
+    "ja": "{面白|おもしろ}いと{思|おも}いました。",
+    "en": "I thought it was interesting."
+   },
+   "contrast": "present thought vs past thought"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "この{料理|りょうり}、おいしいですか？",
+   "cue": "Tell them you think it's delicious.",
+   "answers": [
+    "はい、おいしいと{思|おも}います。"
+   ],
+   "target": "と思う (feeling)"
+  },
+  {
+   "partner": "{明日|あした}は{雨|あめ}が{降|ふ}ると{思|おも}いますか？",
+   "cue": "Say you think it will rain.",
+   "answers": [
+    "はい、{雨|あめ}が{降|ふ}ると{思|おも}います。"
+   ],
+   "target": "と思う (prediction)"
+  },
+  {
+   "partner": "この{問題|もんだい}、どうですか？",
+   "cue": "Say you consider it difficult after careful thought.",
+   "answers": [
+    "この{問題|もんだい}は{難|むずか}しいと{考|かんが}えています。"
+   ],
+   "target": "と考える (deliberate)"
+  },
+  {
+   "partner": "{田中|たなか}さんは{来|く}ますか？",
+   "cue": "Say Tanaka thinks he will come (he told you so).",
+   "answers": [
+    "はい、{田中|たなか}さんは{来|く}ると{思|おも}っています。"
+   ],
+   "target": "思っている (other person's thought)"
+  },
+  {
+   "partner": "{来週|らいしゅう}、{何|なに}をしますか？",
+   "cue": "Say you are planning to go to Japan next week.",
+   "answers": [
+    "{来週|らいしゅう}、{日本|にほん}へ{行|い}こうと{思|おも}います。"
+   ],
+   "target": "ようと思う (plan)"
+  },
+  {
+   "partner": "その{本|ほん}、{面白|おもしろ}かったですか？",
+   "cue": "Say you thought it was interesting.",
+   "answers": [
+    "はい、{面白|おもしろ}いと{思|おも}いました。"
+   ],
+   "target": "past 思う"
+  },
+  {
+   "partner": "あの{店|みせ}、どう{思|おも}いますか？",
+   "cue": "Say you think it is a bit expensive.",
+   "answers": [
+    "ちょっと{高|たか}いと{思|おも}います。"
+   ],
+   "target": "と思う (opinion)"
+  },
+  {
+   "partner": "この{計画|けいかく}、どう{思|おも}いますか？",
+   "cue": "Say you consider the plan good after careful thought.",
+   "answers": [
+    "いい{計画|けいかく}だと{考|かんが}えています。"
+   ],
+   "target": "と考える (judgment)"
+  }
+ ],
+ "convo": {
+  "situation": "You are talking with a colleague about your upcoming day off and a new restaurant.",
+  "partner_role": "A friendly colleague",
+  "partner_plan": "Ask about the learner's day-off plans. Then ask for the learner's opinion on a new restaurant, and ask whether a coworker will also come, so the learner can use 〜ようと思います, と思います, and 思っています.",
+  "opener": "{週末|しゅうまつ}は{何|なに}をしますか？",
+  "target": "〜ようと思います / と思います / 思っています"
+ },
+ "_review": {
+  "issues": [
+   "Made 考える forms natural: changed blunt/stiff と考えます to と考えています in listen items 2 and 7, pair 1b, and respond items 3 and 8.",
+   "Updated English glosses to better reflect Japanese nuance: 〜ようと思います in listen item 5 now 'I plan to wake up early tomorrow'; pair 3 now 'I would like to eat' / 'I plan to eat'.",
+   "Added topic particle は to 明日 in respond item 2 partner question for natural speech.",
+   "Included 来週 in respond item 5 answer to match the cue about next week."
+  ],
+  "problems": [],
+  "tokens": 46867,
+  "seconds": 459
+ }
+}

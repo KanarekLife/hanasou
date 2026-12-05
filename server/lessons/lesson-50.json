@@ -1,0 +1,297 @@
+{
+ "id": "lesson-50",
+ "number": 50,
+ "title": "Trying stuff with てみる",
+ "part": "Part 4: Adding Spices and \"The Rest\"",
+ "url": "https://yoku.bi/Section2/Part4/Lesson50.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Use てみる to say you'll try doing something and see how it goes. Notice how it's different from just doing the action.",
+ "vocab": [
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{作|つく}る",
+   "en": "to make"
+  },
+  {
+   "ja": "{聞|き}く",
+   "en": "to listen"
+  },
+  {
+   "ja": "{見|み}る",
+   "en": "to watch/see"
+  },
+  {
+   "ja": "{履|は}く",
+   "en": "to put on (shoes)"
+  },
+  {
+   "ja": "{乗|の}る",
+   "en": "to ride"
+  },
+  {
+   "ja": "{話|はな}す",
+   "en": "to speak"
+  },
+  {
+   "ja": "{考|かんが}える",
+   "en": "to think"
+  },
+  {
+   "ja": "{新|あたら}しい",
+   "en": "new"
+  },
+  {
+   "ja": "{店|みせ}",
+   "en": "shop"
+  },
+  {
+   "ja": "{料|りょう}{理|り}",
+   "en": "dish/cuisine"
+  },
+  {
+   "ja": "{映|えい}{画|が}",
+   "en": "movie"
+  },
+  {
+   "ja": "{音|おん}{楽|がく}",
+   "en": "music"
+  },
+  {
+   "ja": "{靴|くつ}",
+   "en": "shoes"
+  },
+  {
+   "ja": "{日|に}{本|ほん}{語|ご}",
+   "en": "Japanese language"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "この{新|あたら}しい{店|みせ}のラーメンを{食|た}べてみます。",
+   "en": "I'll try eating the ramen from this new shop.",
+   "question": "What will the speaker do?",
+   "choices": [
+    "Eat ramen to see if they like it",
+    "Attempt to eat but may not succeed",
+    "Just look at the ramen"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{日|に}{本|ほん}{語|ご}で{話|はな}してみました。",
+   "en": "I tried speaking in Japanese.",
+   "question": "What did the speaker do?",
+   "choices": [
+    "Spoke Japanese to see how it would go",
+    "Attempted to speak Japanese but couldn't",
+    "Decided not to speak Japanese"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{靴|くつ}を{履|は}いてみてもいいですか。",
+   "en": "May I try on these shoes?",
+   "question": "What is the speaker asking?",
+   "choices": [
+    "Permission to try wearing the shoes",
+    "Whether they should buy the shoes",
+    "If the shoes are expensive"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{新|あたら}しい{料|りょう}{理|り}を{作|つく}ってみました。",
+   "en": "I tried making a new dish.",
+   "question": "What did the speaker do?",
+   "choices": [
+    "Made a new dish to see how it turns out",
+    "Failed to make a new dish",
+    "Bought a new dish"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{映|えい}{画|が}を{見|み}てみてください。",
+   "en": "Please try watching this movie.",
+   "question": "What does the speaker want the listener to do?",
+   "choices": [
+    "Watch the movie and see how you like it",
+    "Attempt to watch but maybe can't",
+    "Avoid watching the movie"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{電|でん}{車|しゃ}に{乗|の}ってみます。",
+   "en": "I'll try riding the train.",
+   "question": "What will the speaker do?",
+   "choices": [
+    "Ride the train to see how it is",
+    "Try to catch the train but might miss it",
+    "Drive a car instead"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{音|おん}{楽|がく}を{聞|き}いてみました。",
+   "en": "I tried listening to this music.",
+   "question": "What does this mean?",
+   "choices": [
+    "I listened to the music to see if I like it",
+    "I attempted to listen but couldn't hear",
+    "I will listen later"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "ちょっと{考|かんが}えてみます。",
+   "en": "I'll think about it a bit.",
+   "question": "What will the speaker do?",
+   "choices": [
+    "Take some time to think and see what they decide",
+    "Try to think but cannot",
+    "Ignore the topic"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "このラーメンを{食|た}べます。",
+    "en": "I will eat this ramen."
+   },
+   "b": {
+    "ja": "このラーメンを{食|た}べてみます。",
+    "en": "I'll try eating this ramen."
+   },
+   "contrast": "plain verb vs てみる (trying it out)"
+  },
+  {
+   "a": {
+    "ja": "この{料|りょう}{理|り}を{作|つく}ります。",
+    "en": "I will make this dish."
+   },
+   "b": {
+    "ja": "この{料|りょう}{理|り}を{作|つく}ってみます。",
+    "en": "I'll try making this dish."
+   },
+   "contrast": "plain verb vs てみる"
+  },
+  {
+   "a": {
+    "ja": "この{音|おん}{楽|がく}を{聞|き}きます。",
+    "en": "I will listen to this music."
+   },
+   "b": {
+    "ja": "この{音|おん}{楽|がく}を{聞|き}いてみます。",
+    "en": "I'll try listening to this music."
+   },
+   "contrast": "plain verb vs てみる"
+  },
+  {
+   "a": {
+    "ja": "この{靴|くつ}を{履|は}きます。",
+    "en": "I will put on these shoes."
+   },
+   "b": {
+    "ja": "この{靴|くつ}を{履|は}いてみます。",
+    "en": "I'll try on these shoes."
+   },
+   "contrast": "plain verb vs てみる"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "この{新|あたら}しい{店|みせ}のラーメン、{有名|ゆうめい}ですよ。",
+   "cue": "Say \"I'll try eating it.\"",
+   "answers": [
+    "{食|た}べてみます。"
+   ],
+   "target": "てみる (present/future)"
+  },
+  {
+   "partner": "{日|に}{本|ほん}{語|ご}で{話|はな}すのは{難|むずか}しいですか。",
+   "cue": "Say \"I tried speaking in Japanese yesterday.\"",
+   "answers": [
+    "{昨日|きのう}、{日|に}{本|ほん}{語|ご}で{話|はな}してみました。"
+   ],
+   "target": "てみる (past)"
+  },
+  {
+   "partner": "この{靴|くつ}、いいですよ。",
+   "cue": "Say \"May I try wearing them?\"",
+   "answers": [
+    "{履|は}いてみてもいいですか。",
+    "{履|は}いてみていいですか。"
+   ],
+   "target": "てみる + permission"
+  },
+  {
+   "partner": "これ、{新|あたら}しい{料|りょう}{理|り}です。{作|つく}るのが{簡|かん}{単|たん}ですよ。",
+   "cue": "Say \"I'll try making it.\"",
+   "answers": [
+    "{作|つく}ってみます。"
+   ],
+   "target": "てみる"
+  },
+  {
+   "partner": "この{映|えい}{画|が}、{面|おも}{白|しろ}いですよ。",
+   "cue": "Say \"Please try watching it.\"",
+   "answers": [
+    "{見|み}てみてください。"
+   ],
+   "target": "てみる + てください"
+  },
+  {
+   "partner": "{電|でん}{車|しゃ}の{方|ほう}が{便|べん}{利|り}ですよ。",
+   "cue": "Say \"I'll try riding the train.\"",
+   "answers": [
+    "{電|でん}{車|しゃ}に{乗|の}ってみます。",
+    "{乗|の}ってみます。"
+   ],
+   "target": "てみる"
+  },
+  {
+   "partner": "この{音|おん}{楽|がく}、{静|しず}かでいいですよ。",
+   "cue": "Say \"I tried listening to it.\"",
+   "answers": [
+    "{聞|き}いてみました。",
+    "この{音|おん}{楽|がく}を{聞|き}いてみました。"
+   ],
+   "target": "てみる (past)"
+  },
+  {
+   "partner": "この{問|もん}{題|だい}、{少|すこ}し{難|むずか}しいですね。",
+   "cue": "Say \"Let's try thinking about it.\" (suggestion)",
+   "answers": [
+    "{考|かんが}えてみましょう。",
+    "{考|かんが}えてみませんか。"
+   ],
+   "target": "てみる + volitional/invitation"
+  }
+ ],
+ "convo": {
+  "situation": "You are at a cafe with a friend. Your friend suggests trying a new cake.",
+  "partner_role": "Friend",
+  "partner_plan": "Suggest a new cake and ask if the learner wants to try it. After the learner responds, ask how it was or encourage them to try something else. Use polite Japanese and create natural chances for the learner to use てみる.",
+  "opener": "この{店|みせ}に{新|あたら}しいケーキがありますよ。{食|た}べてみませんか。",
+  "target": "てみる (e.g., 食べてみます, 食べてみたいです)"
+ },
+ "_review": {
+  "issues": [
+   "Fixed listen item 1 English to match the Japanese possessive この新しい店の, changing \"I'll try eating ramen at this new shop\" to \"I'll try eating the ramen from this new shop.\"",
+   "In respond item 2, removed the alternative answer that omitted 昨日 because the cue explicitly required \"yesterday.\"",
+   "In respond item 4, removed 作ってみたいです because it means \"I want to try making it,\" not \"I'll try making it.\"",
+   "In respond item 5, removed \"(to a friend)\" from the cue because the answer uses polite てください.",
+   "Changed listen item 5's choice wording from \"Watch the movie and see their reaction\" to \"Watch the movie and see how you like it\" for clarity."
+  ],
+  "problems": [],
+  "tokens": 31441,
+  "seconds": 256
+ }
+}

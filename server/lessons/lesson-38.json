@@ -1,0 +1,292 @@
+{
+ "id": "lesson-38",
+ "number": 38,
+ "title": "Concurrence with ながら, あいだ, うちに, and つつ",
+ "part": "Part 3: Growing Our Sentences",
+ "url": "https://yoku.bi/Section2/Part3/Lesson38.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "This lesson is about expressing that two actions or events happen at the same time. Notice the difference between ながら (same subject, simultaneous actions), あいだ (entire duration), あいだに (within a duration), and うちに (limited time window, often 'before something ends'). Also recognize つつ as a formal version of ながら.",
+ "vocab": [
+  {
+   "ja": "{音楽|おんがく}",
+   "en": "music"
+  },
+  {
+   "ja": "{聞|き}く",
+   "en": "to listen"
+  },
+  {
+   "ja": "{勉強|べんきょう}",
+   "en": "study"
+  },
+  {
+   "ja": "{電車|でんしゃ}",
+   "en": "train"
+  },
+  {
+   "ja": "{乗|の}る",
+   "en": "to ride"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{読|よ}む",
+   "en": "to read"
+  },
+  {
+   "ja": "{昼休み|ひるやすみ}",
+   "en": "lunch break"
+  },
+  {
+   "ja": "{買|か}う",
+   "en": "to buy"
+  },
+  {
+   "ja": "{日本|にほん}",
+   "en": "Japan"
+  },
+  {
+   "ja": "{富士山|ふじさん}",
+   "en": "Mt. Fuji"
+  },
+  {
+   "ja": "{見|み}る",
+   "en": "to see"
+  },
+  {
+   "ja": "{歩|ある}く",
+   "en": "to walk"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{音楽|おんがく}を{聞|き}きながら{勉強|べんきょう}します。",
+   "en": "I study while listening to music.",
+   "question": "Which action is the main activity in this sentence?",
+   "choices": [
+    "Studying",
+    "Listening to music",
+    "Both equally"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{電車|でんしゃ}に{乗|の}っているあいだ、{本|ほん}を{読|よ}みます。",
+   "en": "I read a book during the whole train ride.",
+   "question": "Does the reading last for the whole train ride?",
+   "choices": [
+    "Yes, it lasts the whole ride",
+    "No, it happens after the ride",
+    "No, it happens only before the ride"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{昼休み|ひるやすみ}のあいだに{昼|ひる}ごはんを{買|か}います。",
+   "en": "I buy lunch during my lunch break.",
+   "question": "When does the buying happen relative to the lunch break?",
+   "choices": [
+    "It starts and ends within the break",
+    "It lasts the whole break",
+    "It starts before the break"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{日本|にほん}にいるうちに{富士山|ふじさん}を{見|み}たいです。",
+   "en": "I want to see Mt. Fuji while I am in Japan.",
+   "question": "What does うちに imply about the time in Japan?",
+   "choices": [
+    "It will end later, so the seeing should happen before then",
+    "Japan will always be there",
+    "The seeing should happen after leaving Japan"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{歩|ある}きながら{電話|でんわ}します。",
+   "en": "I talk on the phone while walking.",
+   "question": "Who is doing both the walking and the phone call?",
+   "choices": [
+    "The same person",
+    "Two different people",
+    "The speaker and the listener"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{映画|えいが}のあいだ、{寝|ね}ていました。",
+   "en": "I was sleeping during the movie.",
+   "question": "Did the speaker sleep through the whole movie?",
+   "choices": [
+    "Yes, the whole time",
+    "No, only a moment",
+    "No, before the movie"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "あたたかいうちに{食|た}べましょう。",
+   "en": "Let's eat while it's warm.",
+   "question": "What does うちに suggest about the food?",
+   "choices": [
+    "It will get cold later",
+    "It is already cold",
+    "It will stay warm forever"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{母|はは}が{料理|りょうり}をしているあいだに、{私|わたし}は{部屋|へや}を{掃除|そうじ}しました。",
+   "en": "While my mother was cooking, I cleaned my room.",
+   "question": "Did the cleaning happen for the whole cooking time?",
+   "choices": [
+    "No, it finished within the cooking time",
+    "Yes, it lasted as long as the cooking",
+    "It happened after cooking"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{音楽|おんがく}を{聞|き}きながら{勉強|べんきょう}します。",
+    "en": "I study while listening to music."
+   },
+   "b": {
+    "ja": "{音楽|おんがく}を{聞|き}きつつ{勉強|べんきょう}します。",
+    "en": "I study while listening to music. (formal/literary)"
+   },
+   "contrast": "ながら vs つつ: everyday vs formal/literary register"
+  },
+  {
+   "a": {
+    "ja": "{電車|でんしゃ}に{乗|の}っているあいだ、{本|ほん}を{読|よ}みます。",
+    "en": "I read a book during the whole train ride."
+   },
+   "b": {
+    "ja": "{電車|でんしゃ}に{乗|の}っているあいだに、{本|ほん}を{読|よ}みます。",
+    "en": "I read a book at some point during the train ride."
+   },
+   "contrast": "あいだ: entire duration vs あいだに: contained within the duration"
+  },
+  {
+   "a": {
+    "ja": "あたたかいうちに{食|た}べましょう。",
+    "en": "Let's eat while it's still warm (before it cools)."
+   },
+   "b": {
+    "ja": "あたたかいあいだに{食|た}べましょう。",
+    "en": "Let's eat while it is warm (within that period)."
+   },
+   "contrast": "うちに: limited time window / before it ends vs あいだに: neutral within the period"
+  },
+  {
+   "a": {
+    "ja": "{日本|にほん}にいるあいだ、{日本語|にほんご}を{勉強|べんきょう}します。",
+    "en": "I will study Japanese during my whole stay in Japan."
+   },
+   "b": {
+    "ja": "{日本|にほん}にいるうちに、{日本語|にほんご}を{勉強|べんきょう}します。",
+    "en": "I will study Japanese while I am in Japan (before my stay ends)."
+   },
+   "contrast": "あいだ: whole period vs うちに: limited time before the end"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "いつも{朝|あさ}ごはんを{食|た}べながら{何|なに}をしますか？",
+   "cue": "Say you watch TV while eating breakfast.",
+   "answers": [
+    "{朝|あさ}ごはんを{食|た}べながらテレビを{見|み}ます。"
+   ],
+   "target": "ながら"
+  },
+  {
+   "partner": "{電車|でんしゃ}に{乗|の}っているあいだ、{何|なに}をしますか？",
+   "cue": "Say you read a book during the whole train ride.",
+   "answers": [
+    "{電車|でんしゃ}に{乗|の}っているあいだ、{本|ほん}を{読|よ}みます。"
+   ],
+   "target": "あいだ"
+  },
+  {
+   "partner": "{昼休み|ひるやすみ}のあいだに{何|なに}をしますか？",
+   "cue": "Say you buy lunch during your lunch break.",
+   "answers": [
+    "{昼休み|ひるやすみ}のあいだに{昼|ひる}ごはんを{買|か}います。"
+   ],
+   "target": "あいだに"
+  },
+  {
+   "partner": "{日本|にほん}にいるうちに{何|なに}をしたいですか？",
+   "cue": "Say you want to see Mt. Fuji while you are in Japan.",
+   "answers": [
+    "{日本|にほん}にいるうちに{富士山|ふじさん}を{見|み}たいです。"
+   ],
+   "target": "うちに"
+  },
+  {
+   "partner": "いつも{音楽|おんがく}を{聞|き}きながら{何|なに}をしますか？",
+   "cue": "Say you study while listening to music.",
+   "answers": [
+    "{音楽|おんがく}を{聞|き}きながら{勉強|べんきょう}します。"
+   ],
+   "target": "ながら"
+  },
+  {
+   "partner": "{休|やす}みのあいだ、どこに{行|い}きますか？",
+   "cue": "Say you will go to Kyoto during the vacation.",
+   "answers": [
+    "{休|やす}みのあいだ、{京都|きょうと}に{行|い}きます。"
+   ],
+   "target": "あいだ"
+  },
+  {
+   "partner": "{晩|ばん}ごはんがあたたかいうちに{何|なに}をしますか？",
+   "cue": "Say you will eat dinner while it is warm.",
+   "answers": [
+    "あたたかいうちに{食|た}べます。"
+   ],
+   "target": "うちに"
+  },
+  {
+   "partner": "{歩|ある}きながら{何|なに}をしますか？",
+   "cue": "Say you listen to music while walking.",
+   "answers": [
+    "{歩|ある}きながら{音楽|おんがく}を{聞|き}きます。"
+   ],
+   "target": "ながら"
+  }
+ ],
+ "convo": {
+  "situation": "You are talking with a coworker about your daily routines.",
+  "partner_role": "coworker",
+  "partner_plan": "Ask questions using ながら, あいだ, あいだに, and うちに to find out what the learner does at the same time or during certain periods. Use polite Japanese and follow up naturally.",
+  "opener": "いつも{朝|あさ}ごはんを{食|た}べながら{何|なに}をしますか？",
+  "target": "ながら, あいだ, あいだに, うちに"
+ },
+ "_review": {
+  "issues": [
+   "Fixed a semantic contradiction in listen item 6: changed '映画を見ているあいだ、寝ていました' to '映画のあいだ、寝ていました' so the subject is not both watching and sleeping.",
+   "Fixed reversed answer in respond item 1: changed to '朝ごはんを食べながらテレビを見ます' so the main action answers the partner's question about what is done while eating breakfast.",
+   "Fixed partner line in respond item 7 to include the context for 'あたたかいうちに' ('晩ごはんがあたたかいうちに…') and simplified the answer to 'あたたかいうちに食べます' for naturalness.",
+   "Made English glosses more natural and unambiguous: listen item 2 now says 'the whole train ride', listen item 5 says 'talk on the phone', and listen item 3 says 'my lunch break'."
+  ],
+  "problems": [],
+  "tokens": 39084,
+  "seconds": 316
+ }
+}

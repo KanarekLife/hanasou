@@ -1,0 +1,297 @@
+{
+ "id": "lesson-31",
+ "number": 31,
+ "title": "Adverbs",
+ "part": "Part 3: Growing Our Sentences",
+ "url": "https://yoku.bi/Section2/Part3/Lesson31.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Notice how adverbs add information about how, when, or how much an action happens. Practice using く-adverbs from い-adjectives, に-adverbs from な-adjectives and nouns, and common true adverbs like 全然, よく, and ゆっくり.",
+ "vocab": [
+  {
+   "ja": "{早|はや}く",
+   "en": "early"
+  },
+  {
+   "ja": "{遅|おそ}く",
+   "en": "late"
+  },
+  {
+   "ja": "{静|しず}かに",
+   "en": "quietly"
+  },
+  {
+   "ja": "{本当|ほんとう}に",
+   "en": "really"
+  },
+  {
+   "ja": "{全然|ぜんぜん}",
+   "en": "not at all (with negative)"
+  },
+  {
+   "ja": "{一緒|いっしょ}に",
+   "en": "together"
+  },
+  {
+   "ja": "{少|すこ}し",
+   "en": "a little"
+  },
+  {
+   "ja": "{元気|げんき}に",
+   "en": "energetically"
+  },
+  {
+   "ja": "{自然|しぜん}と",
+   "en": "naturally"
+  },
+  {
+   "ja": "{大|おお}きな{声|こえ}で",
+   "en": "loudly"
+  },
+  {
+   "ja": "{自由|じゆう}に",
+   "en": "freely"
+  },
+  {
+   "ja": "よく",
+   "en": "often / well"
+  },
+  {
+   "ja": "あまり",
+   "en": "not much (with negative)"
+  },
+  {
+   "ja": "ゆっくり",
+   "en": "slowly"
+  },
+  {
+   "ja": "たくさん",
+   "en": "a lot"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{早|はや}く{起|お}きました。",
+   "en": "I woke up early.",
+   "question": "When did the speaker wake up?",
+   "choices": [
+    "early",
+    "late",
+    "slowly"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{全然|ぜんぜん}{分|わ}かりません。",
+   "en": "I don't understand at all.",
+   "question": "How much does the speaker understand?",
+   "choices": [
+    "not at all",
+    "a little",
+    "completely"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{静|しず}かに{話|はな}してください。",
+   "en": "Please speak quietly.",
+   "question": "How should the person speak?",
+   "choices": [
+    "loudly",
+    "quietly",
+    "quickly"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{本当|ほんとう}に{好|す}きです。",
+   "en": "I really like it.",
+   "question": "How much does the speaker like it?",
+   "choices": [
+    "really",
+    "a little",
+    "not at all"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{一緒|いっしょ}に{行|い}きましょう。",
+   "en": "Let's go together.",
+   "question": "Who will go?",
+   "choices": [
+    "the speaker alone",
+    "the listener alone",
+    "the speaker and listener together"
+   ],
+   "answer": 2
+  },
+  {
+   "ja": "{少|すこ}し{待|ま}ってください。",
+   "en": "Please wait a little.",
+   "question": "How long should the person wait?",
+   "choices": [
+    "a long time",
+    "a short time",
+    "not at all"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{元気|げんき}に{歩|ある}いています。",
+   "en": "I am walking energetically.",
+   "question": "How is the speaker walking?",
+   "choices": [
+    "slowly",
+    "energetically",
+    "quietly"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{自然|しぜん}と{笑|わら}いました。",
+   "en": "I smiled naturally.",
+   "question": "How did the speaker smile?",
+   "choices": [
+    "naturally",
+    "forced",
+    "not at all"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{早|はや}く{起|お}きました。",
+    "en": "I woke up early."
+   },
+   "b": {
+    "ja": "{遅|おそ}く{起|お}きました。",
+    "en": "I woke up late."
+   },
+   "contrast": "early vs late"
+  },
+  {
+   "a": {
+    "ja": "{静|しず}かに{話|はな}してください。",
+    "en": "Please speak quietly."
+   },
+   "b": {
+    "ja": "{大|おお}きな{声|こえ}で{話|はな}してください。",
+    "en": "Please speak loudly."
+   },
+   "contrast": "quietly vs loudly"
+  },
+  {
+   "a": {
+    "ja": "{自由|じゆう}に{過|す}ごします。",
+    "en": "I spend my time freely."
+   },
+   "b": {
+    "ja": "{静|しず}かに{過|す}ごします。",
+    "en": "I spend my time quietly."
+   },
+   "contrast": "freely vs quietly"
+  },
+  {
+   "a": {
+    "ja": "よく{行|い}きます。",
+    "en": "I go often."
+   },
+   "b": {
+    "ja": "あまり{行|い}きません。",
+    "en": "I don't go often."
+   },
+   "contrast": "often vs not often (with negative)"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{明日|あした}は{何時|なんじ}に{起|お}きますか？",
+   "cue": "Say you will wake up early.",
+   "answers": [
+    "{早|はや}く{起|お}きます。"
+   ],
+   "target": "adverb 早く"
+  },
+  {
+   "partner": "{音|おと}が{大|おお}きいです。もう{少|すこ}し{静|しず}かにしてください。",
+   "cue": "Apologize and say you will speak quietly.",
+   "answers": [
+    "すみません、{静|しず}かに{話|はな}します。"
+   ],
+   "target": "に-adverb 静かに"
+  },
+  {
+   "partner": "{昨日|きのう}の{映画|えいが}、どうでしたか？",
+   "cue": "Say it was really good.",
+   "answers": [
+    "{本当|ほんとう}に{良|よ}かったです。"
+   ],
+   "target": "に-adverb 本当に"
+  },
+  {
+   "partner": "{日本語|にほんご}が{上手|じょうず}ですね。",
+   "cue": "Say you still don't understand it at all.",
+   "answers": [
+    "いいえ、{全然|ぜんぜん}{分|わ}かりません。",
+    "いいえ、まだ{全然|ぜんぜん}{分|わ}かりません。"
+   ],
+   "target": "true adverb 全然 + negative"
+  },
+  {
+   "partner": "{休|やす}みの{日|ひ}は{何|なに}をしますか？",
+   "cue": "Say you relax slowly at home.",
+   "answers": [
+    "{家|いえ}でゆっくりします。",
+    "{家|いえ}でゆっくり{過|す}ごします。"
+   ],
+   "target": "true adverb ゆっくり"
+  },
+  {
+   "partner": "{食|た}べ{物|もの}は{何|なに}が{好|す}きですか？",
+   "cue": "Say you eat a lot of vegetables.",
+   "answers": [
+    "{野菜|やさい}をたくさん{食|た}べます。"
+   ],
+   "target": "true adverb たくさん"
+  },
+  {
+   "partner": "{今度|こんど}の{週末|しゅうまつ}、{一緒|いっしょ}に{出|で}かけませんか？",
+   "cue": "Accept and say let's go together.",
+   "answers": [
+    "いいですね、{一緒|いっしょ}に{行|い}きましょう。",
+    "はい、{一緒|いっしょ}に{行|い}きましょう。"
+   ],
+   "target": "に-adverb 一緒に"
+  },
+  {
+   "partner": "{元気|げんき}がないですね。{大丈夫|だいじょうぶ}ですか？",
+   "cue": "Say you are fine, and you slept well last night.",
+   "answers": [
+    "{大丈夫|だいじょうぶ}です。{昨日|きのう}よく{寝|ね}ました。",
+    "{大丈夫|だいじょうぶ}です。{昨日|きのう}はよく{寝|ね}ました。"
+   ],
+   "target": "true adverb よく"
+  }
+ ],
+ "convo": {
+  "situation": "You run into a coworker on Monday morning. They ask about your weekend. Use adverbs like ゆっくり, 早く, 一緒に to describe what you did.",
+  "partner_role": "coworker",
+  "partner_plan": "Ask about the weekend, then follow up: ask what time the learner woke up, who they were with, and how they spent the day. Encourage short answers using adverbs.",
+  "opener": "{週末|しゅうまつ}はどうでしたか？",
+  "target": "adverbs (e.g., ゆっくり, 早く, 一緒に)"
+ },
+ "_review": {
+  "issues": [
+   "Removed unnecessary furigana markup on kana-only words よく and あまり in vocab and pair 4.",
+   "Replaced unnatural 大きく (loudly) with 大きな声で in vocab and pair 2; updated pair 2 b to 大きな声で話してください.",
+   "Changed pair 3 from 自由に勉強します/静かに勉強します to 自由に過ごします/静かに過ごします for naturalness.",
+   "Modified listen item 4 question to 'How much does the speaker like it?' and changed choices to degree adverbs (really, a little, not at all) to better test listening comprehension.",
+   "Added common natural alternative answers in respond items 4, 5, 7, and 8."
+  ],
+  "problems": [],
+  "tokens": 31200,
+  "seconds": 256
+ }
+}

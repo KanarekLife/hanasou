@@ -1,0 +1,293 @@
+{
+ "id": "lesson-26",
+ "number": 26,
+ "title": "Expressing volition and desire with たい and ほしい",
+ "part": "Part 2: Getting Going",
+ "url": "https://yoku.bi/Section1/Part2/Lesson26.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice saying what you want to do with たい, what you want with ほしい, what you want someone to do with てほしい, and making suggestions with ましょう. Notice that たい and ほしい act like い-adjectives, so they take です in polite speech.",
+ "vocab": [
+  {
+   "ja": "アイス",
+   "en": "ice cream"
+  },
+  {
+   "ja": "{水|みず}",
+   "en": "water"
+  },
+  {
+   "ja": "{お茶|おちゃ}",
+   "en": "tea"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{休|やす}み",
+   "en": "rest, break"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{飲|の}む",
+   "en": "to drink"
+  },
+  {
+   "ja": "{見|み}る",
+   "en": "to see, to watch"
+  },
+  {
+   "ja": "{読|よ}む",
+   "en": "to read"
+  },
+  {
+   "ja": "{欲|ほ}しい",
+   "en": "want"
+  },
+  {
+   "ja": "{一緒|いっしょ}に",
+   "en": "together"
+  },
+  {
+   "ja": "{今度|こんど}",
+   "en": "next time"
+  },
+  {
+   "ja": "{冷|つめ}たい",
+   "en": "cold"
+  },
+  {
+   "ja": "{家|うち}",
+   "en": "home, house"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "アイスが{食|た}べたいです。",
+   "en": "I want to eat ice cream.",
+   "question": "What does the speaker want to do?",
+   "choices": [
+    "Eat ice cream",
+    "Buy ice cream",
+    "Make ice cream"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{水|みず}が{欲|ほ}しいです。",
+   "en": "I want water.",
+   "question": "Does the speaker want water or have water?",
+   "choices": [
+    "They want water",
+    "They have water",
+    "They are drinking water"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{一緒|いっしょ}に{映画|えいが}を{見|み}ましょう。",
+   "en": "Let's watch a movie together.",
+   "question": "What is the speaker suggesting?",
+   "choices": [
+    "Watching a movie together",
+    "Going home",
+    "Eating dinner"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{何|なに}か{飲|の}みましょうか。",
+   "en": "Shall we drink something?",
+   "question": "What is the speaker asking?",
+   "choices": [
+    "If you want to drink something together",
+    "What you drank yesterday",
+    "If you already drank"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{本|ほん}が{読|よ}みたいです。",
+   "en": "I want to read this book.",
+   "question": "What does the speaker want to do?",
+   "choices": [
+    "Read this book",
+    "Buy this book",
+    "Write this book"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "パーティーに{来|き}て{欲|ほ}しいです。",
+   "en": "I want you to come to the party.",
+   "question": "Who does the speaker want to come?",
+   "choices": [
+    "The listener",
+    "The speaker",
+    "No one"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{今度|こんど}、{一緒|いっしょ}に{ご飯|ごはん}を{食|た}べましょう。",
+   "en": "Let's eat together next time.",
+   "question": "What is the speaker proposing?",
+   "choices": [
+    "Eating together next time",
+    "Eating alone now",
+    "They already ate together"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{休|やす}みが{欲|ほ}しいです。",
+   "en": "I want a break.",
+   "question": "What does the speaker want?",
+   "choices": [
+    "A break",
+    "Money",
+    "Food"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "この{本|ほん}を{読|よ}みたいです。",
+    "en": "I want to read this book."
+   },
+   "b": {
+    "ja": "この{本|ほん}を{読|よ}みました。",
+    "en": "I read this book."
+   },
+   "contrast": "desire (たい) vs completed action (past)"
+  },
+  {
+   "a": {
+    "ja": "アイスを{食|た}べたいです。",
+    "en": "I want to eat ice cream."
+   },
+   "b": {
+    "ja": "アイスを{食|た}べましょう。",
+    "en": "Let's eat ice cream."
+   },
+   "contrast": "desire (たい) vs suggestion (volitional ましょう)"
+  },
+  {
+   "a": {
+    "ja": "{水|みず}が{欲|ほ}しいです。",
+    "en": "I want water."
+   },
+   "b": {
+    "ja": "{水|みず}があります。",
+    "en": "There is water."
+   },
+   "contrast": "wanting (ほしい) vs existence"
+  },
+  {
+   "a": {
+    "ja": "{映画|えいが}を{見|み}たいです。",
+    "en": "I want to watch a movie."
+   },
+   "b": {
+    "ja": "{映画|えいが}を{見|み}ましょう。",
+    "en": "Let's watch a movie."
+   },
+   "contrast": "desire (たい) vs suggestion (volitional ましょう)"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{何|なに}が{食|た}べたいですか。",
+   "cue": "Say you want to eat ramen.",
+   "answers": [
+    "ラーメンが{食|た}べたいです。",
+    "ラーメンを{食|た}べたいです。"
+   ],
+   "target": "たい"
+  },
+  {
+   "partner": "{何|なに}か{飲|の}みますか。",
+   "cue": "Say you want cold water.",
+   "answers": [
+    "{冷|つめ}たい{水|みず}が{欲|ほ}しいです。"
+   ],
+   "target": "ほしい"
+  },
+  {
+   "partner": "{今度|こんど}、{映画|えいが}を{見|み}ませんか。",
+   "cue": "Agree and say \"Let's watch it together.\"",
+   "answers": [
+    "はい、{一緒|いっしょ}に{見|み}ましょう。"
+   ],
+   "target": "volitional ましょう"
+  },
+  {
+   "partner": "この{本|ほん}、どうですか。",
+   "cue": "Say you want to read this book.",
+   "answers": [
+    "この{本|ほん}が{読|よ}みたいです。",
+    "この{本|ほん}を{読|よ}みたいです。"
+   ],
+   "target": "たい"
+  },
+  {
+   "partner": "{何|なに}がいいですか。",
+   "cue": "Say you want Japanese tea.",
+   "answers": [
+    "{お茶|おちゃ}が{欲|ほ}しいです。"
+   ],
+   "target": "ほしい"
+  },
+  {
+   "partner": "{週末|しゅうまつ}、{何|なに}をしますか。",
+   "cue": "Say you want to rest at home.",
+   "answers": [
+    "{家|うち}で{休|やす}みたいです。"
+   ],
+   "target": "たい"
+  },
+  {
+   "partner": "{何|なに}か{手伝|てつだ}いましょうか。",
+   "cue": "Say you want them to help with homework.",
+   "answers": [
+    "{宿題|しゅくだい}を{手伝|てつだ}って{欲|ほ}しいです。"
+   ],
+   "target": "てほしい"
+  },
+  {
+   "partner": "{明日|あした}、{何|なに}をしましょうか。",
+   "cue": "Suggest watching a movie together.",
+   "answers": [
+    "{一緒|いっしょ}に{映画|えいが}を{見|み}ましょう。"
+   ],
+   "target": "volitional ましょう"
+  }
+ ],
+ "convo": {
+  "situation": "You are talking with a colleague about weekend plans. Say what you want to do, say what you want, and suggest doing something together.",
+  "partner_role": "Colleague",
+  "partner_plan": "Ask about the learner's weekend wishes, offer drinks or snacks, and invite the learner to do something together so they can naturally use たい, ほしい, and ましょう.",
+  "opener": "{週末|しゅうまつ}、{何|なに}をしたいですか。",
+  "target": "たい / ほしい / ましょう"
+ },
+ "_review": {
+  "issues": [
+   "Updated the focus to mention てほしい because listen item 6 and respond item 7 practice it, but the original focus only mentioned たい, ほしい, and ましょう.",
+   "Corrected word-level furigana markup for 一緒: changed {一|いっ}{緒|しょ}に to {一緒|いっしょ}に.",
+   "Added the common natural alternative ラーメンを食べたいです to the first respond item since を is also natural with たい."
+  ],
+  "problems": [],
+  "tokens": 39612,
+  "seconds": 372
+ }
+}

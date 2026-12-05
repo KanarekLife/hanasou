@@ -1,0 +1,299 @@
+{
+ "id": "lesson-47",
+ "number": 47,
+ "title": "Still, already, and yet with もう, まだ, and また",
+ "part": "Part 4: Adding Spices and \"The Rest\"",
+ "url": "https://yoku.bi/Section2/Part4/Lesson47.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Notice how もう marks a change (already, not anymore, one more), まだ marks an unchanged state (still, not yet), and また means \"again\". Practice choosing the right one in polite everyday statements and questions.",
+ "vocab": [
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{一杯|いっぱい}",
+   "en": "one cup (a drink)"
+  },
+  {
+   "ja": "{雨|あめ}",
+   "en": "rain"
+  },
+  {
+   "ja": "{降|ふ}る",
+   "en": "to fall (rain/snow)"
+  },
+  {
+   "ja": "{来|く}る",
+   "en": "to come"
+  },
+  {
+   "ja": "{払|はら}う",
+   "en": "to pay"
+  },
+  {
+   "ja": "{要|い}る",
+   "en": "to need"
+  },
+  {
+   "ja": "{会|あ}う",
+   "en": "to meet"
+  },
+  {
+   "ja": "{昼|ひる}ご{飯|はん}",
+   "en": "lunch"
+  },
+  {
+   "ja": "{宿題|しゅくだい}",
+   "en": "homework"
+  },
+  {
+   "ja": "{終|お}わる",
+   "en": "to finish"
+  },
+  {
+   "ja": "{店|みせ}",
+   "en": "store/shop"
+  },
+  {
+   "ja": "{閉|し}まる",
+   "en": "to close"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{会議|かいぎ}",
+   "en": "meeting"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "もう{食|た}べました。",
+   "en": "I already ate.",
+   "question": "Has the speaker eaten?",
+   "choices": [
+    "Yes, already",
+    "Not yet",
+    "The speaker ate again"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "まだ{食|た}べていません。",
+   "en": "I haven't eaten yet.",
+   "question": "Has the speaker eaten?",
+   "choices": [
+    "No, not yet",
+    "Yes, already",
+    "The speaker ate again"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "もう{一杯|いっぱい}ください。",
+   "en": "One more cup, please.",
+   "question": "What is the speaker asking for?",
+   "choices": [
+    "One more drink",
+    "No more drinks",
+    "A drink later"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "まだ{雨|あめ}が{降|ふ}っています。",
+   "en": "It's still raining.",
+   "question": "Has the rain stopped?",
+   "choices": [
+    "No, it's still raining",
+    "Yes, it already stopped",
+    "It will rain again"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "また{来|き}てください。",
+   "en": "Please come again.",
+   "question": "What is the speaker asking?",
+   "choices": [
+    "Please come again",
+    "Please don't come again",
+    "Please come soon"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "もう{払|はら}いましたか。",
+   "en": "Have you already paid?",
+   "question": "What does the speaker want to know?",
+   "choices": [
+    "If the listener has already paid",
+    "If the listener is still paying",
+    "If the listener will pay again"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "もう{要|い}りません。",
+   "en": "I don't need it anymore.",
+   "question": "Does the speaker still need it?",
+   "choices": [
+    "No, not anymore",
+    "Yes, still",
+    "The speaker needs it again"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "また{会|あ}いましょう。",
+   "en": "Let's meet again.",
+   "question": "What does this mean?",
+   "choices": [
+    "Let's meet again",
+    "Let's stop meeting",
+    "Let's meet soon"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "もう{食|た}べました。",
+    "en": "I already ate."
+   },
+   "b": {
+    "ja": "まだ{食|た}べていません。",
+    "en": "I haven't eaten yet."
+   },
+   "contrast": "already vs not yet (もう with positive, まだ with negative)"
+  },
+  {
+   "a": {
+    "ja": "もう{来|き}ました。",
+    "en": "He already came."
+   },
+   "b": {
+    "ja": "また{来|き}ました。",
+    "en": "He came again."
+   },
+   "contrast": "already vs again (もう vs また)"
+  },
+  {
+   "a": {
+    "ja": "まだ{雨|あめ}が{降|ふ}っています。",
+    "en": "It's still raining."
+   },
+   "b": {
+    "ja": "もう{雨|あめ}が{降|ふ}っていません。",
+    "en": "It's not raining anymore."
+   },
+   "contrast": "still vs not anymore (まだ with positive, もう with negative)"
+  },
+  {
+   "a": {
+    "ja": "まだ{食|た}べています。",
+    "en": "I'm still eating."
+   },
+   "b": {
+    "ja": "また{食|た}べます。",
+    "en": "I will eat again."
+   },
+   "contrast": "still (ongoing) vs again (repetition)"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{昼|ひる}ご{飯|はん}はもう{食|た}べましたか。",
+   "cue": "Say you already ate.",
+   "answers": [
+    "はい、もう{食|た}べました。",
+    "もう{食|た}べました。"
+   ],
+   "target": "もう + past tense"
+  },
+  {
+   "partner": "{宿題|しゅくだい}はもう{終|お}わりましたか。",
+   "cue": "Say you haven't finished yet.",
+   "answers": [
+    "いいえ、まだ{終|お}わっていません。",
+    "まだ{終|お}わっていません。"
+   ],
+   "target": "まだ + negative ている"
+  },
+  {
+   "partner": "{雨|あめ}が{降|ふ}っていますね。",
+   "cue": "Say it is still raining.",
+   "answers": [
+    "はい、まだ{降|ふ}っています。",
+    "まだ{降|ふ}っていますね。"
+   ],
+   "target": "まだ + positive ている"
+  },
+  {
+   "partner": "{店|みせ}はもう{閉|し}まりましたか。",
+   "cue": "Say it hasn't closed yet.",
+   "answers": [
+    "いいえ、まだ{閉|し}まっていません。",
+    "まだ{閉|し}まっていません。"
+   ],
+   "target": "まだ + negative ている"
+  },
+  {
+   "partner": "また{遊|あそ}びに{来|き}てくださいね。",
+   "cue": "Say you will come again.",
+   "answers": [
+    "はい、また{来|き}ます。",
+    "また{来|き}ます。"
+   ],
+   "target": "また + non-past"
+  },
+  {
+   "partner": "コーヒー、もう{一杯|いっぱい}いかがですか。",
+   "cue": "Say you would like one more.",
+   "answers": [
+    "はい、もう{一杯|いっぱい}ください。",
+    "もう{一杯|いっぱい}お{願|ねが}いします。"
+   ],
+   "target": "もう + counter for 'one more'"
+  },
+  {
+   "partner": "この{本|ほん}、まだ{読|よ}んでいますか。",
+   "cue": "Say you are no longer reading it.",
+   "answers": [
+    "いいえ、もう{読|よ}んでいません。",
+    "もう{読|よ}んでいません。"
+   ],
+   "target": "もう + negative ている (not anymore)"
+  },
+  {
+   "partner": "{会議|かいぎ}はもう{始|はじ}まりましたか。",
+   "cue": "Say it hasn't started yet, but will start soon.",
+   "answers": [
+    "いいえ、まだです。もうすぐ{始|はじ}まります。",
+    "まだ{始|はじ}まっていませんが、もうすぐ{始|はじ}まります。"
+   ],
+   "target": "まだ negative + もうすぐ for soon"
+  }
+ ],
+ "convo": {
+  "situation": "You are at a café with a colleague. You will order, eat and make plans.",
+  "partner_role": "Your colleague",
+  "partner_plan": "Ask whether you have already decided your order, then ask if you are still drinking your coffee, and finally suggest meeting again next week. This should lead the learner to use もう, まだ, and また in polite replies.",
+  "opener": "{注文|ちゅうもん}はもう{決|き}めましたか。",
+  "target": "もう for already, まだ for still/not yet, また for again"
+ },
+ "_review": {
+  "issues": [
+   "In listen item 5, changed \"Please don't come anymore\" to \"Please don't come again\" for natural English.",
+   "In listen item 6, changed \"If the listener has paid yet\" to \"If the listener has already paid\" to match もう and avoid awkward wording.",
+   "In listen items 1, 2, and 7, changed the generic \"They ...\" distractors to \"The speaker ...\" so the answer choices clearly refer back to the question."
+  ],
+  "problems": [],
+  "tokens": 35459,
+  "seconds": 306
+ }
+}

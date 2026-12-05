@@ -1,0 +1,302 @@
+{
+ "id": "lesson-32",
+ "number": 32,
+ "title": "Asking kindly with なさい and prohibition with な",
+ "part": "Part 3: Growing Our Sentences",
+ "url": "https://yoku.bi/Section2/Part3/Lesson32.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice two direct ways to tell someone what to do: a kind-but-firm request with なさい (or its shorter stem + な) and a sharp prohibition with plain verb + な. Watch the verb form: {食|た}べな means 'eat,' but {食|た}べるな means 'don't eat.'",
+ "vocab": [
+  {
+   "ja": "{寝|ね}る",
+   "en": "to sleep"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{見|み}る",
+   "en": "to look/see"
+  },
+  {
+   "ja": "{入|はい}る",
+   "en": "to enter"
+  },
+  {
+   "ja": "{飲|の}む",
+   "en": "to drink"
+  },
+  {
+   "ja": "{走|はし}る",
+   "en": "to run"
+  },
+  {
+   "ja": "{座|すわ}る",
+   "en": "to sit"
+  },
+  {
+   "ja": "{聞|き}く",
+   "en": "to listen"
+  },
+  {
+   "ja": "{宿題|しゅくだい}",
+   "en": "homework"
+  },
+  {
+   "ja": "{野菜|やさい}",
+   "en": "vegetables"
+  },
+  {
+   "ja": "{薬|くすり}",
+   "en": "medicine"
+  },
+  {
+   "ja": "{外|そと}",
+   "en": "outside"
+  },
+  {
+   "ja": "{早|はや}い",
+   "en": "early"
+  },
+  {
+   "ja": "{写真|しゃしん}",
+   "en": "photo"
+  },
+  {
+   "ja": "{話|はなし}",
+   "en": "talk/story"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{早|はや}く{寝|ね}なさい。",
+   "en": "Go to bed early.",
+   "question": "What does the speaker want the listener to do?",
+   "choices": [
+    "Go to bed early.",
+    "Don't go to bed early.",
+    "I went to bed early."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "ここに{入|はい}るな。",
+   "en": "Don't enter here.",
+   "question": "What is the speaker saying?",
+   "choices": [
+    "Please enter here.",
+    "Don't enter here.",
+    "Let's enter here."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{野菜|やさい}も{食|た}べな。",
+   "en": "Eat your vegetables too.",
+   "question": "What is the speaker asking the listener to do?",
+   "choices": [
+    "Don't eat vegetables.",
+    "Eat vegetables too.",
+    "I eat vegetables too."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "その{薬|くすり}を{飲|の}むな。",
+   "en": "Don't take that medicine.",
+   "question": "What does the speaker say about the medicine?",
+   "choices": [
+    "Take that medicine.",
+    "Don't take that medicine.",
+    "He took that medicine."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{先生|せんせい}の{話|はなし}を{聞|き}きなさい。",
+   "en": "Listen to the teacher.",
+   "question": "What should the listener do?",
+   "choices": [
+    "Talk to the teacher.",
+    "Listen to the teacher.",
+    "Don't listen to the teacher."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "ここに{座|すわ}りな。",
+   "en": "Sit here.",
+   "question": "What is the speaker telling the listener?",
+   "choices": [
+    "Don't sit here.",
+    "Sit here.",
+    "I sit here."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{外|そと}で{走|はし}るな。",
+   "en": "Don't run outside.",
+   "question": "What is the speaker saying?",
+   "choices": [
+    "Run outside.",
+    "Don't run outside.",
+    "Can you run outside?"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{写真|しゃしん}を{見|み}なさい。",
+   "en": "Look at the photo.",
+   "question": "What does the speaker want the listener to do?",
+   "choices": [
+    "Take a photo.",
+    "Look at the photo.",
+    "Don't look at the photo."
+   ],
+   "answer": 1
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "ここに{入|はい}りなさい。",
+    "en": "Please enter here."
+   },
+   "b": {
+    "ja": "ここに{入|はい}るな。",
+    "en": "Don't enter here."
+   },
+   "contrast": "request with なさい vs prohibition with な"
+  },
+  {
+   "a": {
+    "ja": "これを{食|た}べなさい。",
+    "en": "Eat this."
+   },
+   "b": {
+    "ja": "これを{食|た}べるな。",
+    "en": "Don't eat this."
+   },
+   "contrast": "request with なさい vs prohibition with な"
+  },
+  {
+   "a": {
+    "ja": "そこに{座|すわ}りな。",
+    "en": "Sit there."
+   },
+   "b": {
+    "ja": "そこに{座|すわ}るな。",
+    "en": "Don't sit there."
+   },
+   "contrast": "short request with な vs prohibition with な"
+  },
+  {
+   "a": {
+    "ja": "{写真|しゃしん}を{見|み}なさい。",
+    "en": "Look at the photo."
+   },
+   "b": {
+    "ja": "{写真|しゃしん}を{見|み}るな。",
+    "en": "Don't look at the photo."
+   },
+   "contrast": "request with なさい vs prohibition with な"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{宿題|しゅくだい}はあとでする。",
+   "cue": "Tell the child to do their homework now.",
+   "answers": [
+    "{今|いま}、{宿題|しゅくだい}をしなさい。",
+    "{宿題|しゅくだい}をしなさい。"
+   ],
+   "target": "なさい (request)"
+  },
+  {
+   "partner": "このケーキを{食|た}べる。",
+   "cue": "Tell them not to eat that cake.",
+   "answers": [
+    "そのケーキを{食|た}べるな。",
+    "それを{食|た}べるな。"
+   ],
+   "target": "な (prohibition)"
+  },
+  {
+   "partner": "{外|そと}で{走|はし}る。",
+   "cue": "Tell them not to run outside.",
+   "answers": [
+    "{外|そと}で{走|はし}るな。",
+    "{走|はし}るな。"
+   ],
+   "target": "な (prohibition)"
+  },
+  {
+   "partner": "テレビを{見|み}る。",
+   "cue": "Tell them to do their homework first.",
+   "answers": [
+    "{先|さき}に{宿題|しゅくだい}をしなさい。",
+    "{宿題|しゅくだい}をしなさい。"
+   ],
+   "target": "なさい (request)"
+  },
+  {
+   "partner": "{薬|くすり}を{飲|の}む。",
+   "cue": "Tell them not to take the medicine.",
+   "answers": [
+    "{薬|くすり}を{飲|の}むな。",
+    "その{薬|くすり}を{飲|の}むな。"
+   ],
+   "target": "な (prohibition)"
+  },
+  {
+   "partner": "{お風呂|おふろ}に{入|はい}らない。",
+   "cue": "Tell the child to get in the bath.",
+   "answers": [
+    "{お風呂|おふろ}に{入|はい}りな。",
+    "{入|はい}りな。"
+   ],
+   "target": "short request な"
+  },
+  {
+   "partner": "まだ{寝|ね}ない。",
+   "cue": "Tell them to go to bed early.",
+   "answers": [
+    "{早|はや}く{寝|ね}なさい。",
+    "もう{寝|ね}なさい。"
+   ],
+   "target": "なさい (request)"
+  },
+  {
+   "partner": "ここに{座|すわ}る。",
+   "cue": "Tell them not to sit there.",
+   "answers": [
+    "そこに{座|すわ}るな。"
+   ],
+   "target": "な (prohibition)"
+  }
+ ],
+ "convo": {
+  "situation": "You are looking after a young child. They want to keep playing instead of getting ready for bed. Tell them kindly but firmly what to do with なさい and what not to do with な.",
+  "partner_role": "a young child",
+  "partner_plan": "Keep trying to delay bedtime or do things you shouldn't, like playing games or eating snacks. Use simple plain Japanese, react naturally when the learner tells you what to do, and give at least two chances to use なさい and one chance to use な.",
+  "opener": "まだゲームをする。",
+  "target": "なさい / な (commands and prohibitions)"
+ },
+ "_review": {
+  "issues": [
+   "Added furigana markup to the Japanese examples in the focus (食べな, 食べるな) that were missing markup.",
+   "Fixed furigana for お風呂: moved the kana お outside the markup to お{風呂|ふろ}.",
+   "Changed the English gloss for 先生の話を聞きなさい from 'Listen to the teacher's talk' to 'Listen to the teacher' for naturalness.",
+   "Removed the incorrect alternative 'ここに座るな' from the last respond item because the responder should use そこ, not ここ, to refer to the child's chosen spot.",
+   "Fixed all furigana markups from format like 寝{ね}る to {寝|ね}る across vocab, listen, pairs, and respond sections.",
+   "Corrected お{風呂|ふろ} to {お風呂|おふろ} and 入{はい} to {入|はい} in respond[5] partner and answer lines.",
+   "No other changes: sentences are natural, correct, and within grammar scope; exercise logic and answer choices are valid."
+  ],
+  "problems": [],
+  "tokens": 55191,
+  "seconds": 453
+ }
+}
