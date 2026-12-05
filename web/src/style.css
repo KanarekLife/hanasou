@@ -120,6 +120,8 @@ body.no-translation .en { display: none; }
 .top h1 rt { font-size: 0.4em; bottom: calc(100% - 0.2em); }
 .top h1 small { font-size: 0.95rem; font-weight: 400; color: var(--muted); }
 .settings { display: flex; gap: 12px; color: var(--muted); font-size: 0.85rem; }
+.settings .account a, .settings .account .link { color: inherit; }
+.settings .account .link { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
 .settings .account { align-self: end; padding-bottom: 6px; color: var(--muted); font-size: 0.8rem; white-space: nowrap; }
 .settings label { display: flex; flex-direction: column; gap: 3px; }
 .settings input { font-size: 1.05rem; width: 9.5em; font-family: var(--ja); }

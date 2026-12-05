@@ -4,4 +4,4 @@ __pycache__/
 node_modules/
 web/dist/
 .tts-cache/
-.data/
+.data*/

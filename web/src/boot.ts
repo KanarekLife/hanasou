@@ -33,17 +33,17 @@ async function hydrate() {
       return new Promise<never>(() => {});
     }
     if (r.ok) {
+      // Per key: the account's saved value wins; keys the account doesn't have yet are
+      // uploaded from this browser (so nothing local is lost on a first login).
       const saved = (await r.json()) as Record<string, string>;
-      if (Object.keys(saved).length) {
-        for (const [k, v] of Object.entries(saved)) if (SYNCED.has(k)) localStorage.setItem(k, v);
-      } else {
-        // First login on this account: upload what this browser already has.
-        for (const k of SYNCED) {
+      for (const k of SYNCED) {
+        if (k in saved) localStorage.setItem(k, saved[k]);
+        else {
           const v = localStorage.getItem(k);
           if (v !== null) pending[k] = v;
         }
-        flush();
       }
+      flush();
     }
   } catch (e) {
     console.warn("loading saved state failed; using this browser's copy", e);

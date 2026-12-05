@@ -1,4 +1,5 @@
 import { user } from "./user";
+import { exportProgress, importProgress } from "./transfer";
 import "./style.css";
 import {
   type TranscriptEntry, type Verdict, settings, ses, esc, applyToggles, ensureConnected, send, setStatus,
@@ -66,7 +67,11 @@ function renderHome() {
           <span class="kana-hint" id="kana-hint" role="tooltip">Type in romaji and it turns into katakana:<br><span><code>-</code> → ー</span> <span><code>nn</code> → ン</span> <span><code>thi</code> → ティ</span> <span><code>je</code> → ジェ</span></span>
         </span>
         ${voiceControlHtml(false)}
-        ${user.auth ? `<a class="account" href="/auth/logout" title="Log out">${esc(user.name || "Account")} · Log out</a>` : ""}
+        <span class="account">
+          <button type="button" class="link" id="export-progress" title="Download your progress and settings as a file">Export</button> ·
+          <button type="button" class="link" id="import-progress" title="Load progress and settings from an exported file">Import</button>
+          ${user.auth ? ` · <a href="/auth/logout" title="Log out">${esc(user.name || "Account")} · Log out</a>` : ""}
+        </span>
       </div>
     </header>
     ${
@@ -97,6 +102,8 @@ function renderHome() {
   app.querySelector<HTMLInputElement>("#set-country")!.onchange = (e) =>
     saveSetting("country", (e.target as HTMLInputElement).value);
   bindVoiceControl();
+  app.querySelector<HTMLButtonElement>("#export-progress")!.onclick = exportProgress;
+  app.querySelector<HTMLButtonElement>("#import-progress")!.onclick = importProgress;
   app.querySelectorAll<HTMLButtonElement>(".tracks [data-track]").forEach((b) => {
     b.onclick = () => {
       localStorage.setItem("track", b.dataset.track!);
