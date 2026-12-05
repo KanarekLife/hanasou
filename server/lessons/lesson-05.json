@@ -1,0 +1,316 @@
+{
+ "id": "lesson-05",
+ "number": 5,
+ "title": "Possession and attributes with の",
+ "part": "Part 1: Getting Started",
+ "url": "https://yoku.bi/Section1/Part1/Lesson5.html",
+ "register": "casual",
+ "kind": "full",
+ "focus": "Practice linking nouns with の to show possession or attributes. Notice the order: XのY usually means X's Y or Y of X.",
+ "vocab": [
+  {
+   "ja": "{私|わたし}",
+   "en": "I/me"
+  },
+  {
+   "ja": "{君|きみ}",
+   "en": "you"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{犬|いぬ}",
+   "en": "dog"
+  },
+  {
+   "ja": "{猫|ねこ}",
+   "en": "cat"
+  },
+  {
+   "ja": "{車|くるま}",
+   "en": "car"
+  },
+  {
+   "ja": "{家|いえ}",
+   "en": "house"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{名前|なまえ}",
+   "en": "name"
+  },
+  {
+   "ja": "{日本語|にほんご}",
+   "en": "Japanese language"
+  },
+  {
+   "ja": "{先生|せんせい}",
+   "en": "teacher"
+  },
+  {
+   "ja": "{会社|かいしゃ}",
+   "en": "company"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{写真|しゃしん}",
+   "en": "photo"
+  },
+  {
+   "ja": "{学校|がっこう}",
+   "en": "school"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{私|わたし}の{犬|いぬ}だ。",
+   "en": "It's my dog.",
+   "question": "Whose dog is it?",
+   "choices": [
+    "mine",
+    "yours",
+    "my friend's"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{先生|せんせい}の{本|ほん}じゃない。",
+   "en": "It's not the teacher's book.",
+   "question": "Who does the book not belong to?",
+   "choices": [
+    "the teacher's",
+    "mine",
+    "my friend's"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{友達|ともだち}の{車|くるま}だ。",
+   "en": "It's my friend's car.",
+   "question": "Whose car is it?",
+   "choices": [
+    "my friend's",
+    "mine",
+    "my teacher's"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{友達|ともだち}の{家|いえ}じゃない。",
+   "en": "It's not my friend's house.",
+   "question": "Is it my friend's house?",
+   "choices": [
+    "yes",
+    "no",
+    "maybe"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{日本語|にほんご}の{映画|えいが}だ。",
+   "en": "It's a movie in Japanese.",
+   "question": "What kind of movie is it?",
+   "choices": [
+    "Japanese-language",
+    "American",
+    "Korean"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{会社|かいしゃ}の{友達|ともだち}だ。",
+   "en": "That's a friend from work.",
+   "question": "Where is the friend from?",
+   "choices": [
+    "work",
+    "school",
+    "my neighborhood"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{猫|ねこ}の{名前|なまえ}だ。",
+   "en": "It's the cat's name.",
+   "question": "What is it?",
+   "choices": [
+    "the cat's name",
+    "my name",
+    "the dog's name"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{友達|ともだち}の{犬|いぬ}の{名前|なまえ}だ。",
+   "en": "It's my friend's dog's name.",
+   "question": "What is it?",
+   "choices": [
+    "my friend's dog's name",
+    "my dog's name",
+    "my friend's name"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{学校|がっこう}の{友達|ともだち}だ。",
+    "en": "That's a friend from school."
+   },
+   "b": {
+    "ja": "{友達|ともだち}の{学校|がっこう}だ。",
+    "en": "It's my friend's school."
+   },
+   "contrast": "order changes who belongs to whom"
+  },
+  {
+   "a": {
+    "ja": "{学校|がっこう}の{先生|せんせい}だ。",
+    "en": "That's a school teacher."
+   },
+   "b": {
+    "ja": "{先生|せんせい}の{学校|がっこう}だ。",
+    "en": "It's my teacher's school."
+   },
+   "contrast": "attribute vs possessive relationship"
+  },
+  {
+   "a": {
+    "ja": "{会社|かいしゃ}の{友達|ともだち}だ。",
+    "en": "That's a friend from work."
+   },
+   "b": {
+    "ja": "{友達|ともだち}の{会社|かいしゃ}だ。",
+    "en": "It's my friend's company."
+   },
+   "contrast": "attribute vs possessive relationship"
+  },
+  {
+   "a": {
+    "ja": "{猫|ねこ}の{写真|しゃしん}だ。",
+    "en": "It's a photo of a cat."
+   },
+   "b": {
+    "ja": "{写真|しゃしん}の{猫|ねこ}だ。",
+    "en": "It's the cat in the photo."
+   },
+   "contrast": "photo of a cat vs cat in the photo"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "この{本|ほん}、{君|きみ}の？",
+   "cue": "It's my book.",
+   "answers": [
+    "{私|わたし}の{本|ほん}だ。",
+    "{私|わたし}の{本|ほん}。",
+    "{私|わたし}のだ。",
+    "{私|わたし}の{本|ほん}だよ。"
+   ],
+   "target": "の possession"
+  },
+  {
+   "partner": "この{車|くるま}、{君|きみ}の？",
+   "cue": "It's my friend's car.",
+   "answers": [
+    "{友達|ともだち}の{車|くるま}だ。",
+    "{友達|ともだち}の{車|くるま}。",
+    "{友達|ともだち}のだ。",
+    "{友達|ともだち}の{車|くるま}だよ。"
+   ],
+   "target": "の possession"
+  },
+  {
+   "partner": "それ、{日本語|にほんご}の{本|ほん}？",
+   "cue": "Yeah, it's a Japanese book.",
+   "answers": [
+    "うん、{日本語|にほんご}の{本|ほん}だ。",
+    "{日本語|にほんご}の{本|ほん}だ。",
+    "うん、{日本語|にほんご}の{本|ほん}。",
+    "{日本語|にほんご}の{本|ほん}。"
+   ],
+   "target": "attributive の"
+  },
+  {
+   "partner": "その{猫|ねこ}、{君|きみ}の？",
+   "cue": "It's not my cat.",
+   "answers": [
+    "{私|わたし}の{猫|ねこ}じゃない。",
+    "{私|わたし}の{猫|ねこ}じゃないよ。",
+    "{私|わたし}のじゃない。",
+    "いや、{私|わたし}の{猫|ねこ}じゃない。"
+   ],
+   "target": "の + じゃない"
+  },
+  {
+   "partner": "それ、{犬|いぬ}の{写真|しゃしん}？",
+   "cue": "Yeah, it's a photo of a dog.",
+   "answers": [
+    "うん、{犬|いぬ}の{写真|しゃしん}だ。",
+    "{犬|いぬ}の{写真|しゃしん}だ。",
+    "うん、{犬|いぬ}の{写真|しゃしん}。",
+    "{犬|いぬ}の{写真|しゃしん}。"
+   ],
+   "target": "の photo of"
+  },
+  {
+   "partner": "この{家|いえ}、{君|きみ}の？",
+   "cue": "It's my teacher's house.",
+   "answers": [
+    "{先生|せんせい}の{家|いえ}だ。",
+    "{先生|せんせい}の{家|いえ}。",
+    "{先生|せんせい}のだ。",
+    "{先生|せんせい}の{家|いえ}だよ。"
+   ],
+   "target": "の possession"
+  },
+  {
+   "partner": "それ、{学校|がっこう}の{本|ほん}？",
+   "cue": "No, it's the teacher's book.",
+   "answers": [
+    "いや、{先生|せんせい}の{本|ほん}だ。",
+    "{先生|せんせい}の{本|ほん}だ。",
+    "いや、{先生|せんせい}の{本|ほん}。",
+    "{先生|せんせい}の{本|ほん}。"
+   ],
+   "target": "の possession with negation"
+  },
+  {
+   "partner": "それ、{君|きみ}の{学校|がっこう}？",
+   "cue": "It's my friend's school.",
+   "answers": [
+    "{友達|ともだち}の{学校|がっこう}だ。",
+    "{友達|ともだち}の{学校|がっこう}。",
+    "{友達|ともだち}のだ。",
+    "{友達|ともだち}の{学校|がっこう}だよ。"
+   ],
+   "target": "の possession"
+  }
+ ],
+ "convo": {
+  "situation": "You are showing photos on your phone to a friend.",
+  "partner_role": "friend",
+  "partner_plan": "Ask friendly guesses about the photos and objects around you using yes/no questions, so the learner can reply with の phrases to say whose things they are or what kind of things they are. Keep it simple and casual.",
+  "opener": "それ、{犬|いぬ}の{写真|しゃしん}？",
+  "target": "の for possession and attributes"
+ },
+ "_review": {
+  "issues": [
+   "Replaced pair 2 (先生の日本語) with 学校の先生/先生の学校: the original possessive phrase was not natural as a standalone sentence.",
+   "Changed English glosses like \"He's a friend from work/school\" to \"That's a friend from work/school\" to avoid imposing gender not present in Japanese.",
+   "Added common natural alternative answers to respond items, including short forms and sentence-final particles (e.g., 私の本, 私のだ, 私の本だよ).",
+   "Fixed the awkward English listening question \"Whose book is it not?\" to \"Who does the book not belong to?\""
+  ],
+  "problems": [],
+  "tokens": 44429,
+  "seconds": 427
+ }
+}

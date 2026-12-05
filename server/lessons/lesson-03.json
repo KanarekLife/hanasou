@@ -1,0 +1,296 @@
+{
+ "id": "lesson-03",
+ "number": 3,
+ "title": "Particles and grammatical case",
+ "part": "Part 1: Getting Started",
+ "url": "https://yoku.bi/Section1/Part1/Lesson3.html",
+ "register": "casual",
+ "kind": "full",
+ "focus": "This lesson is about the particles は, が, and を. Notice how は sets the topic, が marks the subject (and can add focus), and を marks the direct object. Practice hearing who does what and what the sentence is about.",
+ "vocab": [
+  {
+   "ja": "{猫|ねこ}",
+   "en": "cat"
+  },
+  {
+   "ja": "{犬|いぬ}",
+   "en": "dog"
+  },
+  {
+   "ja": "{魚|さかな}",
+   "en": "fish"
+  },
+  {
+   "ja": "{肉|にく}",
+   "en": "meat"
+  },
+  {
+   "ja": "{水|みず}",
+   "en": "water"
+  },
+  {
+   "ja": "{私|わたし}",
+   "en": "I/me"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "eat"
+  },
+  {
+   "ja": "{飲|の}む",
+   "en": "drink"
+  },
+  {
+   "ja": "{見|み}る",
+   "en": "watch/see"
+  },
+  {
+   "ja": "{読|よ}む",
+   "en": "read"
+  },
+  {
+   "ja": "{彼女|かのじょ}",
+   "en": "she/her"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{猫|ねこ}が{魚|さかな}を{食|た}べる。",
+   "en": "The cat is the one that eats fish.",
+   "question": "Which animal is singled out as the eater?",
+   "choices": [
+    "The cat",
+    "The fish",
+    "The dog"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{猫|ねこ}は{魚|さかな}を{食|た}べる。",
+   "en": "Cats eat fish.",
+   "question": "What is this sentence about?",
+   "choices": [
+    "Cats",
+    "Fish",
+    "Eating"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{魚|さかな}は{猫|ねこ}が{食|た}べる。",
+   "en": "As for the fish, the cat eats it.",
+   "question": "What is the topic of this sentence?",
+   "choices": [
+    "The fish",
+    "The cat",
+    "The eating"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}が{水|みず}を{飲|の}む。",
+   "en": "I am the one who drinks water.",
+   "question": "Who is singled out as the drinker?",
+   "choices": [
+    "I",
+    "You",
+    "The cat"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{友達|ともだち}が{映画|えいが}を{見|み}る。",
+   "en": "A friend watches a movie.",
+   "question": "Who watches a movie?",
+   "choices": [
+    "A friend",
+    "A cat",
+    "I"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{犬|いぬ}は{肉|にく}を{食|た}べる。",
+   "en": "Dogs eat meat.",
+   "question": "What do dogs eat?",
+   "choices": [
+    "Meat",
+    "Fish",
+    "Water"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}が{本|ほん}を{読|よ}む。",
+   "en": "I read a book.",
+   "question": "Who reads a book?",
+   "choices": [
+    "I",
+    "You",
+    "The cat"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{彼女|かのじょ}が{肉|にく}を{食|た}べる。",
+   "en": "She is the one who eats meat.",
+   "question": "Who is singled out as eating meat?",
+   "choices": [
+    "She",
+    "He",
+    "The dog"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{猫|ねこ}が{魚|さかな}を{食|た}べる。",
+    "en": "The cat is the one that eats fish."
+   },
+   "b": {
+    "ja": "{猫|ねこ}は{魚|さかな}を{食|た}べる。",
+    "en": "Cats eat fish."
+   },
+   "contrast": "が singles out the cat as the eater vs は presents cats as the topic/general statement"
+  },
+  {
+   "a": {
+    "ja": "{魚|さかな}は{猫|ねこ}が{食|た}べる。",
+    "en": "As for the fish, the cat eats it."
+   },
+   "b": {
+    "ja": "{猫|ねこ}は{魚|さかな}を{食|た}べる。",
+    "en": "Cats eat fish."
+   },
+   "contrast": "topic is fish vs topic is cats"
+  },
+  {
+   "a": {
+    "ja": "{私|わたし}が{水|みず}を{飲|の}む。",
+    "en": "I am the one who drinks water."
+   },
+   "b": {
+    "ja": "{私|わたし}は{水|みず}を{飲|の}む。",
+    "en": "As for me, I drink water."
+   },
+   "contrast": "が focus on me as the drinker vs は topic 'as for me'"
+  },
+  {
+   "a": {
+    "ja": "{友達|ともだち}が{映画|えいが}を{見|み}る。",
+    "en": "A friend watches a movie."
+   },
+   "b": {
+    "ja": "{友達|ともだち}は{映画|えいが}を{見|み}る。",
+    "en": "The friend watches a movie."
+   },
+   "contrast": "が introduces a friend as new info vs は refers to a known friend/topic"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{猫|ねこ}は{肉|にく}を{食|た}べるね。",
+   "cue": "Say that the cat eats fish (not meat).",
+   "answers": [
+    "{猫|ねこ}は{魚|さかな}を{食|た}べる。",
+    "{猫|ねこ}は{魚|さかな}を{食|た}べるよ。"
+   ],
+   "target": "は topic + を object"
+  },
+  {
+   "partner": "{犬|いぬ}が{魚|さかな}を{食|た}べる。",
+   "cue": "Say that the cat is the one that eats fish (not the dog).",
+   "answers": [
+    "{猫|ねこ}が{魚|さかな}を{食|た}べる。",
+    "{猫|ねこ}が{魚|さかな}を{食|た}べるよ。"
+   ],
+   "target": "が subject/focus"
+  },
+  {
+   "partner": "{魚|さかな}は{犬|いぬ}が{食|た}べる。",
+   "cue": "Say that the cat eats the fish, keeping fish as topic.",
+   "answers": [
+    "{魚|さかな}は{猫|ねこ}が{食|た}べる。",
+    "{魚|さかな}は{猫|ねこ}が{食|た}べるよ。"
+   ],
+   "target": "は object topic + が subject"
+  },
+  {
+   "partner": "{私|わたし}は{水|みず}を{飲|の}む。",
+   "cue": "Emphasize that you (not someone else) drink water.",
+   "answers": [
+    "{私|わたし}が{水|みず}を{飲|の}む。",
+    "{私|わたし}が{水|みず}を{飲|の}むよ。"
+   ],
+   "target": "が for focus"
+  },
+  {
+   "partner": "{友達|ともだち}は{本|ほん}を{読|よ}む。",
+   "cue": "Say that your friend watches a movie (not reads a book).",
+   "answers": [
+    "{友達|ともだち}は{映画|えいが}を{見|み}る。",
+    "{友達|ともだち}は{映画|えいが}を{見|み}るよ。"
+   ],
+   "target": "は topic + を object"
+  },
+  {
+   "partner": "{猫|ねこ}が{魚|さかな}を{食|た}べる。",
+   "cue": "Turn it into a general statement about cats (use topic).",
+   "answers": [
+    "{猫|ねこ}は{魚|さかな}を{食|た}べる。",
+    "{猫|ねこ}は{魚|さかな}を{食|た}べるよ。"
+   ],
+   "target": "は general topic"
+  },
+  {
+   "partner": "{犬|いぬ}が{肉|にく}を{食|た}べる。",
+   "cue": "Say that dogs eat meat in general.",
+   "answers": [
+    "{犬|いぬ}は{肉|にく}を{食|た}べる。",
+    "{犬|いぬ}は{肉|にく}を{食|た}べるよ。"
+   ],
+   "target": "は general topic"
+  },
+  {
+   "partner": "{水|みず}は{猫|ねこ}が{飲|の}む。",
+   "cue": "Say that you are the one who drinks the water (keep water as topic).",
+   "answers": [
+    "{水|みず}は{私|わたし}が{飲|の}む。",
+    "{水|みず}は{私|わたし}が{飲|の}むよ。"
+   ],
+   "target": "は object topic + が subject"
+  }
+ ],
+ "convo": {
+  "situation": "You and a friend are talking about what different animals eat.",
+  "partner_role": "Friend",
+  "partner_plan": "Start by saying what the cat eats, then comment on the dog and fish. React to the learner's sentences naturally and invite them to correct or confirm using は, が, and を. Keep turns short and casual.",
+  "opener": "{猫|ねこ}は{魚|さかな}を{食|た}べるね。",
+  "target": "Use は, が, and を to talk about animals and food."
+ },
+ "_review": {
+  "issues": [
+   "Corrected the English gloss for 魚は猫が食べる from the unnatural 'The fish, a cat eats it.' to 'As for the fish, the cat eats it.' in listen and pair 2.",
+   "Changed listen item 7 from object-focused 'What do I read? / A book' to subject-focused 'Who reads a book? / I' so the question tests the が-marked subject 私.",
+   "Added casual よ variants to respond answers 3, 5, 6, 7, and 8 so the learner has the natural correction/confirmation option.",
+   "Clarified the respond item 3 cue from 'the fish is the one the cat eats' to 'the cat eats the fish, keeping fish as topic' to match the answer 魚は猫が食べる."
+  ],
+  "problems": [],
+  "tokens": 34479,
+  "seconds": 295
+ }
+}

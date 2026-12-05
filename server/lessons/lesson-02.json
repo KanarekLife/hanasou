@@ -1,0 +1,298 @@
+{
+ "id": "lesson-02",
+ "number": 2,
+ "title": "Nouns, pronouns",
+ "part": "Part 1: Getting Started",
+ "url": "https://yoku.bi/Section1/Part1/Lesson2.html",
+ "register": "casual",
+ "kind": "full",
+ "focus": "Practice using basic nouns and pronouns with だ and じゃない. Notice how Japanese does not mark singular or plural except with suffixes like 達, and how pronouns like 彼 and 彼女 act just like nouns.",
+ "vocab": [
+  {
+   "ja": "{私|わたし}",
+   "en": "I/me"
+  },
+  {
+   "ja": "{彼|かれ}",
+   "en": "he/him"
+  },
+  {
+   "ja": "{彼女|かのじょ}",
+   "en": "she/her"
+  },
+  {
+   "ja": "{私|わたし}{達|たち}",
+   "en": "we/us"
+  },
+  {
+   "ja": "{学生|がくせい}",
+   "en": "student"
+  },
+  {
+   "ja": "{先生|せんせい}",
+   "en": "teacher"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{日本人|にほんじん}",
+   "en": "Japanese person"
+  },
+  {
+   "ja": "アメリカ{人|じん}",
+   "en": "American person"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{犬|いぬ}",
+   "en": "dog"
+  },
+  {
+   "ja": "ノート",
+   "en": "notebook"
+  },
+  {
+   "ja": "これ",
+   "en": "this"
+  },
+  {
+   "ja": "それ",
+   "en": "that (near listener)"
+  },
+  {
+   "ja": "あれ",
+   "en": "that (far)"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "これは{本|ほん}だ。",
+   "en": "This is a book.",
+   "question": "What does これ refer to?",
+   "choices": [
+    "Something near the speaker",
+    "Something near the listener",
+    "Something far from both"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "それは{本|ほん}だ。",
+   "en": "That is a book.",
+   "question": "Where is the book?",
+   "choices": [
+    "Near the speaker",
+    "Near the listener",
+    "Far from both"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "あれは{犬|いぬ}だ。",
+   "en": "That is a dog (far).",
+   "question": "Where is the dog?",
+   "choices": [
+    "Near the speaker",
+    "Near the listener",
+    "Far from both"
+   ],
+   "answer": 2
+  },
+  {
+   "ja": "{私|わたし}{達|たち}は{学生|がくせい}だ。",
+   "en": "We are students.",
+   "question": "Who are students?",
+   "choices": [
+    "I",
+    "We",
+    "They"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{彼|かれ}は{友達|ともだち}だ。",
+   "en": "He is a friend.",
+   "question": "Who is a friend?",
+   "choices": [
+    "He",
+    "She",
+    "I"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{彼女|かのじょ}は{先生|せんせい}だ。",
+   "en": "She is a teacher.",
+   "question": "Who is a teacher?",
+   "choices": [
+    "He",
+    "She",
+    "I"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{私|わたし}は{日本人|にほんじん}じゃない。",
+   "en": "I am not Japanese.",
+   "question": "What is true about the speaker?",
+   "choices": [
+    "They are Japanese",
+    "They are not Japanese",
+    "They were Japanese"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "あれは{本|ほん}じゃない。",
+   "en": "That (far) is not a book.",
+   "question": "What is true about the far object?",
+   "choices": [
+    "It is a book",
+    "It is not a book",
+    "It was a book"
+   ],
+   "answer": 1
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{私|わたし}は{学生|がくせい}だ。",
+    "en": "I am a student."
+   },
+   "b": {
+    "ja": "{私|わたし}{達|たち}は{学生|がくせい}だ。",
+    "en": "We are students."
+   },
+   "contrast": "singular vs plural with 達"
+  },
+  {
+   "a": {
+    "ja": "これは{本|ほん}だ。",
+    "en": "This is a book."
+   },
+   "b": {
+    "ja": "それは{本|ほん}だ。",
+    "en": "That is a book."
+   },
+   "contrast": "this vs that (near listener)"
+  },
+  {
+   "a": {
+    "ja": "{彼|かれ}は{友達|ともだち}だ。",
+    "en": "He is a friend."
+   },
+   "b": {
+    "ja": "{彼女|かのじょ}は{友達|ともだち}だ。",
+    "en": "She is a friend."
+   },
+   "contrast": "he vs she"
+  },
+  {
+   "a": {
+    "ja": "{私|わたし}は{日本人|にほんじん}だ。",
+    "en": "I am Japanese."
+   },
+   "b": {
+    "ja": "{私|わたし}は{日本人|にほんじん}じゃない。",
+    "en": "I am not Japanese."
+   },
+   "contrast": "affirmative vs negative"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "ジムは{学生|がくせい}？",
+   "cue": "Say that he (Jim) is a student.",
+   "answers": [
+    "{彼|かれ}は{学生|がくせい}だ。",
+    "{彼|かれ}は{学生|がくせい}だよ。"
+   ],
+   "target": "pronoun 彼 + だ"
+  },
+  {
+   "partner": "それは{犬|いぬ}？",
+   "cue": "Say yes, this is a dog.",
+   "answers": [
+    "うん、これは{犬|いぬ}だ。",
+    "これは{犬|いぬ}だよ。"
+   ],
+   "target": "これ + だ"
+  },
+  {
+   "partner": "これは{本|ほん}？",
+   "cue": "Say no, that's not a book; it's a notebook.",
+   "answers": [
+    "ううん、それは{本|ほん}じゃない。ノートだ。",
+    "それは{本|ほん}じゃない。ノートだよ。"
+   ],
+   "target": "じゃない + だ"
+  },
+  {
+   "partner": "{私|わたし}{達|たち}は{友達|ともだち}だよね。",
+   "cue": "Confirm: yeah, we're friends.",
+   "answers": [
+    "うん、{私|わたし}{達|たち}は{友達|ともだち}だ。",
+    "うん、{私|わたし}{達|たち}は{友達|ともだち}だよ。"
+   ],
+   "target": "plural with 達"
+  },
+  {
+   "partner": "あれは{先生|せんせい}？",
+   "cue": "Say no, that's not a teacher; that's a friend.",
+   "answers": [
+    "ううん、あれは{先生|せんせい}じゃない。{友達|ともだち}だ。",
+    "あれは{先生|せんせい}じゃない。{友達|ともだち}だよ。"
+   ],
+   "target": "じゃない + だ with あれ"
+  },
+  {
+   "partner": "{彼女|かのじょ}は{日本人|にほんじん}？",
+   "cue": "Say no, she's American.",
+   "answers": [
+    "ううん、{彼女|かのじょ}は{日本人|にほんじん}じゃない。アメリカ{人|じん}だ。",
+    "{彼女|かのじょ}は{日本人|にほんじん}じゃない。アメリカ{人|じん}だよ。"
+   ],
+   "target": "pronoun 彼女 + negative/affirmative"
+  },
+  {
+   "partner": "あれは{犬|いぬ}？",
+   "cue": "Say yes, that's a dog.",
+   "answers": [
+    "うん、あれは{犬|いぬ}だ。",
+    "あれは{犬|いぬ}だよ。"
+   ],
+   "target": "あれ + だ"
+  },
+  {
+   "partner": "{私|わたし}は{学生|がくせい}だよ。",
+   "cue": "Say you are a teacher.",
+   "answers": [
+    "{私|わたし}は{先生|せんせい}だ。",
+    "{私|わたし}は{先生|せんせい}だよ。"
+   ],
+   "target": "pronoun 私 + だ"
+  }
+ ],
+ "convo": {
+  "situation": "You're with a friend at school. You see some people and objects around you.",
+  "partner_role": "Your friend",
+  "partner_plan": "Point to people/things with これ/それ/あれ and ask yes/no questions about whether they are 学生, 先生, 友達, 本, etc. Also mention that you two are 友達 so the learner can use 私達.",
+  "opener": "あれは{先生|せんせい}？",
+  "target": "nouns and pronouns with だ / じゃない / 達"
+ },
+ "_review": {
+  "issues": [
+   "Removed the particle も from respond item 2 because it is not covered in Lessons 0-2; replaced it with a これ/それ perspective drill using only covered pronouns and nouns.",
+   "Added よ to the partner line in respond item 8 so the casual statement sounds natural between friends."
+  ],
+  "problems": [],
+  "tokens": 34283,
+  "seconds": 331
+ }
+}

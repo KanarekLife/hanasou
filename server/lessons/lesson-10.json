@@ -1,0 +1,293 @@
+{
+ "id": "lesson-10",
+ "number": 10,
+ "title": "The て form",
+ "part": "Part 1: Getting Started",
+ "url": "https://yoku.bi/Section1/Part1/Lesson10.html",
+ "register": "casual",
+ "kind": "full",
+ "focus": "Practice linking actions and reasons with the て form. Notice that the て form itself doesn't show tense; the final verb does. Use くて for i-adjectives and なくて for negatives.",
+ "vocab": [
+  {
+   "ja": "パン",
+   "en": "bread"
+  },
+  {
+   "ja": "{買|か}う",
+   "en": "to buy"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{読|よ}む",
+   "en": "to read"
+  },
+  {
+   "ja": "{宿題|しゅくだい}",
+   "en": "homework"
+  },
+  {
+   "ja": "{終|お}わる",
+   "en": "to finish"
+  },
+  {
+   "ja": "{暇|ひま}",
+   "en": "free (not busy)"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{怖|こわ}い",
+   "en": "scary"
+  },
+  {
+   "ja": "{安|やす}い",
+   "en": "cheap"
+  },
+  {
+   "ja": "{起|お}きる",
+   "en": "to wake up"
+  },
+  {
+   "ja": "{遅|おく}れる",
+   "en": "to be late"
+  },
+  {
+   "ja": "{電車|でんしゃ}",
+   "en": "train"
+  },
+  {
+   "ja": "{優|やさ}しい",
+   "en": "kind"
+  },
+  {
+   "ja": "{話|はな}す",
+   "en": "to speak/talk"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "パンを{買|か}って、{食|た}べた。",
+   "en": "I bought bread and ate it.",
+   "question": "What happened first?",
+   "choices": [
+    "Buying bread",
+    "Eating",
+    "They happened at the same time"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "あの{映画|えいが}は{怖|こわ}くて、{見|み}なかった。",
+   "en": "Because that movie was scary, I didn't watch it.",
+   "question": "Why didn't the speaker watch the movie?",
+   "choices": [
+    "It was scary",
+    "They didn't have time",
+    "It was boring"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{早|はや}く{起|お}きなくて、{遅|おく}れた。",
+   "en": "I didn't wake up early, so I was late.",
+   "question": "What happened because they didn't wake up early?",
+   "choices": [
+    "They were late",
+    "They woke up early",
+    "They went to bed late"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{家|いえ}に{帰|かえ}って、{寝|ね}た。",
+   "en": "I went home and then slept.",
+   "question": "What did the speaker do first?",
+   "choices": [
+    "Went home",
+    "Slept",
+    "Ate dinner"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{店|みせ}は{安|やす}くて、よく{行|い}く。",
+   "en": "Because this shop is cheap, I often go there.",
+   "question": "Why does the speaker often go to this shop?",
+   "choices": [
+    "It is cheap",
+    "It is near",
+    "It is new"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "コーヒーを{飲|の}んで、{勉強|べんきょう}した。",
+   "en": "I drank coffee and then studied.",
+   "question": "What did the speaker do after drinking coffee?",
+   "choices": [
+    "Studied",
+    "Slept",
+    "Went out"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "あの{人|ひと}は{優|やさ}しくて、あの{人|ひと}とよく{話|はな}す。",
+   "en": "Because that person is kind, I often talk to them.",
+   "question": "Why does the speaker often talk to that person?",
+   "choices": [
+    "They are kind",
+    "They are tall",
+    "They are funny"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{電車|でんしゃ}が{来|こ}なくて、{遅|おく}れた。",
+   "en": "Because the train didn't come, I was late.",
+   "question": "What was the result of the train not coming?",
+   "choices": [
+    "They were late",
+    "They took a bus",
+    "They went home"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "パンを{買|か}った。",
+    "en": "I bought bread."
+   },
+   "b": {
+    "ja": "パンを{買|か}って、{食|た}べた。",
+    "en": "I bought bread and ate it."
+   },
+   "contrast": "single past action vs. て-linked sequence"
+  },
+  {
+   "a": {
+    "ja": "あの{映画|えいが}は{怖|こわ}い。",
+    "en": "That movie is scary."
+   },
+   "b": {
+    "ja": "あの{映画|えいが}は{怖|こわ}くて、{見|み}なかった。",
+    "en": "Because that movie was scary, I didn't watch it."
+   },
+   "contrast": "plain i-adjective vs. て form of i-adjective (reason)"
+  },
+  {
+   "a": {
+    "ja": "{時間|じかん}がない。",
+    "en": "There is no time."
+   },
+   "b": {
+    "ja": "{時間|じかん}がなくて、{行|い}かない。",
+    "en": "Because there is no time, I won't go."
+   },
+   "contrast": "ない vs. なくて (reason)"
+  },
+  {
+   "a": {
+    "ja": "{家|いえ}に{帰|かえ}った。{寝|ね}た。",
+    "en": "I went home. I slept."
+   },
+   "b": {
+    "ja": "{家|いえ}に{帰|かえ}って、{寝|ね}た。",
+    "en": "I went home and slept."
+   },
+   "contrast": "two separate sentences vs. one て-linked sequence"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "ねえ、{今|いま}{暇|ひま}？",
+   "cue": "Say you finished your homework, so you are free.",
+   "answers": [
+    "{宿題|しゅくだい}が{終|お}わって、{暇|ひま}だよ。"
+   ],
+   "target": "verb て for reason/sequence"
+  },
+  {
+   "partner": "あした、{何|なに}する？",
+   "cue": "Say you will buy a book and read it.",
+   "answers": [
+    "{本|ほん}を{買|か}って、{読|よ}む。"
+   ],
+   "target": "verb て for sequence"
+  },
+  {
+   "partner": "なんで{遅|おく}れたの？",
+   "cue": "Say you didn't wake up early, so you were late.",
+   "answers": [
+    "{早|はや}く{起|お}きなくて、{遅|おく}れた。"
+   ],
+   "target": "negative て for reason"
+  },
+  {
+   "partner": "この{店|みせ}どう？",
+   "cue": "Say it was cheap, so you bought something.",
+   "answers": [
+    "{安|やす}くて、{買|か}ったよ。",
+    "この{店|みせ}、{安|やす}くて、{買|か}ったよ。"
+   ],
+   "target": "i-adjective て for reason"
+  },
+  {
+   "partner": "もう{食|た}べた？",
+   "cue": "Say you will wash your hands and then eat.",
+   "answers": [
+    "{手|て}を{洗|あら}って、{今|いま}から{食|た}べるよ。"
+   ],
+   "target": "verb て for sequence"
+  },
+  {
+   "partner": "この{映画|えいが}、{見|み}た？",
+   "cue": "Say it was scary, so you didn't watch it.",
+   "answers": [
+    "{怖|こわ}くて、{見|み}なかった。"
+   ],
+   "target": "i-adjective て for reason"
+  },
+  {
+   "partner": "あの{人|ひと}、どう？",
+   "cue": "Say he is kind, so you often talk to him.",
+   "answers": [
+    "{優|やさ}しくて、あの{人|ひと}とよく{話|はな}すよ。"
+   ],
+   "target": "i-adjective て for reason"
+  },
+  {
+   "partner": "{遅|おそ}いね。",
+   "cue": "Say the train didn't come, so you were late.",
+   "answers": [
+    "{電車|でんしゃ}が{来|こ}なくて、{遅|おく}れた。"
+   ],
+   "target": "negative verb て for reason"
+  }
+ ],
+ "convo": {
+  "situation": "You're chatting with a friend about how your day went. Your friend will ask about what you did and why.",
+  "partner_role": "A close friend",
+  "partner_plan": "Ask about the learner's day and follow up with simple questions like 'What did you do?' 'Why?' 'How was it?' so the learner naturally uses て-form to link actions or give reasons. Keep responses short and casual.",
+  "opener": "{今日|きょう}どうだった？",
+  "target": "verb て for sequence, i-adjective て / negative なくて for reasons"
+ },
+ "_review": {
+  "issues": [
+   "Changed やさしい to {優|やさ}しい for standard kanji usage.",
+   "Added あの人と to the 'kind, so I talk to them' sentences because 話す needs と to mean talking with that person.",
+   "Clarified the respond cue/answer about hand washing to sequence future actions, adding 今から.",
+   "Added sentence-final よ to several casual response answers to sound more natural with a friend."
+  ],
+  "problems": [],
+  "tokens": 44019,
+  "seconds": 418
+ }
+}

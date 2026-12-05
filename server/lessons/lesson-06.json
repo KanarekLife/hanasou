@@ -1,0 +1,296 @@
+{
+ "id": "lesson-06",
+ "number": 6,
+ "title": "Particles に, へ, and から",
+ "part": "Part 1: Getting Started",
+ "url": "https://yoku.bi/Section1/Part1/Lesson6.html",
+ "register": "casual",
+ "kind": "full",
+ "focus": "This lesson practices the particles に, へ, and から. Notice how に can mark a destination, a location, a time, or a target (as with 会う or 乗る), へ marks direction, and から marks a starting point.",
+ "vocab": [
+  {
+   "ja": "{学校|がっこう}",
+   "en": "school"
+  },
+  {
+   "ja": "{家|いえ}",
+   "en": "house, home"
+  },
+  {
+   "ja": "{駅|えき}",
+   "en": "station"
+  },
+  {
+   "ja": "{電車|でんしゃ}",
+   "en": "train"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{行|い}く",
+   "en": "to go"
+  },
+  {
+   "ja": "{来|く}る",
+   "en": "to come"
+  },
+  {
+   "ja": "{帰|かえ}る",
+   "en": "to return, go home"
+  },
+  {
+   "ja": "{会|あ}う",
+   "en": "to meet"
+  },
+  {
+   "ja": "{乗|の}る",
+   "en": "to ride, get on"
+  },
+  {
+   "ja": "{歩|ある}く",
+   "en": "to walk"
+  },
+  {
+   "ja": "いる",
+   "en": "to be, exist (animate)"
+  },
+  {
+   "ja": "{起|お}きる",
+   "en": "to wake up"
+  },
+  {
+   "ja": "どこ",
+   "en": "where"
+  },
+  {
+   "ja": "５{時|じ}",
+   "en": "five o'clock"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{学校|がっこう}に{行|い}く。",
+   "en": "I go to school.",
+   "question": "Where is the speaker going?",
+   "choices": [
+    "School",
+    "Home",
+    "The station"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{友達|ともだち}は{駅|えき}から{来|く}る。",
+   "en": "My friend is coming from the station.",
+   "question": "Where is the friend coming from?",
+   "choices": [
+    "School",
+    "The station",
+    "Home"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{家|いえ}へ{帰|かえ}る？",
+   "en": "Are you going home?",
+   "question": "What does the speaker want to know?",
+   "choices": [
+    "If you are at home",
+    "If you are going home",
+    "If you came from home"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "５{時|じ}に{起|お}きる。",
+   "en": "I wake up at five o'clock.",
+   "question": "What happens at five o'clock?",
+   "choices": [
+    "The speaker goes to bed",
+    "The speaker wakes up",
+    "The speaker eats"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{駅|えき}から{歩|ある}く。",
+   "en": "I walk from the station.",
+   "question": "Where does the walking start?",
+   "choices": [
+    "At school",
+    "At home",
+    "At the station"
+   ],
+   "answer": 2
+  },
+  {
+   "ja": "{友達|ともだち}に{会|あ}う。",
+   "en": "I meet a friend.",
+   "question": "Who does the speaker meet?",
+   "choices": [
+    "A friend",
+    "A teacher",
+    "A family member"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{電車|でんしゃ}に{乗|の}る。",
+   "en": "I ride the train.",
+   "question": "What does the speaker get on?",
+   "choices": [
+    "A bus",
+    "A train",
+    "A bicycle"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{学校|がっこう}にいる。",
+   "en": "I am at school.",
+   "question": "Where is the speaker?",
+   "choices": [
+    "At the station",
+    "At home",
+    "At school"
+   ],
+   "answer": 2
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{駅|えき}へ{歩|ある}く。",
+    "en": "I walk to the station."
+   },
+   "b": {
+    "ja": "{駅|えき}から{歩|ある}く。",
+    "en": "I walk from the station."
+   },
+   "contrast": "へ marks direction; から marks the starting point"
+  },
+  {
+   "a": {
+    "ja": "{学校|がっこう}に{行|い}く。",
+    "en": "I go to school."
+   },
+   "b": {
+    "ja": "{学校|がっこう}へ{行|い}く。",
+    "en": "I head to school."
+   },
+   "contrast": "に vs へ for direction (に focuses on the destination, へ on the direction)"
+  },
+  {
+   "a": {
+    "ja": "{学校|がっこう}に{来|く}る。",
+    "en": "I come to school."
+   },
+   "b": {
+    "ja": "{学校|がっこう}から{来|く}る。",
+    "en": "I come from school."
+   },
+   "contrast": "に marks the destination; から marks the starting point"
+  },
+  {
+   "a": {
+    "ja": "{家|いえ}に{帰|かえ}る。",
+    "en": "I return home."
+   },
+   "b": {
+    "ja": "{家|いえ}へ{帰|かえ}る。",
+    "en": "I head home."
+   },
+   "contrast": "に vs へ for direction with 帰る"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "どこに{行|い}くの？",
+   "cue": "Say you are going to school.",
+   "answers": [
+    "{学校|がっこう}に{行|い}く。",
+    "{学校|がっこう}へ{行|い}く。"
+   ],
+   "target": "に / へ for destination"
+  },
+  {
+   "partner": "どこから？",
+   "cue": "Say you are coming from the station.",
+   "answers": [
+    "{駅|えき}から。"
+   ],
+   "target": "から for starting point"
+  },
+  {
+   "partner": "どこにいる？",
+   "cue": "Say you are at school.",
+   "answers": [
+    "{学校|がっこう}にいる。"
+   ],
+   "target": "に for location of existence"
+  },
+  {
+   "partner": "５{時|じ}に{起|お}きる？",
+   "cue": "Say yes, you wake up at five.",
+   "answers": [
+    "うん、５{時|じ}に{起|お}きる。"
+   ],
+   "target": "に for point in time"
+  },
+  {
+   "partner": "{電車|でんしゃ}に{乗|の}る？",
+   "cue": "Say yes, you are taking the train.",
+   "answers": [
+    "うん、{電車|でんしゃ}に{乗|の}る。"
+   ],
+   "target": "に with 乗る"
+  },
+  {
+   "partner": "{友達|ともだち}に{会|あ}う？",
+   "cue": "Say yes, you are going to meet a friend.",
+   "answers": [
+    "うん、{友達|ともだち}に{会|あ}う。"
+   ],
+   "target": "に for indirect object / target"
+  },
+  {
+   "partner": "どこから{歩|ある}くの？",
+   "cue": "Say you walk from the station.",
+   "answers": [
+    "{駅|えき}から{歩|ある}く。"
+   ],
+   "target": "から for starting point"
+  },
+  {
+   "partner": "どこへ{行|い}く？",
+   "cue": "Say you are going home.",
+   "answers": [
+    "{家|いえ}へ{行|い}く。",
+    "{家|いえ}に{行|い}く。"
+   ],
+   "target": "へ / に for direction"
+  }
+ ],
+ "convo": {
+  "situation": "After class, a friend wants to know where you are going and where you have been.",
+  "partner_role": "Friend",
+  "partner_plan": "Ask where the learner is going, where they came from, or where they are. Respond naturally and ask one follow-up question so the learner can use に, へ, or から at least once. Keep it casual and short.",
+  "opener": "ねえ、どこへ{行|い}く？",
+  "target": "に / へ / から for destinations, starting points, and locations"
+ },
+ "_review": {
+  "issues": [
+   "Changed pair 1 a from '{駅|えき}に{歩|ある}く。' to '{駅|えき}へ{歩|ある}く。' because に with 歩く is unnatural; updated contrast to へ vs から.",
+   "Changed respond item 2 to natural fragment: partner 'どこから？' and answer '{駅|えき}から。' instead of '{駅|えき}から{来|く}る。' which is not a natural answer for current movement.",
+   "Changed respond item 5 cue from 'are riding' to 'are taking' to match nonpast 乗る.",
+   "Changed respond item 6 cue from 'are meeting' to 'are going to meet' to avoid ongoing-action reading.",
+   "Added の to respond item 7 partner 'どこから歩くの？' for natural casual question.",
+   "Updated focus to mention に marking target with 会う/乗る."
+  ],
+  "problems": [],
+  "tokens": 37572,
+  "seconds": 340
+ }
+}

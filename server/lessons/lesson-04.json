@@ -1,0 +1,309 @@
+{
+ "id": "lesson-04",
+ "number": 4,
+ "title": "Verbs",
+ "part": "Part 1: Getting Started",
+ "url": "https://yoku.bi/Section1/Part1/Lesson4.html",
+ "register": "casual",
+ "kind": "full",
+ "focus": "Practice hearing and saying everyday actions with dictionary-form verbs. Notice that the verb comes at the end of the sentence and tells what happens.",
+ "vocab": [
+  {
+   "ja": "{私|わたし}",
+   "en": "I/me"
+  },
+  {
+   "ja": "{友|とも}{達|だち}",
+   "en": "friend"
+  },
+  {
+   "ja": "パン",
+   "en": "bread"
+  },
+  {
+   "ja": "{水|みず}",
+   "en": "water"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{映|えい}{画|が}",
+   "en": "movie"
+  },
+  {
+   "ja": "{学|がっ}{校|こう}",
+   "en": "school"
+  },
+  {
+   "ja": "{何|なに}",
+   "en": "what"
+  },
+  {
+   "ja": "{誰|だれ}",
+   "en": "who"
+  },
+  {
+   "ja": "どこ",
+   "en": "where"
+  },
+  {
+   "ja": "する",
+   "en": "do"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "eat"
+  },
+  {
+   "ja": "{飲|の}む",
+   "en": "drink"
+  },
+  {
+   "ja": "{見|み}る",
+   "en": "watch/see"
+  },
+  {
+   "ja": "{買|か}う",
+   "en": "buy"
+  },
+  {
+   "ja": "{行|い}く",
+   "en": "go"
+  },
+  {
+   "ja": "{来|く}る",
+   "en": "come"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{私|わたし}は{食|た}べる。",
+   "en": "I eat.",
+   "question": "Does this sentence say what someone does, or what someone is?",
+   "choices": [
+    "what someone does",
+    "what someone is",
+    "where someone goes"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{友|とも}{達|だち}が{来|く}る。",
+   "en": "My friend comes.",
+   "question": "Who comes?",
+   "choices": [
+    "my friend",
+    "me",
+    "a teacher"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}は{水|みず}を{飲|の}む。",
+   "en": "I drink water.",
+   "question": "What does the speaker drink?",
+   "choices": [
+    "water",
+    "tea",
+    "juice"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}は{本|ほん}を{買|か}う。",
+   "en": "I buy a book.",
+   "question": "What does the speaker buy?",
+   "choices": [
+    "a book",
+    "bread",
+    "water"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}は{映|えい}{画|が}を{見|み}る。",
+   "en": "I watch a movie.",
+   "question": "What does the speaker watch?",
+   "choices": [
+    "a movie",
+    "a book",
+    "a friend"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{友|とも}{達|だち}がパンを{買|か}う。",
+   "en": "My friend buys bread.",
+   "question": "What does my friend buy?",
+   "choices": [
+    "bread",
+    "rice",
+    "water"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}は{学|がっ}{校|こう}に{行|い}く。",
+   "en": "I go to school.",
+   "question": "Where does the speaker go?",
+   "choices": [
+    "school",
+    "home",
+    "a store"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{友|とも}{達|だち}が{学|がっ}{校|こう}に{来|く}る。",
+   "en": "My friend comes to school.",
+   "question": "Where is my friend coming to?",
+   "choices": [
+    "school",
+    "home",
+    "a store"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{私|わたし}はパンを{食|た}べる。",
+    "en": "I eat bread."
+   },
+   "b": {
+    "ja": "{私|わたし}はパンを{買|か}う。",
+    "en": "I buy bread."
+   },
+   "contrast": "verb choice: eating vs buying"
+  },
+  {
+   "a": {
+    "ja": "{友|とも}{達|だち}が{来|く}る。",
+    "en": "My friend comes."
+   },
+   "b": {
+    "ja": "{友|とも}{達|だち}が{行|い}く。",
+    "en": "My friend goes."
+   },
+   "contrast": "verb choice: coming vs going"
+  },
+  {
+   "a": {
+    "ja": "{私|わたし}は{水|みず}を{飲|の}む。",
+    "en": "I drink water."
+   },
+   "b": {
+    "ja": "{私|わたし}は{水|みず}を{買|か}う。",
+    "en": "I buy water."
+   },
+   "contrast": "verb choice: drinking vs buying"
+  },
+  {
+   "a": {
+    "ja": "{私|わたし}は{学|がっ}{校|こう}に{行|い}く。",
+    "en": "I go to school."
+   },
+   "b": {
+    "ja": "{私|わたし}は{学|がっ}{校|こう}に{来|く}る。",
+    "en": "I come to school."
+   },
+   "contrast": "verb choice: going vs coming"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{何|なに}する？",
+   "cue": "Say you eat bread.",
+   "answers": [
+    "{私|わたし}はパンを{食|た}べる。",
+    "パンを{食|た}べる。"
+   ],
+   "target": "dictionary-form verb 食べる"
+  },
+  {
+   "partner": "{何|なに}を{飲|の}む？",
+   "cue": "Say you drink water.",
+   "answers": [
+    "{私|わたし}は{水|みず}を{飲|の}む。",
+    "{水|みず}を{飲|の}む。"
+   ],
+   "target": "を + 飲む"
+  },
+  {
+   "partner": "{何|なに}を{見|み}る？",
+   "cue": "Say you watch a movie.",
+   "answers": [
+    "{私|わたし}は{映|えい}{画|が}を{見|み}る。",
+    "{映|えい}{画|が}を{見|み}る。"
+   ],
+   "target": "を + 見る"
+  },
+  {
+   "partner": "{誰|だれ}が{来|く}る？",
+   "cue": "Say your friend comes.",
+   "answers": [
+    "{友|とも}{達|だち}が{来|く}る。"
+   ],
+   "target": "が + 来る"
+  },
+  {
+   "partner": "どこに{行|い}く？",
+   "cue": "Say you go to school.",
+   "answers": [
+    "{私|わたし}は{学|がっ}{校|こう}に{行|い}く。",
+    "{学|がっ}{校|こう}に{行|い}く。"
+   ],
+   "target": "に + 行く"
+  },
+  {
+   "partner": "{何|なに}を{買|か}う？",
+   "cue": "Say you buy a book.",
+   "answers": [
+    "{私|わたし}は{本|ほん}を{買|か}う。",
+    "{本|ほん}を{買|か}う。"
+   ],
+   "target": "を + 買う"
+  },
+  {
+   "partner": "{何|なに}{買|か}う？",
+   "cue": "Say you buy bread.",
+   "answers": [
+    "{私|わたし}はパンを{買|か}う。",
+    "パンを{買|か}う。"
+   ],
+   "target": "を + 買う"
+  },
+  {
+   "partner": "",
+   "cue": "Say your friend goes to school.",
+   "answers": [
+    "{友|とも}{達|だち}が{学|がっ}{校|こう}に{行|い}く。"
+   ],
+   "target": "が + に + 行く"
+  }
+ ],
+ "convo": {
+  "situation": "Your friend wants to know what you are doing today.",
+  "partner_role": "friend",
+  "partner_plan": "Ask the learner what they are doing today, using 何する or other short casual questions. After the learner says an action, react briefly and ask one natural follow-up question, like what they eat, where they go, or what they watch. Keep your own turns short and casual.",
+  "opener": "{何|なに}する？",
+  "target": "dictionary-form verbs for simple actions"
+ },
+ "_review": {
+  "issues": [
+   "Changed 私が to 私は in listen items 1 and 4 to make neutral statements more natural.",
+   "Changed school destination particle from へ to に throughout for more natural casual Japanese, including pair 4 and related respond items.",
+   "Fixed respond item 4: partner question was the same as the target answer; changed to 誰が来る？ and added 誰 to vocab.",
+   "Fixed respond item 5: partner question duplicated the answer; changed to どこに行く？ and added どこ to vocab.",
+   "Fixed respond item 7: partner question duplicated the answer; changed to 何買う？ to avoid giving away the answer.",
+   "Updated respond target strings to match the corrected に particle usage.",
+   "Adjusted listen item 8 English question wording to 'Where is my friend coming to?' for naturalness."
+  ],
+  "problems": [],
+  "tokens": 41676,
+  "seconds": 413
+ }
+}

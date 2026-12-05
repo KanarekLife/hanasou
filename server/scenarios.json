@@ -1,0 +1,83 @@
+{
+  "_format": "Furigana markup: {漢字|かんじ}. Placeholders {{name}} / {{country}} come from the learner's settings. speaker: 'partner' (AI) or 'you'.",
+  "scenarios": [
+    {
+      "id": "konbini",
+      "title": "At the convenience store",
+      "title_ja": "コンビニで",
+      "partner_role": "a friendly convenience-store clerk in Tokyo",
+      "goal": "Buy a bento: say you don't need a bag, ask to have it heated, pay by card.",
+      "lines": [
+        {"speaker": "partner", "ja": "いらっしゃいませ。", "en": "Welcome!"},
+        {"speaker": "you", "ja": "すみません、これをください。", "en": "Excuse me, I'll take this, please."},
+        {"speaker": "partner", "ja": "{袋|ふくろ}はご{利用|りよう}ですか。", "en": "Would you like a bag?"},
+        {"speaker": "you", "ja": "いいえ、{大丈夫|だいじょうぶ}です。", "en": "No, I'm fine."},
+        {"speaker": "partner", "ja": "お{弁当|べんとう}は{温|あたた}めますか。", "en": "Shall I heat up the bento?"},
+        {"speaker": "you", "ja": "はい、お{願|ねが}いします。", "en": "Yes, please."},
+        {"speaker": "partner", "ja": "{六百五十円|ろっぴゃくごじゅうえん}です。", "en": "That's 650 yen."},
+        {"speaker": "you", "ja": "カードで{払|はら}えますか。", "en": "Can I pay by card?"},
+        {"speaker": "partner", "ja": "はい、こちらにタッチしてください。", "en": "Yes, please tap here."},
+        {"speaker": "you", "ja": "ありがとうございます。", "en": "Thank you."},
+        {"speaker": "partner", "ja": "ありがとうございました。", "en": "Thank you very much!"}
+      ]
+    },
+    {
+      "id": "cafe",
+      "title": "Ordering at a café",
+      "title_ja": "カフェで{注文|ちゅうもん}",
+      "partner_role": "a polite barista at a café in Osaka",
+      "goal": "Order one medium iced coffee to take away and pay with a 1000-yen note.",
+      "lines": [
+        {"speaker": "partner", "ja": "いらっしゃいませ。ご{注文|ちゅうもん}はお{決|き}まりですか。", "en": "Welcome. Are you ready to order?"},
+        {"speaker": "you", "ja": "アイスコーヒーをひとつください。", "en": "One iced coffee, please."},
+        {"speaker": "partner", "ja": "サイズはいかがなさいますか。", "en": "What size would you like?"},
+        {"speaker": "you", "ja": "Mサイズでお{願|ねが}いします。", "en": "Medium, please."},
+        {"speaker": "partner", "ja": "こちらでお{召|め}し{上|あ}がりですか。", "en": "Will you be having it here?"},
+        {"speaker": "you", "ja": "いいえ、{持|も}ち{帰|かえ}りでお{願|ねが}いします。", "en": "No, to take away, please."},
+        {"speaker": "partner", "ja": "かしこまりました。{四百八十円|よんひゃくはちじゅうえん}になります。", "en": "Certainly. That will be 480 yen."},
+        {"speaker": "you", "ja": "じゃあ、{千円|せんえん}でお{願|ねが}いします。", "en": "Then, here's 1000 yen."},
+        {"speaker": "partner", "ja": "{五百二十円|ごひゃくにじゅうえん}のお{返|かえ}しです。{少々|しょうしょう}お{待|ま}ちください。", "en": "Here's 520 yen change. Please wait a moment."},
+        {"speaker": "you", "ja": "ありがとうございます。", "en": "Thank you."}
+      ]
+    },
+    {
+      "id": "intro",
+      "title": "Meeting someone new",
+      "title_ja": "{自己紹介|じこしょうかい}",
+      "partner_role": "Tanaka, a friendly Japanese office worker you meet at a language-exchange event",
+      "goal": "Introduce yourself (name, country, job), then ask about their hobby.",
+      "lines": [
+        {"speaker": "partner", "ja": "はじめまして。{田中|たなか}です。", "en": "Nice to meet you. I'm Tanaka."},
+        {"speaker": "you", "ja": "はじめまして。{{name}}です。", "en": "Nice to meet you. I'm {{name}}."},
+        {"speaker": "partner", "ja": "お{国|くに}はどちらですか。", "en": "Where are you from?"},
+        {"speaker": "you", "ja": "{{country}}から{来|き}ました。", "en": "I came from {{country}}."},
+        {"speaker": "partner", "ja": "そうですか。お{仕事|しごと}は{何|なん}ですか。", "en": "I see. What do you do for work?"},
+        {"speaker": "you", "ja": "エンジニアです。", "en": "I'm an engineer."},
+        {"speaker": "partner", "ja": "{日本語|にほんご}が{上手|じょうず}ですね。", "en": "Your Japanese is good!"},
+        {"speaker": "you", "ja": "いいえ、まだまだです。{田中|たなか}さんの{趣味|しゅみ}は{何|なん}ですか。", "en": "No, I still have a long way to go. What's your hobby, Tanaka-san?"},
+        {"speaker": "partner", "ja": "{料理|りょうり}です。{週末|しゅうまつ}によく{作|つく}ります。", "en": "Cooking. I often cook on weekends."},
+        {"speaker": "you", "ja": "いいですね。よろしくお{願|ねが}いします。", "en": "That's nice. Pleased to meet you."},
+        {"speaker": "partner", "ja": "こちらこそ、よろしくお{願|ねが}いします。", "en": "Likewise, pleased to meet you."}
+      ]
+    },
+    {
+      "id": "directions",
+      "title": "Asking the way to the station",
+      "title_ja": "{駅|えき}までの{道|みち}",
+      "partner_role": "a kind local passer-by on a street in Kyoto",
+      "goal": "Ask how to get to the station, confirm the directions, and ask how long it takes on foot.",
+      "lines": [
+        {"speaker": "you", "ja": "すみません、{駅|えき}はどこですか。", "en": "Excuse me, where is the station?"},
+        {"speaker": "partner", "ja": "{駅|えき}ですか。この{道|みち}をまっすぐ{行|い}ってください。", "en": "The station? Go straight along this road."},
+        {"speaker": "you", "ja": "まっすぐですね。", "en": "Straight, right?"},
+        {"speaker": "partner", "ja": "はい。{二|ふた}つ{目|め}の{信号|しんごう}を{右|みぎ}に{曲|ま}がってください。", "en": "Yes. Turn right at the second traffic light."},
+        {"speaker": "you", "ja": "{二|ふた}つ{目|め}の{信号|しんごう}を{右|みぎ}ですね。", "en": "Right at the second traffic light, got it."},
+        {"speaker": "partner", "ja": "そうです。{駅|えき}は{左|ひだり}にあります。", "en": "That's right. The station is on the left."},
+        {"speaker": "you", "ja": "{歩|ある}いて{何分|なんぷん}ぐらいかかりますか。", "en": "About how many minutes does it take on foot?"},
+        {"speaker": "partner", "ja": "{五分|ごふん}ぐらいですよ。", "en": "About five minutes."},
+        {"speaker": "you", "ja": "ありがとうございます。", "en": "Thank you."},
+        {"speaker": "partner", "ja": "どういたしまして。", "en": "You're welcome."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+ "id": "lesson-09",
+ "number": 9,
+ "title": "Past verbs",
+ "part": "Part 1: Getting Started",
+ "url": "https://yoku.bi/Section1/Part1/Lesson9.html",
+ "register": "casual",
+ "kind": "full",
+ "focus": "Practice recognizing and saying casual past verbs. Notice the た/だ ending and the godan sound changes like 飲む→飲んだ and 買う→買った.",
+ "vocab": [
+  {
+   "ja": "{昨日|きのう}",
+   "en": "yesterday"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{見|み}る",
+   "en": "to see/watch"
+  },
+  {
+   "ja": "パン",
+   "en": "bread"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{水|みず}",
+   "en": "water"
+  },
+  {
+   "ja": "{飲|の}む",
+   "en": "to drink"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{買|か}う",
+   "en": "to buy"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{話|はな}す",
+   "en": "to talk/speak"
+  },
+  {
+   "ja": "{学校|がっこう}",
+   "en": "school"
+  },
+  {
+   "ja": "{行|い}く",
+   "en": "to go"
+  },
+  {
+   "ja": "{読|よ}む",
+   "en": "to read"
+  },
+  {
+   "ja": "お{茶|ちゃ}",
+   "en": "tea"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{昨日|きのう}、{映画|えいが}{見|み}た。",
+   "en": "I watched a movie yesterday.",
+   "question": "Did the speaker watch the movie already?",
+   "choices": [
+    "Yes, it already happened",
+    "No, it will happen later",
+    "It happens every day"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "パン{食|た}べた。",
+   "en": "I ate bread.",
+   "question": "Is the bread already eaten?",
+   "choices": [
+    "Yes, it is done",
+    "No, he will eat it later",
+    "He is eating it now"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{水|みず}{飲|の}んだ。",
+   "en": "I drank water.",
+   "question": "Did the drinking happen before now?",
+   "choices": [
+    "Yes, it happened before now",
+    "No, it will happen later",
+    "It is happening now"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{本|ほん}{買|か}った。",
+   "en": "I bought a book.",
+   "question": "When did the buying happen?",
+   "choices": [
+    "Before now",
+    "Right now",
+    "Later"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{友達|ともだち}と{話|はな}した。",
+   "en": "I talked with a friend.",
+   "question": "Has the conversation already happened?",
+   "choices": [
+    "Yes, it already happened",
+    "No, it will happen later",
+    "It is happening right now"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{学校|がっこう}{行|い}った。",
+   "en": "I went to school.",
+   "question": "Did the speaker already go to school?",
+   "choices": [
+    "Yes, already",
+    "No, not yet",
+    "It is a future plan"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "お{茶|ちゃ}{飲|の}んだ。",
+   "en": "I drank tea.",
+   "question": "Did the drinking happen before now?",
+   "choices": [
+    "Yes, it happened before now",
+    "No, it will happen later",
+    "It is happening now"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{昨日|きのう}、{本|ほん}{読|よ}んだ。",
+   "en": "I read a book yesterday.",
+   "question": "Did the reading already happen?",
+   "choices": [
+    "Yes, it already happened",
+    "No, it will happen tomorrow",
+    "It is happening now"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "パン{食|た}べる。",
+    "en": "I eat bread."
+   },
+   "b": {
+    "ja": "パン{食|た}べた。",
+    "en": "I ate bread."
+   },
+   "contrast": "non-past vs past"
+  },
+  {
+   "a": {
+    "ja": "{水|みず}{飲|の}む。",
+    "en": "I drink water."
+   },
+   "b": {
+    "ja": "{水|みず}{飲|の}んだ。",
+    "en": "I drank water."
+   },
+   "contrast": "non-past vs past; 飲む→飲んだ"
+  },
+  {
+   "a": {
+    "ja": "{本|ほん}{買|か}う。",
+    "en": "I buy a book."
+   },
+   "b": {
+    "ja": "{本|ほん}{買|か}った。",
+    "en": "I bought a book."
+   },
+   "contrast": "non-past vs past; 買う→買った"
+  },
+  {
+   "a": {
+    "ja": "{映画|えいが}{見|み}る。",
+    "en": "I watch a movie."
+   },
+   "b": {
+    "ja": "{映画|えいが}{見|み}た。",
+    "en": "I watched a movie."
+   },
+   "contrast": "non-past vs past; ichidan 見る→見た"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{昨日|きのう}、{何|なに}した？",
+   "cue": "Say you watched a movie yesterday.",
+   "answers": [
+    "{映画|えいが}{見|み}た。",
+    "{昨日|きのう}、{映画|えいが}{見|み}た。"
+   ],
+   "target": "past of 見る"
+  },
+  {
+   "partner": "パン{食|た}べる？",
+   "cue": "Say you already ate bread.",
+   "answers": [
+    "もうパン{食|た}べた。",
+    "パン{食|た}べた。"
+   ],
+   "target": "past of 食べる"
+  },
+  {
+   "partner": "{水|みず}{飲|の}む？",
+   "cue": "Say you already drank water.",
+   "answers": [
+    "{水|みず}{飲|の}んだ。",
+    "もう{水|みず}{飲|の}んだ。"
+   ],
+   "target": "past of 飲む"
+  },
+  {
+   "partner": "それ、{買|か}った？",
+   "cue": "Say yes, you bought it.",
+   "answers": [
+    "うん、{買|か}った。",
+    "{買|か}った。"
+   ],
+   "target": "past of 買う"
+  },
+  {
+   "partner": "{昨日|きのう}、{学校|がっこう}{行|い}った？",
+   "cue": "Say you went to school.",
+   "answers": [
+    "{学校|がっこう}{行|い}った。",
+    "うん、{学校|がっこう}{行|い}った。"
+   ],
+   "target": "past of 行く"
+  },
+  {
+   "partner": "{昨日|きのう}、{友達|ともだち}と{話|はな}した？",
+   "cue": "Say you talked with a friend.",
+   "answers": [
+    "{友達|ともだち}と{話|はな}した。",
+    "うん、{友達|ともだち}と{話|はな}した。"
+   ],
+   "target": "past of 話す"
+  },
+  {
+   "partner": "その{本|ほん}、{読|よ}んだ？",
+   "cue": "Say you read that book (already finished).",
+   "answers": [
+    "その{本|ほん}{読|よ}んだ。",
+    "うん、{読|よ}んだ。"
+   ],
+   "target": "past of 読む"
+  },
+  {
+   "partner": "お{茶|ちゃ}{飲|の}んだ？",
+   "cue": "Say you drank tea.",
+   "answers": [
+    "お{茶|ちゃ}{飲|の}んだ。",
+    "うん、{飲|の}んだ。"
+   ],
+   "target": "past of 飲む"
+  }
+ ],
+ "convo": {
+  "situation": "You're hanging out with a friend and talking about what you did yesterday. Try to use plain past forms (〜た/〜だ) when you say what you did.",
+  "partner_role": "Friend",
+  "partner_plan": "Ask what the learner did yesterday, then follow up with simple past-tense questions like 〜した？ or 〜た？ to give the learner chances to answer with 〜た/〜だ. Keep it casual and about everyday activities.",
+  "opener": "{昨日|きのう}、{何|なに}した？",
+  "target": "casual past verbs (〜た/〜だ)"
+ },
+ "_review": {
+  "issues": [
+   "Dropped を/へ particles in casual example and response sentences to sound like natural spoken Japanese.",
+   "Changed the response to その本、読んだ？ from 本を読んだ to その本読んだ so it naturally refers to the book already mentioned.",
+   "Changed 学校へ行った to 学校行った in the casual response to match the partner's particle-dropping style.",
+   "Checked and kept all furigana markup on kanji correct; no kana-only words were marked."
+  ],
+  "problems": [],
+  "tokens": 32270,
+  "seconds": 275
+ }
+}

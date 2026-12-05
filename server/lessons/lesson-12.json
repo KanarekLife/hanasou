@@ -1,0 +1,298 @@
+{
+ "id": "lesson-12",
+ "number": 12,
+ "title": "Soft requests with てください and the imperative form",
+ "part": "Part 1: Getting Started",
+ "url": "https://yoku.bi/Section1/Part1/Lesson12.html",
+ "register": "casual",
+ "kind": "full",
+ "focus": "This lesson practices making requests and commands: soft requests with て and てください, negative requests with ないで and ないでください, standalone ください for 'please give me', and the strong imperative form (ろ for ichidan, e for godan).",
+ "vocab": [
+  {
+   "ja": "{待|ま}つ",
+   "en": "to wait"
+  },
+  {
+   "ja": "{見|み}る",
+   "en": "to see, look"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{飲|の}む",
+   "en": "to drink"
+  },
+  {
+   "ja": "{買|か}う",
+   "en": "to buy"
+  },
+  {
+   "ja": "{走|はし}る",
+   "en": "to run"
+  },
+  {
+   "ja": "{開|あ}ける",
+   "en": "to open"
+  },
+  {
+   "ja": "{止|と}まる",
+   "en": "to stop"
+  },
+  {
+   "ja": "{教|おし}える",
+   "en": "to teach, tell"
+  },
+  {
+   "ja": "{捨|す}てる",
+   "en": "to throw away"
+  },
+  {
+   "ja": "{水|みず}",
+   "en": "water"
+  },
+  {
+   "ja": "{暑|あつ}い",
+   "en": "hot (weather)"
+  },
+  {
+   "ja": "{窓|まど}",
+   "en": "window"
+  },
+  {
+   "ja": "{帰|かえ}る",
+   "en": "to return, go home"
+  },
+  {
+   "ja": "{写真|しゃしん}",
+   "en": "photo"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "ちょっと{待|ま}ってください。",
+   "en": "Please wait a moment.",
+   "question": "What is the speaker asking?",
+   "choices": [
+    "To wait",
+    "Not to wait",
+    "To hurry"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "これ{見|み}て。",
+   "en": "Look at this.",
+   "question": "What does the speaker want the listener to do?",
+   "choices": [
+    "Look at this",
+    "Don't look at this",
+    "Give this"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "ここで{食|た}べないでください。",
+   "en": "Please don't eat here.",
+   "question": "What is the listener asked not to do?",
+   "choices": [
+    "Eat here",
+    "Drink here",
+    "Sit here"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{水|みず}をください。",
+   "en": "Water, please.",
+   "question": "What does the speaker want?",
+   "choices": [
+    "Water",
+    "Food",
+    "To give water"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{走|はし}れ！",
+   "en": "Run!",
+   "question": "How strong is this command?",
+   "choices": [
+    "Soft request",
+    "Strong direct order",
+    "Polite suggestion"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "ドアを{開|あ}けて。",
+   "en": "Open the door.",
+   "question": "What is the listener asked to do?",
+   "choices": [
+    "Open the door",
+    "Close the door",
+    "Lock the door"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "その{本|ほん}を{買|か}わないで。",
+   "en": "Don't buy that book.",
+   "question": "What should the listener not do?",
+   "choices": [
+    "Buy the book",
+    "Read the book",
+    "Sell the book"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{止|と}まれ！",
+   "en": "Stop!",
+   "question": "What is the listener told to do?",
+   "choices": [
+    "Stop",
+    "Run",
+    "Walk slowly"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "ちょっと{待|ま}って。",
+    "en": "Wait a moment."
+   },
+   "b": {
+    "ja": "ちょっと{待|ま}ってください。",
+    "en": "Please wait a moment."
+   },
+   "contrast": "casual request vs polite request"
+  },
+  {
+   "a": {
+    "ja": "これ{見|み}て。",
+    "en": "Look at this."
+   },
+   "b": {
+    "ja": "これ{見|み}ろ。",
+    "en": "Look at this!"
+   },
+   "contrast": "soft request vs strong imperative"
+  },
+  {
+   "a": {
+    "ja": "ここで{食|た}べないで。",
+    "en": "Don't eat here."
+   },
+   "b": {
+    "ja": "ここで{食|た}べないでください。",
+    "en": "Please don't eat here."
+   },
+   "contrast": "casual negative request vs polite negative request"
+  },
+  {
+   "a": {
+    "ja": "{水|みず}を{買|か}って。",
+    "en": "Buy water."
+   },
+   "b": {
+    "ja": "{水|みず}を{買|か}え。",
+    "en": "Buy water!"
+   },
+   "contrast": "soft request vs imperative"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "あ、この{漢字|かんじ}、{分|わ}かる？",
+   "cue": "Ask your friend to teach you (politely).",
+   "answers": [
+    "{教|おし}えてください。",
+    "ううん、{教|おし}えてください。"
+   ],
+   "target": "てください"
+  },
+  {
+   "partner": "{何|なに}？",
+   "cue": "Tell your friend to look at this photo.",
+   "answers": [
+    "この{写真|しゃしん}{見|み}て。",
+    "{見|み}て。"
+   ],
+   "target": "て form request"
+  },
+  {
+   "partner": "このケーキ、{食|た}べていい？",
+   "cue": "Tell your friend (politely) not to eat it.",
+   "answers": [
+    "{食|た}べないでください。"
+   ],
+   "target": "ないでください"
+  },
+  {
+   "partner": "それ、{捨|す}てるよ。",
+   "cue": "Tell your friend not to throw that away.",
+   "answers": [
+    "{捨|す}てないで。",
+    "{捨|す}てないでよ。"
+   ],
+   "target": "ないで"
+  },
+  {
+   "partner": "のど{渇|かわ}いた？{何|なに}か{飲|の}む？",
+   "cue": "Say 'Water, please.'",
+   "answers": [
+    "{水|みず}をください。",
+    "{水|みず}ください。"
+   ],
+   "target": "standalone ください"
+  },
+  {
+   "partner": "{外|そと}で{何|なに}か{音|おと}がする。",
+   "cue": "Tell your friend 'Look!' (strong command).",
+   "answers": [
+    "{見|み}ろ！"
+   ],
+   "target": "imperative ろ"
+  },
+  {
+   "partner": "あ、バス！",
+   "cue": "Tell your friend 'Run!' (strong command).",
+   "answers": [
+    "{走|はし}れ！"
+   ],
+   "target": "imperative え"
+  },
+  {
+   "partner": "{暑|あつ}いよ。",
+   "cue": "Ask your friend to open the window.",
+   "answers": [
+    "{窓|まど}を{開|あ}けて。",
+    "{窓|まど}を{開|あ}けてください。"
+   ],
+   "target": "て form request"
+  }
+ ],
+ "convo": {
+  "situation": "You're at home with a friend. Your friend starts to leave, but you need help.",
+  "partner_role": "Friend",
+  "partner_plan": "Friend will say they are leaving. After the learner asks you to wait, ask why. When the learner asks you to teach something, agree and ask what it is.",
+  "opener": "もう{帰|かえ}るね。",
+  "target": "てください (待ってください / 教えてください)"
+ },
+ "_review": {
+  "issues": [
+   "In respond item 1, the partner line said the friend did not understand the kanji, so asking the friend to teach you was illogical; changed it to a question and wrote 分かる with kanji/furigana.",
+   "Removed casual 教えて from respond item 1 because the cue asks for a polite request.",
+   "Removed casual 食べないで from respond item 3 because the cue asks for a polite negative request.",
+   "Removed soft て-form alternatives from respond items 6 and 7 because the cue asks for a strong command, so only the imperative forms fit the target.",
+   "Marked 何 with kanji and furigana in respond item 2 for consistency with normal kanji use."
+  ],
+  "problems": [],
+  "tokens": 37213,
+  "seconds": 357
+ }
+}

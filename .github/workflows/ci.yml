@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.13.7"
+      - name: Offline pipeline test
+        working-directory: server
+        run: uv sync --frozen && uv run python tests/test_pipeline.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Build web
+        working-directory: web
+        run: npm ci && npm run build

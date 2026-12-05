@@ -1,0 +1,296 @@
+{
+ "id": "lesson-13",
+ "number": 13,
+ "title": "The で particle, では and じゃ",
+ "part": "Part 1: Getting Started",
+ "url": "https://yoku.bi/Section1/Part1/Lesson13.html",
+ "register": "casual",
+ "kind": "full",
+ "focus": "Practice using で to say where an action happens or what means you use, and notice how では/じゃ adds contrast or turns だ into a negative. Let the situation decide which particle fits.",
+ "vocab": [
+  {
+   "ja": "{学校|がっこう}",
+   "en": "school"
+  },
+  {
+   "ja": "{電車|でんしゃ}",
+   "en": "train"
+  },
+  {
+   "ja": "{箸|はし}",
+   "en": "chopsticks"
+  },
+  {
+   "ja": "{日本語|にほんご}",
+   "en": "Japanese language"
+  },
+  {
+   "ja": "{英語|えいご}",
+   "en": "English language"
+  },
+  {
+   "ja": "{公園|こうえん}",
+   "en": "park"
+  },
+  {
+   "ja": "{家|いえ}",
+   "en": "home"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{学生|がくせい}",
+   "en": "student"
+  },
+  {
+   "ja": "{駅|えき}",
+   "en": "station"
+  },
+  {
+   "ja": "ペン",
+   "en": "pen"
+  },
+  {
+   "ja": "{話|はな}す",
+   "en": "to speak"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{行|い}く",
+   "en": "to go"
+  },
+  {
+   "ja": "{買|か}う",
+   "en": "to buy"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "バスで{学校|がっこう}に{行|い}く。",
+   "en": "I go to school by bus.",
+   "question": "How does the speaker get to school?",
+   "choices": [
+    "By train",
+    "By bus",
+    "On foot"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{駅|えき}で{食|た}べる。",
+   "en": "I eat at the station.",
+   "question": "Where does the speaker eat?",
+   "choices": [
+    "At home",
+    "At the station",
+    "On the bus"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{箸|はし}で{食|た}べる。",
+   "en": "I eat with chopsticks.",
+   "question": "What does the speaker use to eat?",
+   "choices": [
+    "A spoon",
+    "Chopsticks",
+    "Their hands"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{日本語|にほんご}で{話|はな}す。",
+   "en": "I speak in Japanese.",
+   "question": "Which language does the speaker use?",
+   "choices": [
+    "English",
+    "Japanese",
+    "Chinese"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{公園|こうえん}ではアイスを{買|か}う。",
+   "en": "At the park, I buy ice cream (as opposed to somewhere else).",
+   "question": "Where does the speaker buy ice cream?",
+   "choices": [
+    "At school",
+    "At the park",
+    "At home"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "ここでは{食|た}べない。",
+   "en": "I don't eat here.",
+   "question": "Where does the speaker not eat?",
+   "choices": [
+    "At school",
+    "Here",
+    "On the bus"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "ペンじゃない。",
+   "en": "It's not a pen.",
+   "question": "Is it a pen?",
+   "choices": [
+    "Yes, it is",
+    "No, it isn't",
+    "It was a pen"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{彼|かれ}は{友達|ともだち}で{学生|がくせい}だ。",
+   "en": "He is a friend and a student.",
+   "question": "What is he?",
+   "choices": [
+    "Only a friend",
+    "Both a friend and a student",
+    "Only a student"
+   ],
+   "answer": 1
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{公園|こうえん}で{食|た}べる。",
+    "en": "I eat at the park."
+   },
+   "b": {
+    "ja": "{公園|こうえん}では{食|た}べる。",
+    "en": "At the park, I eat (as opposed to elsewhere)."
+   },
+   "contrast": "で marks the place of eating; では makes the place a contrastive topic"
+  },
+  {
+   "a": {
+    "ja": "ペンだ。",
+    "en": "It's a pen."
+   },
+   "b": {
+    "ja": "ペンじゃない。",
+    "en": "It's not a pen."
+   },
+   "contrast": "affirmative vs negative"
+  },
+  {
+   "a": {
+    "ja": "{家|いえ}で{食|た}べる。",
+    "en": "I eat at home."
+   },
+   "b": {
+    "ja": "{家|いえ}では{食|た}べない。",
+    "en": "I don't eat at home (but I might eat elsewhere)."
+   },
+   "contrast": "positive location vs negated contrastive location"
+  },
+  {
+   "a": {
+    "ja": "{日本語|にほんご}で{話|はな}す。",
+    "en": "I speak in Japanese."
+   },
+   "b": {
+    "ja": "{日本語|にほんご}では{話|はな}さない。",
+    "en": "I don't speak in Japanese (but I might speak in another language)."
+   },
+   "contrast": "means vs negated contrastive means"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "バスで{行|い}く？",
+   "cue": "Say no, you go by train.",
+   "answers": [
+    "ううん、{電車|でんしゃ}で{行|い}く。",
+    "{電車|でんしゃ}で{行|い}く。"
+   ],
+   "target": "で (means)"
+  },
+  {
+   "partner": "{駅|えき}で{食|た}べる？",
+   "cue": "Say yes, you eat at the station.",
+   "answers": [
+    "うん、{駅|えき}で{食|た}べる。",
+    "{駅|えき}で{食|た}べる。"
+   ],
+   "target": "で (location)"
+  },
+  {
+   "partner": "{日本語|にほんご}で{話|はな}す？",
+   "cue": "Say no, you speak in English.",
+   "answers": [
+    "ううん、{英語|えいご}で{話|はな}す。",
+    "{英語|えいご}で{話|はな}す。"
+   ],
+   "target": "で (means)"
+  },
+  {
+   "partner": "ここで{食|た}べる？",
+   "cue": "Say no, you don't eat here.",
+   "answers": [
+    "ここでは{食|た}べない。"
+   ],
+   "target": "では (contrastive negative)"
+  },
+  {
+   "partner": "どこで{買|か}う？",
+   "cue": "Say you'll buy it at the park.",
+   "answers": [
+    "{公園|こうえん}で{買|か}う。"
+   ],
+   "target": "で (location)"
+  },
+  {
+   "partner": "これ、ペン？",
+   "cue": "Say it's not a pen.",
+   "answers": [
+    "ペンじゃない。"
+   ],
+   "target": "じゃない (negation)"
+  },
+  {
+   "partner": "{彼|かれ}は{学生|がくせい}？",
+   "cue": "Say he is not a student.",
+   "answers": [
+    "{彼|かれ}は{学生|がくせい}じゃない。",
+    "{彼|かれ}は{学生|がくせい}じゃないよ。"
+   ],
+   "target": "じゃない (negation)"
+  },
+  {
+   "partner": "{彼|かれ}は{友達|ともだち}？",
+   "cue": "Say he is a friend and a student.",
+   "answers": [
+    "{彼|かれ}は{友達|ともだち}で{学生|がくせい}だ。",
+    "うん、{彼|かれ}は{友達|ともだち}で{学生|がくせい}だよ。"
+   ],
+   "target": "で (conjunction / て form of だ)"
+  }
+ ],
+ "convo": {
+  "situation": "Your friend asks about your habits. Answer in casual Japanese.",
+  "partner_role": "a close friend",
+  "partner_plan": "Ask where the learner usually eats lunch, how they get there, and whether they eat at home. Create chances to use で for location/means, では for contrast, and じゃない for a negative reply.",
+  "opener": "いつもどこで{食|た}べる？",
+  "target": "で (location/means), では (contrast), じゃない (negation)"
+ },
+ "_review": {
+  "issues": [
+   "Changed the English gloss for 公園ではアイスを買う to show the contrastive meaning of では instead of a plain location statement.",
+   "Softened the English glosses for 家では食べない and 日本語では話さない so the contrast is implied as a possibility, not asserted as a definite fact.",
+   "Added natural casual reply alternatives with よ and うん where a friend would use sentence-final particles, especially for the negative and conjunction replies."
+  ],
+  "problems": [],
+  "tokens": 33844,
+  "seconds": 312
+ }
+}

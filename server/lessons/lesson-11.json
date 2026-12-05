@@ -1,0 +1,294 @@
+{
+ "id": "lesson-11",
+ "number": 11,
+ "title": "The て form as auxiliary and giving verbs",
+ "part": "Part 1: Getting Started",
+ "url": "https://yoku.bi/Section1/Part1/Lesson11.html",
+ "register": "casual",
+ "kind": "full",
+ "focus": "Notice who is doing the favor and for whom: てあげる means giving a favor to someone else, てもらう means the speaker receives a favor, and てくれる means someone gives a favor to the speaker. Pay attention to に and が.",
+ "vocab": [
+  {
+   "ja": "{私|わたし}",
+   "en": "I, me"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{写真|しゃしん}",
+   "en": "photo"
+  },
+  {
+   "ja": "{見|み}せる",
+   "en": "to show"
+  },
+  {
+   "ja": "{日本語|にほんご}",
+   "en": "Japanese language"
+  },
+  {
+   "ja": "{教|おし}える",
+   "en": "to teach, to tell"
+  },
+  {
+   "ja": "{父|ちち}",
+   "en": "father"
+  },
+  {
+   "ja": "{妹|いもうと}",
+   "en": "younger sister"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{読|よ}む",
+   "en": "to read"
+  },
+  {
+   "ja": "{母|はは}",
+   "en": "mother"
+  },
+  {
+   "ja": "{料理|りょうり}",
+   "en": "cooking, meal"
+  },
+  {
+   "ja": "{作|つく}る",
+   "en": "to make"
+  },
+  {
+   "ja": "{宿題|しゅくだい}",
+   "en": "homework"
+  },
+  {
+   "ja": "{手伝|てつだ}う",
+   "en": "to help"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{友達|ともだち}が{写真|しゃしん}を{見|み}せてくれた。",
+   "en": "My friend showed me the photo.",
+   "question": "Who showed the photo?",
+   "choices": [
+    "My friend",
+    "Me",
+    "My mother"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}は{父|ちち}に{日本語|にほんご}を{教|おし}えてもらった。",
+   "en": "I had my father teach me Japanese.",
+   "question": "Who did the teaching?",
+   "choices": [
+    "Me",
+    "My father",
+    "My friend"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{私|わたし}は{妹|いもうと}に{本|ほん}を{読|よ}んであげた。",
+   "en": "I read a book to my little sister.",
+   "question": "Who received the favor?",
+   "choices": [
+    "Me",
+    "My little sister",
+    "The book"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{母|はは}が{料理|りょうり}を{作|つく}ってくれた。",
+   "en": "My mother made me a meal.",
+   "question": "Who made the meal?",
+   "choices": [
+    "My mother",
+    "Me",
+    "My friend"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}は{友達|ともだち}に{宿題|しゅくだい}を{手伝|てつだ}ってもらった。",
+   "en": "I had my friend help me with homework.",
+   "question": "Who helped with the homework?",
+   "choices": [
+    "Me",
+    "My friend",
+    "Nobody"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{私|わたし}は{友達|ともだち}に{日本語|にほんご}を{教|おし}えてあげる。",
+   "en": "I'll teach my friend Japanese.",
+   "question": "Who will teach?",
+   "choices": [
+    "Me",
+    "My friend",
+    "My father"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{母|はは}が{本|ほん}を{読|よ}んでくれた。",
+   "en": "My mother read me a book.",
+   "question": "Who received the reading?",
+   "choices": [
+    "Me",
+    "My mother",
+    "My little sister"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}は{友達|ともだち}に{写真|しゃしん}を{見|み}せてもらった。",
+   "en": "I had my friend show me the photo.",
+   "question": "Who received the favor?",
+   "choices": [
+    "Me",
+    "My friend",
+    "The photo"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{私|わたし}は{友達|ともだち}に{日本語|にほんご}を{教|おし}えてあげた。",
+    "en": "I taught my friend Japanese."
+   },
+   "b": {
+    "ja": "{私|わたし}は{友達|ともだち}に{日本語|にほんご}を{教|おし}えてもらった。",
+    "en": "I had my friend teach me Japanese."
+   },
+   "contrast": "てあげる vs てもらう: doing the favor vs receiving it"
+  },
+  {
+   "a": {
+    "ja": "{友達|ともだち}が{写真|しゃしん}を{見|み}せてくれた。",
+    "en": "My friend showed me the photo."
+   },
+   "b": {
+    "ja": "{私|わたし}は{友達|ともだち}に{写真|しゃしん}を{見|み}せてもらった。",
+    "en": "I had my friend show me the photo."
+   },
+   "contrast": "てくれる vs てもらう: same event from the friend's side vs the speaker's side"
+  },
+  {
+   "a": {
+    "ja": "{母|はは}が{料理|りょうり}を{作|つく}ってくれた。",
+    "en": "My mother made me a meal."
+   },
+   "b": {
+    "ja": "{私|わたし}は{母|はは}に{料理|りょうり}を{作|つく}ってもらった。",
+    "en": "I had my mother make me a meal."
+   },
+   "contrast": "てくれる vs てもらう: someone did it for me vs I had someone do it"
+  },
+  {
+   "a": {
+    "ja": "{私|わたし}は{妹|いもうと}に{本|ほん}を{読|よ}んであげた。",
+    "en": "I read a book to my little sister."
+   },
+   "b": {
+    "ja": "{妹|いもうと}が{本|ほん}を{読|よ}んでくれた。",
+    "en": "My little sister read a book to me."
+   },
+   "contrast": "てあげる vs てくれる: I did for her vs she did for me"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "これ、{作|つく}ってくれたの？",
+   "cue": "Say yes, you made it for them.",
+   "answers": [
+    "うん、{作|つく}ってあげた。",
+    "{私|わたし}が{作|つく}ってあげた。"
+   ],
+   "target": "てあげた"
+  },
+  {
+   "partner": "{日本語|にほんご}、{教|おし}えてくれる？",
+   "cue": "Say you'll teach them.",
+   "answers": [
+    "いいよ、{教|おし}えてあげる。",
+    "{教|おし}えてあげる。"
+   ],
+   "target": "てあげる"
+  },
+  {
+   "partner": "{写真|しゃしん}、{見|み}せて。",
+   "cue": "Say you'll show them.",
+   "answers": [
+    "うん、{見|み}せてあげる。"
+   ],
+   "target": "てあげる"
+  },
+  {
+   "partner": "{宿題|しゅくだい}は？",
+   "cue": "Say you had your friend help you.",
+   "answers": [
+    "{友達|ともだち}に{手伝|てつだ}ってもらった。",
+    "{友達|ともだち}に{宿題|しゅくだい}を{手伝|てつだ}ってもらった。"
+   ],
+   "target": "てもらった"
+  },
+  {
+   "partner": "{日本語|にほんご}、{父|ちち}に{教|おし}えてもらった？",
+   "cue": "Say yes, your father taught you.",
+   "answers": [
+    "うん、{父|ちち}に{教|おし}えてもらった。"
+   ],
+   "target": "てもらった"
+  },
+  {
+   "partner": "それ、{母|はは}が{作|つく}ってくれたの？",
+   "cue": "Say yes, your mother made it for you.",
+   "answers": [
+    "うん、{母|はは}が{作|つく}ってくれた。"
+   ],
+   "target": "てくれた"
+  },
+  {
+   "partner": "これ、{読|よ}んでくれる？",
+   "cue": "Say you'll read it for them.",
+   "answers": [
+    "うん、{読|よ}んであげる。"
+   ],
+   "target": "てあげる"
+  },
+  {
+   "partner": "その{本|ほん}、{読|よ}んだ？",
+   "cue": "Say no, your friend read it to you.",
+   "answers": [
+    "いや、{友達|ともだち}が{読|よ}んでくれた。"
+   ],
+   "target": "てくれた"
+  }
+ ],
+ "convo": {
+  "situation": "You are talking with a friend about your Japanese homework.",
+  "partner_role": "friend",
+  "partner_plan": "Ask whether the learner got help with homework, then ask who helped. Later, ask the learner to teach you a little Japanese, so the learner can say 教えてあげる.",
+  "opener": "ねえ、{宿題|しゅくだい}、{手伝|てつだ}ってもらった？",
+  "target": "てあげる・てもらう・てくれる"
+ },
+ "_review": {
+  "issues": [
+   "Removed redundant 私に from several てくれる sentences because てくれる already marks the speaker as the recipient; e.g. 母が私に本を読んでくれた → 母が本を読んでくれた.",
+   "Changed several isolated example sentences from 私が to 私は for natural topic marking, especially with てもらう and てあげる; e.g. 私が友達に日本語を教えてもらった → 私は友達に日本語を教えてもらった.",
+   "Removed んだ from learner answer 友達に手伝ってもらったんだ because explanatory んだ is not covered in the listed lessons; replaced with 友達に宿題を手伝ってもらった."
+  ],
+  "problems": [],
+  "tokens": 36198,
+  "seconds": 316
+ }
+}

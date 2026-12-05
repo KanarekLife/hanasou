@@ -1,0 +1,296 @@
+{
+ "id": "lesson-14",
+ "number": 14,
+ "title": "Getting detailed with relative clauses",
+ "part": "Part 1: Getting Started",
+ "url": "https://yoku.bi/Section1/Part1/Lesson14.html",
+ "register": "casual",
+ "kind": "full",
+ "focus": "Practice making relative clauses that modify nouns: put a plain verb or past tense of だ directly before the noun. Notice how の can replace が inside a relative clause, and how changing tense or polarity changes the meaning.",
+ "vocab": [
+  {
+   "ja": "{私|わたし}",
+   "en": "I/me"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{人|ひと}",
+   "en": "person"
+  },
+  {
+   "ja": "{昨日|きのう}",
+   "en": "yesterday"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{料理|りょうり}",
+   "en": "dish/food"
+  },
+  {
+   "ja": "{作|つく}る",
+   "en": "to make"
+  },
+  {
+   "ja": "{読|よ}む",
+   "en": "to read"
+  },
+  {
+   "ja": "{買|か}う",
+   "en": "to buy"
+  },
+  {
+   "ja": "{来|く}る",
+   "en": "to come"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{見|み}る",
+   "en": "to see/watch"
+  },
+  {
+   "ja": "{面白|おもしろ}い",
+   "en": "interesting"
+  },
+  {
+   "ja": "{多|おお}い",
+   "en": "many"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{私|わたし}が{昨日|きのう}{見|み}た{映画|えいが}は{面白|おもしろ}かった。",
+   "en": "The movie I watched yesterday was interesting.",
+   "question": "Who watched the movie?",
+   "choices": [
+    "I",
+    "My friend",
+    "The movie"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "あれは{友達|ともだち}が{作|つく}った{料理|りょうり}だよ。",
+   "en": "That's a dish my friend made.",
+   "question": "What did the friend do?",
+   "choices": [
+    "Made the dish",
+    "Ate the dish",
+    "Bought the dish"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{本|ほん}は{私|わたし}の{読|よ}んだ{本|ほん}じゃない。",
+   "en": "This isn't the book I read.",
+   "question": "Did I read this book?",
+   "choices": [
+    "Yes",
+    "No",
+    "It doesn't say"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{昨日|きのう}{来|き}た{人|ひと}は{友達|ともだち}だ。",
+   "en": "The person who came yesterday is my friend.",
+   "question": "When did the person come?",
+   "choices": [
+    "Yesterday",
+    "Today",
+    "Tomorrow"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "あそこで{買|か}った{本|ほん}は{面白|おもしろ}かった。",
+   "en": "The book I bought there was interesting.",
+   "question": "Where did I buy the book?",
+   "choices": [
+    "There",
+    "At home",
+    "At school"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "これは{私|わたし}が{昨日|きのう}{作|つく}った{料理|りょうり}だよ。",
+   "en": "This is the dish I made yesterday.",
+   "question": "When did I make the dish?",
+   "choices": [
+    "Yesterday",
+    "Today",
+    "Tomorrow"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "よく{食|た}べる{人|ひと}は{多|おお}い。",
+   "en": "There are many people who eat often.",
+   "question": "What do many people do?",
+   "choices": [
+    "Eat often",
+    "Read often",
+    "Come often"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{私|わたし}が{昨日|きのう}{買|か}った{本|ほん}はこれだよ。",
+   "en": "The book I bought yesterday is this one.",
+   "question": "What did I buy yesterday?",
+   "choices": [
+    "A book",
+    "A movie",
+    "A dish"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "これは{私|わたし}が{昨日|きのう}{買|か}った{本|ほん}だよ。",
+    "en": "This is the book I bought yesterday."
+   },
+   "b": {
+    "ja": "これは{私|わたし}の{昨日|きのう}{買|か}った{本|ほん}だよ。",
+    "en": "This is the book I bought yesterday."
+   },
+   "contrast": "subject marker が vs の in relative clause"
+  },
+  {
+   "a": {
+    "ja": "これは{私|わたし}が{食|た}べる{料理|りょうり}だよ。",
+    "en": "This is the dish I eat."
+   },
+   "b": {
+    "ja": "これは{私|わたし}が{食|た}べた{料理|りょうり}だよ。",
+    "en": "This is the dish I ate."
+   },
+   "contrast": "present vs past verb in relative clause"
+  },
+  {
+   "a": {
+    "ja": "よく{食|た}べる{人|ひと}は{多|おお}い。",
+    "en": "There are many people who eat often."
+   },
+   "b": {
+    "ja": "よく{食|た}べない{人|ひと}は{多|おお}い。",
+    "en": "There are many people who don't eat often."
+   },
+   "contrast": "affirmative vs negative verb in relative clause"
+  },
+  {
+   "a": {
+    "ja": "{友達|ともだち}が{買|か}った{本|ほん}は{面白|おもしろ}い。",
+    "en": "The book my friend bought is interesting."
+   },
+   "b": {
+    "ja": "{友達|ともだち}の{買|か}った{本|ほん}は{面白|おもしろ}い。",
+    "en": "The book my friend bought is interesting."
+   },
+   "contrast": "subject marker が vs の in relative clause"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "この{映画|えいが}、{見|み}た？",
+   "cue": "Say that the movie you saw yesterday was interesting.",
+   "answers": [
+    "{私|わたし}が{昨日|きのう}{見|み}た{映画|えいが}は{面白|おもしろ}かった。",
+    "{私|わたし}の{昨日|きのう}{見|み}た{映画|えいが}は{面白|おもしろ}かった。"
+   ],
+   "target": "relative clause with past verb"
+  },
+  {
+   "partner": "あの{人|ひと}、{誰|だれ}？",
+   "cue": "Say that the person who came yesterday is your friend.",
+   "answers": [
+    "{昨日|きのう}{来|き}た{人|ひと}は{友達|ともだち}だ。"
+   ],
+   "target": "relative clause with past verb"
+  },
+  {
+   "partner": "その{本|ほん}、どこで{買|か}ったの？",
+   "cue": "Say that the book you bought there was interesting.",
+   "answers": [
+    "あそこで{買|か}った{本|ほん}は{面白|おもしろ}かった。",
+    "あそこで{買|か}った{本|ほん}、{面白|おもしろ}かった。"
+   ],
+   "target": "relative clause with location and past verb"
+  },
+  {
+   "partner": "この{料理|りょうり}、{誰|だれ}が{作|つく}ったの？",
+   "cue": "Say that this is the dish your friend made yesterday.",
+   "answers": [
+    "これは{友達|ともだち}が{昨日|きのう}{作|つく}った{料理|りょうり}だよ。",
+    "これは{友達|ともだち}の{昨日|きのう}{作|つく}った{料理|りょうり}だよ。"
+   ],
+   "target": "relative clause with transitive verb and subject が/の"
+  },
+  {
+   "partner": "この{料理|りょうり}、{食|た}べないの？",
+   "cue": "Say that you don't eat food your friend makes.",
+   "answers": [
+    "{友達|ともだち}が{作|つく}る{料理|りょうり}は{食|た}べない。",
+    "{友達|ともだち}の{作|つく}る{料理|りょうり}は{食|た}べない。"
+   ],
+   "target": "relative clause with present verb and negated main verb"
+  },
+  {
+   "partner": "あの{人|ひと}、{誰|だれ}？",
+   "cue": "Say that the person reading a book over there is your friend.",
+   "answers": [
+    "あそこで{本|ほん}を{読|よ}んでいる{人|ひと}は{友達|ともだち}だよ。"
+   ],
+   "target": "relative clause with ている"
+  },
+  {
+   "partner": "この{本|ほん}、{買|か}ったの？",
+   "cue": "Say that this is the book you bought yesterday.",
+   "answers": [
+    "これは{私|わたし}が{昨日|きのう}{買|か}った{本|ほん}だよ。",
+    "これは{私|わたし}の{昨日|きのう}{買|か}った{本|ほん}だよ。"
+   ],
+   "target": "relative clause with object head noun"
+  },
+  {
+   "partner": "この{本|ほん}、{誰|だれ}が{買|か}ったの？",
+   "cue": "Say that the person who bought this book is your friend.",
+   "answers": [
+    "この{本|ほん}を{買|か}った{人|ひと}は{友達|ともだち}だよ。",
+    "この{本|ほん}、{買|か}った{人|ひと}は{友達|ともだち}だよ。"
+   ],
+   "target": "relative clause with transitive verb and object"
+  }
+ ],
+ "convo": {
+  "situation": "You're chatting with a friend about things you did yesterday and things you like.",
+  "partner_role": "Your friend",
+  "partner_plan": "Ask what the learner did yesterday and what they thought of specific things (a movie, a book, a dish). When the learner mentions something, ask which one or who made it to encourage relative clause answers like 'the movie I saw yesterday' or 'the dish my friend made.'",
+  "opener": "{昨日|きのう}、{映画|えいが}、{見|み}た？",
+  "target": "relative clauses (e.g. {昨日|きのう}{見|み}た{映画|えいが}, {友達|ともだち}が{作|つく}った{料理|りょうり})"
+ },
+ "_review": {
+  "issues": [
+   "Fixed furigana markup in the vocab list for verbs so only the kanji is marked (e.g. {作|つく}る instead of {作る|つく}る).",
+   "Changed 友達だった to 友達だ in listen #4 and respond #2 because the person is still the speaker's friend; the past copula would imply they are no longer friends."
+  ],
+  "problems": [],
+  "tokens": 47396,
+  "seconds": 434
+ }
+}

@@ -1,0 +1,13 @@
+[project]
+name = "hanasou-server"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "authlib>=1.9.11",
+    "fastapi[standard]>=0.165.1",
+    "httpx>=0.29.0",
+    "itsdangerous>=2.2.0",
+    "pipecat-ai[elevenlabs,openai,websocket]>=1.18.0",
+    "pykakasi>=2.3.0",
+    "python-dotenv>=1.2.4",
+]

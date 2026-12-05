@@ -1,0 +1,305 @@
+{
+ "id": "lesson-08",
+ "number": 8,
+ "title": "い adjectives",
+ "part": "Part 1: Getting Started",
+ "url": "https://yoku.bi/Section1/Part1/Lesson8.html",
+ "register": "casual",
+ "kind": "full",
+ "focus": "Practice describing things with い adjectives in casual speech. Pay attention to the endings: -い for now, -かった for past, -くない for negative, and -くなかった for past negative, plus the special いい / よかった / よくない.",
+ "vocab": [
+  {
+   "ja": "{犬|いぬ}",
+   "en": "dog"
+  },
+  {
+   "ja": "{大|おお}きい",
+   "en": "big"
+  },
+  {
+   "ja": "{猫|ねこ}",
+   "en": "cat"
+  },
+  {
+   "ja": "{小|ちい}さい",
+   "en": "small"
+  },
+  {
+   "ja": "{料理|りょうり}",
+   "en": "food; dish; cuisine"
+  },
+  {
+   "ja": "{辛|から}い",
+   "en": "spicy"
+  },
+  {
+   "ja": "おいしい",
+   "en": "tasty; delicious"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{楽|たの}しい",
+   "en": "fun"
+  },
+  {
+   "ja": "{昨日|きのう}",
+   "en": "yesterday"
+  },
+  {
+   "ja": "{天気|てんき}",
+   "en": "weather"
+  },
+  {
+   "ja": "{店|みせ}",
+   "en": "shop"
+  },
+  {
+   "ja": "{高|たか}い",
+   "en": "expensive; high"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "いい",
+   "en": "good"
+  },
+  {
+   "ja": "{忙|いそが}しい",
+   "en": "busy"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "この{犬|いぬ}、{大|おお}きい。",
+   "en": "This dog is big.",
+   "question": "What size is the dog?",
+   "choices": [
+    "Big",
+    "Small",
+    "Unknown"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "この{犬|いぬ}、{大|おお}きかった。",
+   "en": "This dog was big.",
+   "question": "Is the speaker talking about now or before?",
+   "choices": [
+    "Now",
+    "Before"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "この{猫|ねこ}、{小|ちい}さくない。",
+   "en": "This cat is not small.",
+   "question": "What does the speaker say about the cat's size?",
+   "choices": [
+    "It is small",
+    "It is not small",
+    "It was small"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "この{猫|ねこ}、{小|ちい}さくなかった。",
+   "en": "This cat was not small.",
+   "question": "Was the cat small at the time the speaker is talking about?",
+   "choices": [
+    "Yes",
+    "No"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "この{料理|りょうり}、{辛|から}い。",
+   "en": "This food is spicy.",
+   "question": "How does the food taste?",
+   "choices": [
+    "Spicy",
+    "Not spicy",
+    "Sweet"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{映画|えいが}は{楽|たの}しかった。",
+   "en": "The movie was fun.",
+   "question": "Is the fun happening now or earlier?",
+   "choices": [
+    "Now",
+    "Earlier"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{昨日|きのう}の{天気|てんき}はよかった。",
+   "en": "Yesterday's weather was good.",
+   "question": "When was the weather good?",
+   "choices": [
+    "Yesterday",
+    "Today",
+    "Tomorrow"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "あの{店|みせ}、{高|たか}くないよ。",
+   "en": "That shop isn't expensive.",
+   "question": "Is that shop expensive?",
+   "choices": [
+    "Yes",
+    "No",
+    "It was"
+   ],
+   "answer": 1
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "この{犬|いぬ}、{大|おお}きい。",
+    "en": "This dog is big."
+   },
+   "b": {
+    "ja": "この{犬|いぬ}、{大|おお}きかった。",
+    "en": "This dog was big."
+   },
+   "contrast": "non-past vs past"
+  },
+  {
+   "a": {
+    "ja": "この{猫|ねこ}、{小|ちい}さくない。",
+    "en": "This cat is not small."
+   },
+   "b": {
+    "ja": "この{猫|ねこ}、{小|ちい}さくなかった。",
+    "en": "This cat was not small."
+   },
+   "contrast": "negative vs past negative"
+  },
+  {
+   "a": {
+    "ja": "この{本|ほん}、いい。",
+    "en": "This book is good."
+   },
+   "b": {
+    "ja": "この{本|ほん}、よかった。",
+    "en": "This book was good."
+   },
+   "contrast": "present vs past of いい"
+  },
+  {
+   "a": {
+    "ja": "あの{店|みせ}、{高|たか}い。",
+    "en": "That shop is expensive."
+   },
+   "b": {
+    "ja": "あの{店|みせ}、{高|たか}くない。",
+    "en": "That shop is not expensive."
+   },
+   "contrast": "positive vs negative"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "この{犬|いぬ}、{大|おお}きい？",
+   "cue": "Say it isn't big.",
+   "answers": [
+    "{大|おお}きくないよ。",
+    "{大|おお}きくない。"
+   ],
+   "target": "negative non-past い-adjective"
+  },
+  {
+   "partner": "{昨日|きのう}の{映画|えいが}、どうだった？",
+   "cue": "Say the movie was fun.",
+   "answers": [
+    "{楽|たの}しかったよ。",
+    "{楽|たの}しかった。"
+   ],
+   "target": "past い-adjective"
+  },
+  {
+   "partner": "あの{店|みせ}、{高|たか}かった？",
+   "cue": "Say it wasn't expensive.",
+   "answers": [
+    "{高|たか}くなかったよ。",
+    "{高|たか}くなかった。"
+   ],
+   "target": "past negative い-adjective"
+  },
+  {
+   "partner": "この{料理|りょうり}、{辛|から}い？",
+   "cue": "Say it isn't spicy.",
+   "answers": [
+    "{辛|から}くないよ。",
+    "{辛|から}くない。"
+   ],
+   "target": "negative non-past い-adjective"
+  },
+  {
+   "partner": "{昨日|きのう}の{天気|てんき}、どうだった？",
+   "cue": "Say it was good.",
+   "answers": [
+    "よかったよ。",
+    "よかった。"
+   ],
+   "target": "past of いい"
+  },
+  {
+   "partner": "この{本|ほん}、いい？",
+   "cue": "Say it isn't good.",
+   "answers": [
+    "よくないよ。",
+    "よくない。"
+   ],
+   "target": "negative of いい"
+  },
+  {
+   "partner": "その{猫|ねこ}、{小|ちい}さいね。",
+   "cue": "Agree: say yes, it's small.",
+   "answers": [
+    "うん、{小|ちい}さいよ。",
+    "うん、{小|ちい}さい。"
+   ],
+   "target": "positive non-past い-adjective"
+  },
+  {
+   "partner": "{今|いま}、{忙|いそが}しい？",
+   "cue": "Say you are busy.",
+   "answers": [
+    "{忙|いそが}しいよ。",
+    "{忙|いそが}しい。"
+   ],
+   "target": "positive non-past い-adjective"
+  }
+ ],
+ "convo": {
+  "situation": "You and a friend are talking about a movie you saw yesterday and the food you ate.",
+  "partner_role": "Your friend",
+  "partner_plan": "Ask the learner about yesterday's movie and food. Ask questions that invite descriptions with い adjectives, such as どうだった？, おいしかった？, 高かった？, 楽しかった？. If the learner gives only a short answer, ask for one more detail or contrast (e.g. 辛くなかった？).",
+  "opener": "{昨日|きのう}の{映画|えいが}、どうだった？",
+  "target": "past and negative い adjectives (e.g. 楽しかった, 高くなかった, よかった)"
+ },
+ "_review": {
+  "issues": [
+   "Replaced descriptive sentences using が (e.g. 犬が大きい, 料理が辛い) with は or topic-drop (犬は大きい, この料理、辛い) because が sounded more like an exhaustive-listing or focus answer, while the English called for a neutral topic statement.",
+   "Added おいしい to the vocab list because the convo partner_plan explicitly uses おいしかった and it is a core い adjective for food.",
+   "Updated the 料理 gloss to include 'dish' and changed the listen example to この料理、辛い so it clearly refers to the specific food being tasted.",
+   "Made the partner_plan example question forms explicit with question marks for clarity.",
+   "Marked missing furigana for 今 in respond[7].partner as {今|いま}.",
+   "Changed bare noun + は to casual topic-comment with この + comma in listen 1–4 and pairs 1–2 to match the specific 'the dog/cat' meaning and sound more natural.",
+   "Changed respond[2].partner from '昨日、映画どうだった？' to '昨日の映画、どうだった？' to ask specifically about yesterday's movie.",
+   "Updated English glosses for the changed Japanese lines to match 'this dog/cat' where applicable."
+  ],
+  "problems": [],
+  "tokens": 51154,
+  "seconds": 461
+ }
+}

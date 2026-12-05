@@ -1,0 +1,311 @@
+{
+ "id": "lesson-07",
+ "number": 7,
+ "title": "Negated verbs",
+ "part": "Part 1: Getting Started",
+ "url": "https://yoku.bi/Section1/Part1/Lesson7.html",
+ "register": "casual",
+ "kind": "full",
+ "focus": "Practice negating verbs in casual speech. Hear and use the negative forms of both ichidan (る→ない) and godan (u→a+ない, with う→わ) verbs in short, everyday sentences.",
+ "vocab": [
+  {
+   "ja": "{肉|にく}",
+   "en": "meat"
+  },
+  {
+   "ja": "{食|た}べる",
+   "en": "to eat"
+  },
+  {
+   "ja": "{日本語|にほんご}",
+   "en": "Japanese language"
+  },
+  {
+   "ja": "{話|はな}す",
+   "en": "to speak"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{見|み}る",
+   "en": "to see/watch"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{学校|がっこう}",
+   "en": "school"
+  },
+  {
+   "ja": "{行|い}く",
+   "en": "to go"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{読|よ}む",
+   "en": "to read"
+  },
+  {
+   "ja": "{明日|あした}",
+   "en": "tomorrow"
+  },
+  {
+   "ja": "{買い物|かいもの}",
+   "en": "shopping"
+  },
+  {
+   "ja": "{酒|さけ}",
+   "en": "alcohol/sake"
+  },
+  {
+   "ja": "{飲|の}む",
+   "en": "to drink"
+  },
+  {
+   "ja": "{買|か}う",
+   "en": "to buy"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{肉|にく}は{食|た}べないよ。",
+   "en": "I don't eat meat.",
+   "question": "Does the speaker eat meat?",
+   "choices": [
+    "Yes",
+    "No",
+    "Sometimes"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{彼|かれ}、{日本語|にほんご}{話|はな}さないよ。",
+   "en": "He doesn't speak Japanese.",
+   "question": "Does he speak Japanese?",
+   "choices": [
+    "Yes",
+    "No",
+    "He is Japanese"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{今日|きょう}、{映画|えいが}{見|み}ないよ。",
+   "en": "I'm not going to watch a movie today.",
+   "question": "Is the speaker going to watch a movie today?",
+   "choices": [
+    "Yes",
+    "No",
+    "Not sure"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{友達|ともだち}、{学校|がっこう}{行|い}かないよ。",
+   "en": "My friend doesn't go to school.",
+   "question": "Does the friend go to school?",
+   "choices": [
+    "Yes",
+    "No",
+    "Every day"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{本|ほん}は{読|よ}まないよ。",
+   "en": "I don't read books.",
+   "question": "What does the speaker not do?",
+   "choices": [
+    "Read books",
+    "Watch movies",
+    "Eat meat"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{彼女|かのじょ}、{英語|えいご}{話|はな}さないよね。",
+   "en": "She doesn't speak English, right?",
+   "question": "Does she speak English?",
+   "choices": [
+    "Yes",
+    "No",
+    "She is English"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{明日|あした}、{買い物|かいもの}{行|い}かないよ。",
+   "en": "I'm not going shopping tomorrow.",
+   "question": "Is the speaker going shopping tomorrow?",
+   "choices": [
+    "Yes",
+    "No",
+    "Maybe"
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{父|ちち}、{酒|さけ}{飲|の}まないよ。",
+   "en": "My father doesn't drink alcohol.",
+   "question": "Does the father drink alcohol?",
+   "choices": [
+    "Yes",
+    "No",
+    "He is thirsty"
+   ],
+   "answer": 1
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{私|わたし}は{肉|にく}を{食|た}べる。",
+    "en": "I eat meat."
+   },
+   "b": {
+    "ja": "{私|わたし}は{肉|にく}を{食|た}べない。",
+    "en": "I don't eat meat."
+   },
+   "contrast": "affirmative vs negative"
+  },
+  {
+   "a": {
+    "ja": "{彼|かれ}は{日本語|にほんご}を{話|はな}す。",
+    "en": "He speaks Japanese."
+   },
+   "b": {
+    "ja": "{彼|かれ}は{日本語|にほんご}を{話|はな}さない。",
+    "en": "He doesn't speak Japanese."
+   },
+   "contrast": "affirmative vs negative"
+  },
+  {
+   "a": {
+    "ja": "{私|わたし}は{本|ほん}を{買|か}う。",
+    "en": "I buy books."
+   },
+   "b": {
+    "ja": "{私|わたし}は{本|ほん}を{買|か}わない。",
+    "en": "I don't buy books."
+   },
+   "contrast": "affirmative vs negative (godan う→わ exception)"
+  },
+  {
+   "a": {
+    "ja": "{友達|ともだち}は{学校|がっこう}に{行|く}。",
+    "en": "My friend goes to school."
+   },
+   "b": {
+    "ja": "{友達|ともだち}は{学校|がっこう}に{行|か}ない。",
+    "en": "My friend doesn't go to school."
+   },
+   "contrast": "affirmative vs negative"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{肉|にく}、{食|た}べる？",
+   "cue": "Say you don't eat meat.",
+   "answers": [
+    "{食|た}べない。",
+    "{食|た}べないよ。",
+    "{肉|にく}は{食|た}べない。"
+   ],
+   "target": "negative ichidan (る→ない)"
+  },
+  {
+   "partner": "{日本語|にほんご}を{話|はな}す？",
+   "cue": "Say you don't speak Japanese.",
+   "answers": [
+    "{話|はな}さない。",
+    "{日本語|にほんご}は{話|はな}さない。",
+    "{話|はな}さないよ。"
+   ],
+   "target": "negative godan (す→さ)"
+  },
+  {
+   "partner": "{今日|きょう}、{映画|えいが}を{見|み}る？",
+   "cue": "Say you are not going to watch a movie today.",
+   "answers": [
+    "{見|み}ない。",
+    "{今日|きょう}は{見|み}ない。",
+    "{映画|えいが}は{見|み}ない。"
+   ],
+   "target": "negative ichidan (る→ない)"
+  },
+  {
+   "partner": "{明日|あした}、{買い物|かいもの}に{行|く}？",
+   "cue": "Say you are not going shopping tomorrow.",
+   "answers": [
+    "{行|い}かない。",
+    "{買い物|かいもの}には{行|い}かない。",
+    "{明日|あした}は{行|い}かない。"
+   ],
+   "target": "negative godan (く→か)"
+  },
+  {
+   "partner": "{酒|さけ}、{飲|の}む？",
+   "cue": "Say you don't drink alcohol.",
+   "answers": [
+    "{飲|の}まない。",
+    "{酒|さけ}は{飲|の}まない。",
+    "{飲|の}まないよ。"
+   ],
+   "target": "negative godan (む→ま)"
+  },
+  {
+   "partner": "{本|ほん}を{読|よ}む？",
+   "cue": "Say you don't read books.",
+   "answers": [
+    "{読|よ}まない。",
+    "{本|ほん}は{読|よ}まない。",
+    "{読|よ}まないよ。"
+   ],
+   "target": "negative godan (む→ま)"
+  },
+  {
+   "partner": "{彼|かれ}は{英語|えいご}を{話|はな}す？",
+   "cue": "Say he doesn't speak English.",
+   "answers": [
+    "{話|はな}さない。",
+    "{彼|かれ}は{話|はな}さない。",
+    "{話|はな}さないよ。"
+   ],
+   "target": "negative godan (す→さ)"
+  },
+  {
+   "partner": "{友達|ともだち}は{学校|がっこう}に{行|く}？",
+   "cue": "Say your friend doesn't go to school.",
+   "answers": [
+    "{行|い}かない。",
+    "{友達|ともだち}は{行|い}かない。",
+    "{学校|がっこう}には{行|い}かない。"
+   ],
+   "target": "negative godan (く→か)"
+  }
+ ],
+ "convo": {
+  "situation": "You're talking with a friend about your likes and habits. Your friend will ask you some yes/no questions.",
+  "partner_role": "A curious friend",
+  "partner_plan": "Ask questions about things the learner might not do (e.g., eat meat, watch movies, read books, drink alcohol, go shopping) to elicit negative answers. Use casual Japanese, short yes/no questions. If the learner gives a negative answer, acknowledge and maybe ask another question. Keep it to 3-5 turns.",
+  "opener": "{肉|にく}、{食|た}べる？",
+  "target": "Negated verbs (e.g., {食|た}べない, {見|み}ない)"
+ },
+ "_review": {
+  "issues": [
+   "Added the missing verb 買う to the vocab list because it appears in pair 3 but was not listed.",
+   "Made listen sentences more casual and natural: removed overused subjects/particles, used は where natural for negative statements, and added sentence-final particles よ/よね.",
+   "Fixed furigana markup in the convo target: marked 食べない and 見ない as {食|た}べない and {見|み}ない."
+  ],
+  "problems": [],
+  "tokens": 35671,
+  "seconds": 334
+ }
+}

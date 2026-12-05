@@ -1,0 +1,287 @@
+{
+ "id": "lesson-01",
+ "number": 1,
+ "title": "State of being with だ and です",
+ "part": "Part 1: Getting Started",
+ "url": "https://yoku.bi/Section1/Part1/Lesson1.html",
+ "register": "casual",
+ "kind": "full",
+ "focus": "Notice how the copula comes after the word it describes and changes for past (だった) and negative (じゃない) in casual speech. Practice hearing and saying simple 'A is B' statements in real mini-conversations.",
+ "vocab": [
+  {
+   "ja": "{犬|いぬ}",
+   "en": "dog"
+  },
+  {
+   "ja": "{猫|ねこ}",
+   "en": "cat"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{学生|がくせい}",
+   "en": "student"
+  },
+  {
+   "ja": "{友達|ともだち}",
+   "en": "friend"
+  },
+  {
+   "ja": "{先生|せんせい}",
+   "en": "teacher"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "{日本|にほん}",
+   "en": "Japan"
+  },
+  {
+   "ja": "{昨日|きのう}",
+   "en": "yesterday"
+  },
+  {
+   "ja": "{水|みず}",
+   "en": "water"
+  },
+  {
+   "ja": "{人|ひと}",
+   "en": "person"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{犬|いぬ}だ。",
+   "en": "It's a dog.",
+   "question": "Is the speaker saying it is a dog now, it was a dog before, or it is not a dog?",
+   "choices": [
+    "It is a dog now.",
+    "It was a dog before.",
+    "It is not a dog."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{猫|ねこ}じゃない。",
+   "en": "It's not a cat.",
+   "question": "Is the speaker saying it is a cat now, it was a cat before, or it is not a cat?",
+   "choices": [
+    "It is a cat now.",
+    "It was a cat before.",
+    "It is not a cat."
+   ],
+   "answer": 2
+  },
+  {
+   "ja": "{友達|ともだち}だった。",
+   "en": "He was a friend.",
+   "question": "Is the speaker talking about now or before?",
+   "choices": [
+    "He is a friend now.",
+    "He was a friend before.",
+    "He is not a friend."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{学生|がくせい}だ。",
+   "en": "I'm a student.",
+   "question": "Is the speaker saying this about now or before?",
+   "choices": [
+    "The speaker is a student now.",
+    "The speaker was a student before.",
+    "The speaker is not a student."
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{先生|せんせい}じゃない。",
+   "en": "I'm not a teacher.",
+   "question": "What does the speaker say about being a teacher?",
+   "choices": [
+    "The speaker is a teacher now.",
+    "The speaker was a teacher before.",
+    "The speaker is not a teacher."
+   ],
+   "answer": 2
+  },
+  {
+   "ja": "{昨日|きのう}だった。",
+   "en": "It was yesterday.",
+   "question": "Is the speaker talking about today, yesterday, or saying it isn't yesterday?",
+   "choices": [
+    "It is today.",
+    "It was yesterday.",
+    "It is not yesterday."
+   ],
+   "answer": 1
+  },
+  {
+   "ja": "{映画|えいが}じゃない。",
+   "en": "It's not a movie.",
+   "question": "Is the speaker saying it is a movie now, it was a movie before, or it is not a movie?",
+   "choices": [
+    "It is a movie now.",
+    "It was a movie before.",
+    "It is not a movie."
+   ],
+   "answer": 2
+  },
+  {
+   "ja": "{本|ほん}だ。",
+   "en": "It's a book.",
+   "question": "Is the speaker saying it is a book now, it was a book before, or it is not a book?",
+   "choices": [
+    "It is a book now.",
+    "It was a book before.",
+    "It is not a book."
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "{犬|いぬ}だ。",
+    "en": "It's a dog."
+   },
+   "b": {
+    "ja": "{犬|いぬ}じゃない。",
+    "en": "It's not a dog."
+   },
+   "contrast": "affirmative vs negative"
+  },
+  {
+   "a": {
+    "ja": "{友達|ともだち}だ。",
+    "en": "He is a friend."
+   },
+   "b": {
+    "ja": "{友達|ともだち}だった。",
+    "en": "He was a friend."
+   },
+   "contrast": "non-past vs past"
+  },
+  {
+   "a": {
+    "ja": "{学生|がくせい}だ。",
+    "en": "I'm a student."
+   },
+   "b": {
+    "ja": "{学生|がくせい}だった。",
+    "en": "I was a student."
+   },
+   "contrast": "non-past vs past"
+  },
+  {
+   "a": {
+    "ja": "{本|ほん}だ。",
+    "en": "It's a book."
+   },
+   "b": {
+    "ja": "{本|ほん}じゃない。",
+    "en": "It's not a book."
+   },
+   "contrast": "affirmative vs negative"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "これ、{犬|いぬ}？",
+   "cue": "Say it's not a dog, it's a cat.",
+   "answers": [
+    "{犬|いぬ}じゃない。{猫|ねこ}だ。",
+    "{犬|いぬ}じゃないよ。{猫|ねこ}だよ。"
+   ],
+   "target": "negative + affirmative state-of-being"
+  },
+  {
+   "partner": "それ、{本|ほん}？",
+   "cue": "Say it's a book.",
+   "answers": [
+    "{本|ほん}だ。",
+    "{本|ほん}だよ。"
+   ],
+   "target": "affirmative だ"
+  },
+  {
+   "partner": "あの{人|ひと}、{先生|せんせい}だった？",
+   "cue": "Say that person was a teacher.",
+   "answers": [
+    "{先生|せんせい}だった。",
+    "{先生|せんせい}だったよ。"
+   ],
+   "target": "past だった"
+  },
+  {
+   "partner": "それ、{映画|えいが}だった？",
+   "cue": "Say it was a movie.",
+   "answers": [
+    "{映画|えいが}だった。",
+    "{映画|えいが}だったよ。"
+   ],
+   "target": "past だった"
+  },
+  {
+   "partner": "その{人|ひと}、{友達|ともだち}？",
+   "cue": "Say he's a friend.",
+   "answers": [
+    "{友達|ともだち}だ。",
+    "{友達|ともだち}だよ。"
+   ],
+   "target": "affirmative だ"
+  },
+  {
+   "partner": "これ、{水|みず}？",
+   "cue": "Say it's not water.",
+   "answers": [
+    "{水|みず}じゃない。",
+    "{水|みず}じゃないよ。"
+   ],
+   "target": "negative じゃない"
+  },
+  {
+   "partner": "あの{人|ひと}、{学生|がくせい}？",
+   "cue": "Say that person is not a student.",
+   "answers": [
+    "{学生|がくせい}じゃない。",
+    "{学生|がくせい}じゃないよ。"
+   ],
+   "target": "negative じゃない"
+  },
+  {
+   "partner": "それ、{日本|にほん}の{本|ほん}だった？",
+   "cue": "Say it was a Japanese book.",
+   "answers": [
+    "{日本|にほん}の{本|ほん}だった。",
+    "{日本|にほん}の{本|ほん}だったよ。"
+   ],
+   "target": "past だった with の"
+  }
+ ],
+ "convo": {
+  "situation": "You are looking at old photos with a friend.",
+  "partner_role": "Your friend",
+  "partner_plan": "Ask casual yes/no questions about the photos (e.g. 'Is this person a friend?', 'Was that your teacher?', 'Is this a dog?') to encourage answers with だ, じゃない, and だった.",
+  "opener": "この{人|ひと}、{友達|ともだち}？",
+  "target": "state-of-being (だ, じゃない, だった)"
+ },
+ "_review": {
+  "issues": [
+   "Changed respond partner line for the teacher item from present tense 'あの人、先生？' to 'あの人、先生だった？' so the partner question matches the past-tense cue and is a natural yes/no question about old photos.",
+   "Changed respond partner line for the movie item from '昨日、映画？' (missing past copula and unnatural) to 'それ、映画だった？' so the question naturally calls for a past state-of-being answer.",
+   "Changed respond partner line for the Japanese book item from present tense 'それ、日本の本？' to 'それ、日本の本だった？' so the cue and answer align in tense and the conversation sounds natural.",
+   "Added missing furigana for 人 in respond[2].partner (あの人 -> あの{人|ひと}).",
+   "Changed listen question for 猫じゃない from 'What is the speaker saying about the cat?' to 'Is the speaker saying it is a cat now, it was a cat before, or it is not a cat?' for clarity and consistency.",
+   "Changed listen question for 映画じゃない from 'What is the speaker saying about the movie?' to 'Is the speaker saying it is a movie now, it was a movie before, or it is not a movie?' for clarity and consistency.",
+   "Changed listen question for 本だ to include 'before' in second option for grammatical parallelism."
+  ],
+  "problems": [],
+  "tokens": 36086,
+  "seconds": 292
+ }
+}

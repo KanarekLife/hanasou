@@ -1,0 +1,300 @@
+{
+ "id": "lesson-17",
+ "number": 17,
+ "title": "Basic politeness and ます form",
+ "part": "Part 1: Getting Started",
+ "url": "https://yoku.bi/Section1/Part1/Lesson17.html",
+ "register": "polite",
+ "kind": "full",
+ "focus": "Practice the polite ます form of verbs. Pay attention to how the ending changes to show non-past, past, negative, and negative past.",
+ "vocab": [
+  {
+   "ja": "{食|た}べます",
+   "en": "eat"
+  },
+  {
+   "ja": "{飲|の}みます",
+   "en": "drink"
+  },
+  {
+   "ja": "{見|み}ます",
+   "en": "see/watch"
+  },
+  {
+   "ja": "{行|い}きます",
+   "en": "go"
+  },
+  {
+   "ja": "{買|か}います",
+   "en": "buy"
+  },
+  {
+   "ja": "{勉強|べんきょう}します",
+   "en": "study"
+  },
+  {
+   "ja": "{起|お}きます",
+   "en": "wake up / get up"
+  },
+  {
+   "ja": "{本|ほん}",
+   "en": "book"
+  },
+  {
+   "ja": "{映画|えいが}",
+   "en": "movie"
+  },
+  {
+   "ja": "コーヒー",
+   "en": "coffee"
+  },
+  {
+   "ja": "パン",
+   "en": "bread"
+  },
+  {
+   "ja": "{朝|あさ}",
+   "en": "morning"
+  },
+  {
+   "ja": "{昨日|きのう}",
+   "en": "yesterday"
+  },
+  {
+   "ja": "{駅|えき}",
+   "en": "station"
+  },
+  {
+   "ja": "{電車|でんしゃ}",
+   "en": "train"
+  }
+ ],
+ "listen": [
+  {
+   "ja": "{毎朝|まいあさ}パンを{食|た}べます。",
+   "en": "I eat bread every morning.",
+   "question": "When does the speaker eat bread?",
+   "choices": [
+    "Every morning",
+    "Yesterday",
+    "Never"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{昨日|きのう}{映画|えいが}を{見|み}ました。",
+   "en": "I watched a movie yesterday.",
+   "question": "When did the speaker watch a movie?",
+   "choices": [
+    "Yesterday",
+    "Tomorrow",
+    "Now"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "コーヒーを{飲|の}みません。",
+   "en": "I don't drink coffee.",
+   "question": "Does the speaker drink coffee?",
+   "choices": [
+    "No",
+    "Yes, often",
+    "Yes, sometimes"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{昨日|きのう}テレビを{見|み}ませんでした。",
+   "en": "I did not watch TV yesterday.",
+   "question": "Did the speaker watch TV yesterday?",
+   "choices": [
+    "No",
+    "Yes",
+    "Maybe"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{日曜日|にちようび}に{友達|ともだち}に{会|あ}います。",
+   "en": "I will meet a friend on Sunday.",
+   "question": "When will the speaker meet a friend?",
+   "choices": [
+    "Sunday",
+    "Monday",
+    "Tuesday"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{駅|えき}へ{行|い}きません。",
+   "en": "I won't go to the station.",
+   "question": "Where will the speaker not go?",
+   "choices": [
+    "The station",
+    "The school",
+    "The park"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "お{茶|ちゃ}を{買|か}いました。",
+   "en": "I bought tea.",
+   "question": "What did the speaker buy?",
+   "choices": [
+    "Tea",
+    "Coffee",
+    "Bread"
+   ],
+   "answer": 0
+  },
+  {
+   "ja": "{日本語|にほんご}を{勉強|べんきょう}します。",
+   "en": "I study Japanese.",
+   "question": "What does the speaker study?",
+   "choices": [
+    "Japanese",
+    "English",
+    "Math"
+   ],
+   "answer": 0
+  }
+ ],
+ "pairs": [
+  {
+   "a": {
+    "ja": "パンを{食|た}べます。",
+    "en": "I eat bread."
+   },
+   "b": {
+    "ja": "パンを{食|た}べました。",
+    "en": "I ate bread."
+   },
+   "contrast": "non-past vs past"
+  },
+  {
+   "a": {
+    "ja": "{映画|えいが}を{見|み}ません。",
+    "en": "I don't watch movies."
+   },
+   "b": {
+    "ja": "{映画|えいが}を{見|み}ませんでした。",
+    "en": "I didn't watch a movie."
+   },
+   "contrast": "negative non-past vs negative past"
+  },
+  {
+   "a": {
+    "ja": "コーヒーを{飲|の}みます。",
+    "en": "I drink coffee."
+   },
+   "b": {
+    "ja": "コーヒーを{飲|の}みません。",
+    "en": "I don't drink coffee."
+   },
+   "contrast": "affirmative vs negative non-past"
+  },
+  {
+   "a": {
+    "ja": "{駅|えき}へ{行|い}きます。",
+    "en": "I go to the station."
+   },
+   "b": {
+    "ja": "{駅|えき}へ{行|い}きました。",
+    "en": "I went to the station."
+   },
+   "contrast": "non-past vs past"
+  }
+ ],
+ "respond": [
+  {
+   "partner": "{毎晩|まいばん}テレビを{見|み}ますか。",
+   "cue": "Say yes, you watch TV every evening.",
+   "answers": [
+    "はい、{毎晩|まいばん}テレビを{見|み}ます。",
+    "はい、{毎晩|まいばん}{見|み}ます。"
+   ],
+   "target": "ます non-past"
+  },
+  {
+   "partner": "{週末|しゅうまつ}は{何|なに}をしましたか。",
+   "cue": "Say you watched a movie.",
+   "answers": [
+    "{映画|えいが}を{見|み}ました。"
+   ],
+   "target": "ました past"
+  },
+  {
+   "partner": "コーヒーを{飲|の}みますか。",
+   "cue": "Say no, you don't drink coffee.",
+   "answers": [
+    "いいえ、コーヒーを{飲|の}みません。",
+    "いいえ、コーヒーは{飲|の}みません。",
+    "いいえ、{飲|の}みません。"
+   ],
+   "target": "ません negative"
+  },
+  {
+   "partner": "{昨日|きのう}、{本|ほん}を{読|よ}みましたか。",
+   "cue": "Say you didn't read a book yesterday.",
+   "answers": [
+    "いいえ、{昨日|きのう}{本|ほん}を{読|よ}みませんでした。",
+    "いいえ、{昨日|きのう}は{本|ほん}を{読|よ}みませんでした。",
+    "いいえ、{本|ほん}は{読|よ}みませんでした。",
+    "いいえ、{読|よ}みませんでした。"
+   ],
+   "target": "ませんでした negative past"
+  },
+  {
+   "partner": "{毎朝|まいあさ}{何時|なんじ}に{起|お}きますか。",
+   "cue": "Say you wake up at seven o'clock.",
+   "answers": [
+    "{七時|しちじ}に{起|お}きます。",
+    "7{時|じ}に{起|お}きます。"
+   ],
+   "target": "起きます"
+  },
+  {
+   "partner": "{何|なに}を{買|か}いますか。",
+   "cue": "Say you will buy a book.",
+   "answers": [
+    "{本|ほん}を{買|か}います。"
+   ],
+   "target": "買います"
+  },
+  {
+   "partner": "{電車|でんしゃ}で{会社|かいしゃ}へ{行|い}きますか。",
+   "cue": "Say yes, you go to work by train.",
+   "answers": [
+    "はい、{電車|でんしゃ}で{会社|かいしゃ}へ{行|い}きます。",
+    "はい、{電車|でんしゃ}で{行|い}きます。"
+   ],
+   "target": "行きます + で"
+  },
+  {
+   "partner": "{日本語|にほんご}を{勉強|べんきょう}しますか。",
+   "cue": "Say yes, you study Japanese.",
+   "answers": [
+    "はい、{日本語|にほんご}を{勉強|べんきょう}します。",
+    "はい、{勉強|べんきょう}します。"
+   ],
+   "target": "します"
+  }
+ ],
+ "convo": {
+  "situation": "You are chatting with a colleague during a lunch break at work.",
+  "partner_role": "colleague",
+  "partner_plan": "Ask what the learner did last weekend, then ask about daily routines like breakfast, TV, and coffee. React naturally and ask one follow-up question; create chances for the learner to use ました, ます, ません, and ませんでした.",
+  "opener": "{週末|しゅうまつ}は{何|なに}をしましたか。",
+  "target": "ます forms (non-past, past, negative, negative past)"
+ },
+ "_review": {
+  "issues": [
+   "Changed the English gloss for the negative past pair from 'I didn't watch movies' to 'I didn't watch a movie' to sound more natural and better match the Japanese.",
+   "Changed the listen gloss from 'I will meet my friend on Sunday' to 'I will meet a friend on Sunday' because the Japanese says 友達 without a possessive.",
+   "Added common natural alternative answers to the respond section."
+  ],
+  "problems": [],
+  "tokens": 30160,
+  "seconds": 257
+ }
+}

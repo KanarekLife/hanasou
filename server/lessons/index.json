@@ -1,0 +1,514 @@
+[
+ {
+  "id": "lesson-00",
+  "number": 0,
+  "title": "The anatomy of Japanese sentences",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson0.html",
+  "available": false
+ },
+ {
+  "id": "lesson-01",
+  "number": 1,
+  "title": "State of being with だ and です",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson1.html",
+  "available": true
+ },
+ {
+  "id": "lesson-02",
+  "number": 2,
+  "title": "Nouns, pronouns",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson2.html",
+  "available": false
+ },
+ {
+  "id": "lesson-03",
+  "number": 3,
+  "title": "Particles and grammatical case",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson3.html",
+  "available": true
+ },
+ {
+  "id": "lesson-04",
+  "number": 4,
+  "title": "Verbs",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson4.html",
+  "available": false
+ },
+ {
+  "id": "lesson-05",
+  "number": 5,
+  "title": "Possession and attributes with の",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson5.html",
+  "available": false
+ },
+ {
+  "id": "lesson-06",
+  "number": 6,
+  "title": "Particles に, へ, and から",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson6.html",
+  "available": false
+ },
+ {
+  "id": "lesson-07",
+  "number": 7,
+  "title": "Negated verbs",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson7.html",
+  "available": false
+ },
+ {
+  "id": "lesson-08",
+  "number": 8,
+  "title": "い adjectives",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson8.html",
+  "available": false
+ },
+ {
+  "id": "lesson-09",
+  "number": 9,
+  "title": "Past verbs",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson9.html",
+  "available": false
+ },
+ {
+  "id": "lesson-10",
+  "number": 10,
+  "title": "The て form",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson10.html",
+  "available": false
+ },
+ {
+  "id": "lesson-11",
+  "number": 11,
+  "title": "The て form as auxiliary and giving verbs",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson11.html",
+  "available": false
+ },
+ {
+  "id": "lesson-12",
+  "number": 12,
+  "title": "Soft requests with てください and the imperative form",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson12.html",
+  "available": false
+ },
+ {
+  "id": "lesson-13",
+  "number": 13,
+  "title": "The で particle, では and じゃ",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson13.html",
+  "available": false
+ },
+ {
+  "id": "lesson-14",
+  "number": 14,
+  "title": "Getting detailed with relative clauses",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson14.html",
+  "available": false
+ },
+ {
+  "id": "lesson-15",
+  "number": 15,
+  "title": "な adjectives",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson15.html",
+  "available": false
+ },
+ {
+  "id": "lesson-16",
+  "number": 16,
+  "title": "Irregular and する verbs",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson16.html",
+  "available": false
+ },
+ {
+  "id": "lesson-17",
+  "number": 17,
+  "title": "Basic politeness and ます form",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson17.html",
+  "available": true
+ },
+ {
+  "id": "lesson-18",
+  "number": 18,
+  "title": "Existence with いる and ある plus である",
+  "part": "Part 1: Getting Started",
+  "url": "https://yoku.bi/Section1/Part1/Lesson18.html",
+  "available": false
+ },
+ {
+  "id": "lesson-19",
+  "number": 19,
+  "title": "Questions with か",
+  "part": "Part 2: Getting Going",
+  "url": "https://yoku.bi/Section1/Part2/Lesson19.html",
+  "available": false
+ },
+ {
+  "id": "lesson-20",
+  "number": 20,
+  "title": "Questions with の and explanatory のだ",
+  "part": "Part 2: Getting Going",
+  "url": "https://yoku.bi/Section1/Part2/Lesson20.html",
+  "available": false
+ },
+ {
+  "id": "lesson-21",
+  "number": 21,
+  "title": "Getting more with も and と",
+  "part": "Part 2: Getting Going",
+  "url": "https://yoku.bi/Section1/Part2/Lesson21.html",
+  "available": false
+ },
+ {
+  "id": "lesson-22",
+  "number": 22,
+  "title": "Enduring actions and state with ている and てある",
+  "part": "Part 2: Getting Going",
+  "url": "https://yoku.bi/Section1/Part2/Lesson22.html",
+  "available": false
+ },
+ {
+  "id": "lesson-23",
+  "number": 23,
+  "title": "Demonstratives with こそあど words",
+  "part": "Part 2: Getting Going",
+  "url": "https://yoku.bi/Section1/Part2/Lesson23.html",
+  "available": false
+ },
+ {
+  "id": "lesson-24",
+  "number": 24,
+  "title": "Passive form and transitive pairs",
+  "part": "Part 2: Getting Going",
+  "url": "https://yoku.bi/Section1/Part2/Lesson24.html",
+  "available": false
+ },
+ {
+  "id": "lesson-25",
+  "number": 25,
+  "title": "Potential form and できる",
+  "part": "Part 2: Getting Going",
+  "url": "https://yoku.bi/Section1/Part2/Lesson25.html",
+  "available": false
+ },
+ {
+  "id": "lesson-26",
+  "number": 26,
+  "title": "Expressing volition and desire with たい and ほしい",
+  "part": "Part 2: Getting Going",
+  "url": "https://yoku.bi/Section1/Part2/Lesson26.html",
+  "available": false
+ },
+ {
+  "id": "lesson-27",
+  "number": 27,
+  "title": "Saying \"if\" and \"when\" with the four conditionals",
+  "part": "Part 2: Getting Going",
+  "url": "https://yoku.bi/Section1/Part2/Lesson27.html",
+  "available": false
+ },
+ {
+  "id": "lesson-28",
+  "number": 28,
+  "title": "Verbs Review",
+  "part": "Part 2: Getting Going",
+  "url": "https://yoku.bi/Section1/Part2/Lesson28.html",
+  "available": false
+ },
+ {
+  "id": "lesson-29",
+  "number": 29,
+  "title": "Sentence ending particles with ね, な, よ, ぞ, ぜ, わ",
+  "part": "Part 3: Growing Our Sentences",
+  "url": "https://yoku.bi/Section2/Part3/Lesson29.html",
+  "available": false
+ },
+ {
+  "id": "lesson-30",
+  "number": 30,
+  "title": "Quotes with と, って, and という",
+  "part": "Part 3: Growing Our Sentences",
+  "url": "https://yoku.bi/Section2/Part3/Lesson30.html",
+  "available": false
+ },
+ {
+  "id": "lesson-31",
+  "number": 31,
+  "title": "Adverbs",
+  "part": "Part 3: Growing Our Sentences",
+  "url": "https://yoku.bi/Section2/Part3/Lesson31.html",
+  "available": false
+ },
+ {
+  "id": "lesson-32",
+  "number": 32,
+  "title": "Asking kindly with なさい and prohibition with な",
+  "part": "Part 3: Growing Our Sentences",
+  "url": "https://yoku.bi/Section2/Part3/Lesson32.html",
+  "available": false
+ },
+ {
+  "id": "lesson-33",
+  "number": 33,
+  "title": "Question words: なに, だれ, どれ, いつ, etc",
+  "part": "Part 3: Growing Our Sentences",
+  "url": "https://yoku.bi/Section2/Part3/Lesson33.html",
+  "available": false
+ },
+ {
+  "id": "lesson-34",
+  "number": 34,
+  "title": "か, も, and でも as question word modifiers",
+  "part": "Part 3: Growing Our Sentences",
+  "url": "https://yoku.bi/Section2/Part3/Lesson34.html",
+  "available": false
+ },
+ {
+  "id": "lesson-35",
+  "number": 35,
+  "title": "Generic nouns and nominalization with 事, 物, ところ, and の",
+  "part": "Part 3: Growing Our Sentences",
+  "url": "https://yoku.bi/Section2/Part3/Lesson35.html",
+  "available": false
+ },
+ {
+  "id": "lesson-36",
+  "number": 36,
+  "title": "Making lists with や, とか, など, と, か, and に",
+  "part": "Part 3: Growing Our Sentences",
+  "url": "https://yoku.bi/Section2/Part3/Lesson36.html",
+  "available": false
+ },
+ {
+  "id": "lesson-37",
+  "number": 37,
+  "title": "Adversatives with が, けど, しかし, and ても/でも",
+  "part": "Part 3: Growing Our Sentences",
+  "url": "https://yoku.bi/Section2/Part3/Lesson37.html",
+  "available": false
+ },
+ {
+  "id": "lesson-38",
+  "number": 38,
+  "title": "Concurrence with ながら, あいだ, うちに, and つつ",
+  "part": "Part 3: Growing Our Sentences",
+  "url": "https://yoku.bi/Section2/Part3/Lesson38.html",
+  "available": false
+ },
+ {
+  "id": "lesson-39",
+  "number": 39,
+  "title": "Reasoning with から そして ので で",
+  "part": "Part 3: Growing Our Sentences",
+  "url": "https://yoku.bi/Section2/Part3/Lesson39.html",
+  "available": false
+ },
+ {
+  "id": "lesson-40",
+  "number": 40,
+  "title": "Comparing things with より and の方が",
+  "part": "Part 3: Growing Our Sentences",
+  "url": "https://yoku.bi/Section2/Part3/Lesson40.html",
+  "available": false
+ },
+ {
+  "id": "lesson-41",
+  "number": 41,
+  "title": "Counting things",
+  "part": "Part 3: Growing Our Sentences",
+  "url": "https://yoku.bi/Section2/Part3/Lesson41.html",
+  "available": false
+ },
+ {
+  "id": "lesson-42",
+  "number": 42,
+  "title": "Linking conjunctions のに, ように, ために, せいで, and おかげで",
+  "part": "Part 3: Growing Our Sentences",
+  "url": "https://yoku.bi/Section2/Part3/Lesson42.html",
+  "available": false
+ },
+ {
+  "id": "lesson-43",
+  "number": 43,
+  "title": "Likeness and hearsay with みたい, らしい, ぽい, and そう",
+  "part": "Part 3: Growing Our Sentences",
+  "url": "https://yoku.bi/Section2/Part3/Lesson43.html",
+  "available": false
+ },
+ {
+  "id": "lesson-44",
+  "number": 44,
+  "title": "Wrongness with だめ, いけない, ならない, and how to say \"must\"",
+  "part": "Part 3: Growing Our Sentences",
+  "url": "https://yoku.bi/Section2/Part3/Lesson44.html",
+  "available": false
+ },
+ {
+  "id": "lesson-45",
+  "number": 45,
+  "title": "Listing and repeating actions with 〜たり〜たり and ては",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson45.html",
+  "available": false
+ },
+ {
+  "id": "lesson-46",
+  "number": 46,
+  "title": "\"Just\" with だけ, のみ, ばかり, and しか",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson46.html",
+  "available": false
+ },
+ {
+  "id": "lesson-47",
+  "number": 47,
+  "title": "Still, already, and yet with もう, まだ, and また",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson47.html",
+  "available": false
+ },
+ {
+  "id": "lesson-48",
+  "number": 48,
+  "title": "Permission with いい and negative invitations with ませんか",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson48.html",
+  "available": false
+ },
+ {
+  "id": "lesson-49",
+  "number": 49,
+  "title": "The many uses of とする",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson49.html",
+  "available": false
+ },
+ {
+  "id": "lesson-50",
+  "number": 50,
+  "title": "Trying stuff with てみる",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson50.html",
+  "available": false
+ },
+ {
+  "id": "lesson-51",
+  "number": 51,
+  "title": "Thinking and feeling with と思う and と考える",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson51.html",
+  "available": false
+ },
+ {
+  "id": "lesson-52",
+  "number": 52,
+  "title": "More questions with っけ, かな, かい, だい, じゃない, and じゃん",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson52.html",
+  "available": false
+ },
+ {
+  "id": "lesson-53",
+  "number": 53,
+  "title": "The causative form",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson53.html",
+  "available": false
+ },
+ {
+  "id": "lesson-54",
+  "number": 54,
+  "title": "Making and becoming with なる and する",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson54.html",
+  "available": false
+ },
+ {
+  "id": "lesson-55",
+  "number": 55,
+  "title": "Reflexes with 自分",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson55.html",
+  "available": false
+ },
+ {
+  "id": "lesson-56",
+  "number": 56,
+  "title": "More negatives with なくて, ないで, ず and ずに",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson56.html",
+  "available": false
+ },
+ {
+  "id": "lesson-57",
+  "number": 57,
+  "title": "Auxiliaries of regret and peace of mind with てしまう and ておく",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson57.html",
+  "available": false
+ },
+ {
+  "id": "lesson-58",
+  "number": 58,
+  "title": "Directionality with ていく and てくる",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson58.html",
+  "available": false
+ },
+ {
+  "id": "lesson-59",
+  "number": 59,
+  "title": "The colloquial usages of だって",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson59.html",
+  "available": false
+ },
+ {
+  "id": "lesson-60",
+  "number": 60,
+  "title": "Expectation with わけ, はず, べき, ものだ, and かもしれない",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson60.html",
+  "available": false
+ },
+ {
+  "id": "lesson-61",
+  "number": 61,
+  "title": "Approximately with ころ and くらい, and limits with まで, ほど, すぎる",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson61.html",
+  "available": false
+ },
+ {
+  "id": "lesson-62",
+  "number": 62,
+  "title": "Time references with 後, 前, 先, and 時",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson62.html",
+  "available": false
+ },
+ {
+  "id": "lesson-63",
+  "number": 63,
+  "title": "A bit more: Some extra particles and auxiliaries",
+  "part": "Part 4: Adding Spices and \"The Rest\"",
+  "url": "https://yoku.bi/Section2/Part4/Lesson63.html",
+  "available": false
+ }
+]
