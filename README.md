@@ -89,3 +89,8 @@ on every push to `main`.
 
 Edit `server/scenarios.json`. Mark furigana with `{漢字|かんじ}`. `{{name}}` and `{{country}}` are
 filled from the settings on the home screen. Lines alternate between `partner` and `you`, and either side can start.
+
+## License
+
+Code: [MIT](LICENSE). Grammar-lesson content in `server/lessons/`: adapted from
+[Yokubi](https://yoku.bi), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
